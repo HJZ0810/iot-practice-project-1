@@ -1,0 +1,42 @@
+{
+  "layers": 4,
+  "netted_pin_count": 135,
+  "line_count": 509,
+  "via_count": 121,
+  "drc_violations": 0,
+  "exact_copper_edges_mm": 0.462,
+  "exact_min_other_net_gap_mm": 0.196,
+  "drills_in_solder_pad": 0,
+  "actual_widths_mm": {
+    "GND": [
+      0.33,
+      0.381,
+      0.584,
+      1.067
+    ],
+    "GND_SERVO": [
+      1.219
+    ],
+    "DRV5_IN": [
+      0.406,
+      0.819,
+      1.092
+    ],
+    "V_SERVO": [
+      0.589,
+      1.067
+    ],
+    "V3V3": [
+      0.432,
+      0.508
+    ],
+    "DRV3V3_AUX": [
+      0.457
+    ]
+  },
+  "tracks_per_layer": {
+    "1": 105,
+    "2": 274,
+    "16": 130
+  }
+}
