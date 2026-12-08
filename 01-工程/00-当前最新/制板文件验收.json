@@ -1,0 +1,24 @@
+{
+  "camSha256": "b9589f3936ef4b033d93d79e97ae62db9b39df909e3f846eaabc4c285cd6e90e",
+  "layers": [
+    "Gerber_TopLayer.GTL",
+    "Gerber_InnerLayer1.G1",
+    "Gerber_InnerLayer2.G2",
+    "Gerber_BottomLayer.GBL"
+  ],
+  "outlineVerticesMatch": 135,
+  "mainPthRecords": 126,
+  "verifiedSpecialHolesMm": {
+    "H1_1": 3.2,
+    "H2_1": 3.2,
+    "H3_1": 3.2,
+    "JP1_1": 1.1,
+    "JP1_2": 1.1
+  },
+  "netsMatchedInFlyingProbe": 137,
+  "probeGeneratedAliases": {
+    "UART_AUX_TX": "NET_6",
+    "UART_AUX_RX": "NET_18",
+    "UART_AUX_RX_IN": "NET_7"
+  }
+}
