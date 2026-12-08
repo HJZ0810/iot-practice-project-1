@@ -1,0 +1,30 @@
+{
+  "id": "req_5830",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T14:20:47.1986133Z",
+  "ok": true,
+  "result": {
+    "saved": true
+  },
+  "context": {
+    "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+    "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+    "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 57,
+  "seqAbandoned": 0
+}

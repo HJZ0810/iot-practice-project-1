@@ -1,0 +1,307 @@
+{
+  "ok": true,
+  "succeeded": [
+    "R1:2",
+    "R1:1",
+    "R2:2",
+    "R2:1",
+    "C3:1",
+    "C3:2"
+  ],
+  "connections": [
+    {
+      "pin": "R1:2",
+      "net": "STEER_SIG",
+      "kind": "net_label",
+      "pinX": 680,
+      "pinY": 485,
+      "selected": {
+        "direction": "right",
+        "offset": 55,
+        "endPoint": {
+          "x": 735,
+          "y": 485
+        },
+        "score": -14.5,
+        "reasons": [
+          {
+            "cost": 5.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 55,
+          "score": 999999995.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 55,
+          "score": 1000000005.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 55,
+          "score": 2000011505.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "391856d7d759d0ad",
+      "flagPrimitiveId": "cce1e82d8415ba87",
+      "state": "new"
+    },
+    {
+      "pin": "R1:1",
+      "net": "STEER_PWM",
+      "kind": "net_label",
+      "pinX": 640,
+      "pinY": 485,
+      "selected": {
+        "direction": "left",
+        "offset": 55,
+        "endPoint": {
+          "x": 585,
+          "y": 485
+        },
+        "score": -14.5,
+        "reasons": [
+          {
+            "cost": 5.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 55,
+          "score": 999999995.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 55,
+          "score": 1000000005.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 55,
+          "score": 3000000505.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "a55f29fa0febc4cb",
+      "flagPrimitiveId": "7aa41ef65197bba5",
+      "state": "new"
+    },
+    {
+      "pin": "R2:2",
+      "net": "PAN_SIG",
+      "kind": "net_label",
+      "pinX": 680,
+      "pinY": 325,
+      "selected": {
+        "direction": "right",
+        "offset": 45,
+        "endPoint": {
+          "x": 725,
+          "y": 325
+        },
+        "score": -15.5,
+        "reasons": [
+          {
+            "cost": 4.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 45,
+          "score": 999999994.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 45,
+          "score": 1000000004.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 45,
+          "score": 2000011504.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "9ea0748ca994d24e",
+      "flagPrimitiveId": "46a89bdaf3b4d80d",
+      "state": "new"
+    },
+    {
+      "pin": "R2:1",
+      "net": "PAN_PWM",
+      "kind": "net_label",
+      "pinX": 640,
+      "pinY": 325,
+      "selected": {
+        "direction": "left",
+        "offset": 45,
+        "endPoint": {
+          "x": 595,
+          "y": 325
+        },
+        "score": -15.5,
+        "reasons": [
+          {
+            "cost": 4.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 45,
+          "score": 999999994.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 45,
+          "score": 1000000004.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 45,
+          "score": 3000000504.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "cf84a7630acd3654",
+      "flagPrimitiveId": "b46daf928cb3ee66",
+      "state": "new"
+    },
+    {
+      "pin": "C3:1",
+      "net": "V5_LOGIC",
+      "kind": "net_label",
+      "pinX": 885,
+      "pinY": 655,
+      "selected": {
+        "direction": "left",
+        "offset": 50,
+        "endPoint": {
+          "x": 835,
+          "y": 655
+        },
+        "score": -15,
+        "reasons": [
+          {
+            "cost": 5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 50,
+          "score": 999999995,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 50,
+          "score": 1000000005,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 50,
+          "score": 2000001505,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "40b3a3869702eef0",
+      "flagPrimitiveId": "4b60fdcef6a8ec21",
+      "state": "new"
+    },
+    {
+      "pin": "C3:2",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 915,
+      "pinY": 655,
+      "selected": {
+        "direction": "right",
+        "offset": 40,
+        "endPoint": {
+          "x": 955,
+          "y": 655
+        },
+        "score": -16,
+        "reasons": [
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 999999994,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 1000000004,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 40,
+          "score": 3000000504,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "75b3d7b733e3d90b",
+      "flagPrimitiveId": "150d352a5394574a",
+      "state": "new"
+    }
+  ]
+}

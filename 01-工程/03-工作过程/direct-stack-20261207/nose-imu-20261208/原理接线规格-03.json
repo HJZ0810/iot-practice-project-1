@@ -1,0 +1,154 @@
+{
+  "connections": [
+    {
+      "pin": "U3:1",
+      "net": "GND",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:2",
+      "net": "EA_RAW",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:3",
+      "net": "EB_RAW",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:4",
+      "net": "EC_RAW",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:5",
+      "net": "ED_RAW",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:6",
+      "net": "IR_TX_RAW",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:7",
+      "net": "UART_AUX_RX_IN",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:8",
+      "net": "GND",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:9",
+      "net": "GND",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:10",
+      "net": "GND",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:13",
+      "net": "UART_AUX_RX",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:14",
+      "net": "IR_RX",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:15",
+      "net": "ED",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:16",
+      "net": "EC",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:17",
+      "net": "EB",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:18",
+      "net": "EA",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:19",
+      "net": "GND",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U3:20",
+      "net": "V3V3",
+      "kind": "net_label"
+    },
+    {
+      "pin": "C5:1",
+      "net": "V3V3",
+      "kind": "net_label"
+    },
+    {
+      "pin": "C5:2",
+      "net": "GND",
+      "kind": "net_label"
+    },
+    {
+      "pin": "J6:1",
+      "net": "GND",
+      "kind": "net_label"
+    },
+    {
+      "pin": "J6:2",
+      "net": "UART_AUX_TX",
+      "kind": "net_label"
+    },
+    {
+      "pin": "J6:3",
+      "net": "UART_AUX_RX_IN",
+      "kind": "net_label"
+    },
+    {
+      "pin": "J6:4",
+      "net": "V5_LOGIC",
+      "kind": "net_label"
+    },
+    {
+      "pin": "J6:5",
+      "net": "DRV3V3_AUX",
+      "kind": "net_label"
+    },
+    {
+      "pin": "J7:1",
+      "net": "V3V3",
+      "kind": "net_label"
+    },
+    {
+      "pin": "J7:2",
+      "net": "GND",
+      "kind": "net_label"
+    },
+    {
+      "pin": "J7:3",
+      "net": "I2C_SCL",
+      "kind": "net_label"
+    },
+    {
+      "pin": "J7:4",
+      "net": "I2C_SDA",
+      "kind": "net_label"
+    },
+    {
+      "pin": "J7:7",
+      "net": "GND",
+      "kind": "net_label"
+    }
+  ]
+}

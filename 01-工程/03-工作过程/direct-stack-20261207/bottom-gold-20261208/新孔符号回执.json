@@ -1,0 +1,52 @@
+{
+  "id": "req_9266",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:56:03.5331931Z",
+  "ok": true,
+  "result": {
+    "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+    "name": "EA_AGENT__DOT_PLATED_MECHANICAL_M3",
+    "namespace": "EA_AGENT",
+    "requestedName": "DOT plated mechanical M3",
+    "symbol": {
+      "classification": [],
+      "description": "",
+      "libraryType": "2",
+      "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+      "name": "EA_AGENT__DOT_PLATED_MECHANICAL_M3",
+      "otherProperty": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "PCB Layer": "Default"
+      },
+      "subPartNames": [
+        "EA_AGENT__DOT_PLATED_MECHANICAL_M3.1"
+      ],
+      "type": 2,
+      "uuid": "8b75bca32efb45469cff7db8572a91b7"
+    },
+    "uuid": "8b75bca32efb45469cff7db8572a91b7",
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "1cc0877241fe495fbc38a0006c93cd6f",
+    "documentType": "footprint",
+    "tabId": "1cc0877241fe495fbc38a0006c93cd6f@e46f1de9d6fa485bb79ab357d0e37f35",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "1cc0877241fe495fbc38a0006c93cd6f",
+    "documentType": "footprint",
+    "tabId": "1cc0877241fe495fbc38a0006c93cd6f@e46f1de9d6fa485bb79ab357d0e37f35",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 2379,
+  "seqAbandoned": 0
+}

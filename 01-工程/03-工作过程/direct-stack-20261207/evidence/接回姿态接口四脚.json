@@ -1,0 +1,211 @@
+{
+  "ok": true,
+  "succeeded": [
+    "J7:1",
+    "J7:2",
+    "J7:3",
+    "J7:4"
+  ],
+  "connections": [
+    {
+      "pin": "J7:1",
+      "net": "V3V3",
+      "kind": "power",
+      "pinX": 310,
+      "pinY": 395,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 290,
+          "y": 395
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 999999991.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 78,
+          "score": 1000001607.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 30,
+          "score": 2000001003,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "bd9f58a3be9f70b0",
+      "flagPrimitiveId": "aa497c2afef9d5b0",
+      "state": "new"
+    },
+    {
+      "pin": "J7:2",
+      "net": "GND",
+      "kind": "ground",
+      "pinX": 370,
+      "pinY": 390,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 390,
+          "y": 390
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 72,
+          "score": 1000004607.2,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 2000000991.8,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "020ad9530911b582",
+      "flagPrimitiveId": "68521e00f74607c8",
+      "state": "new"
+    },
+    {
+      "pin": "J7:3",
+      "net": "I2C_SDA",
+      "kind": "net_port_bi",
+      "pinX": 310,
+      "pinY": 380,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 290,
+          "y": 380
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 92,
+          "score": 1000001599.2,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 3000001151.8,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "09f79495570d99af",
+      "flagPrimitiveId": "e14c43305969972f",
+      "state": "new"
+    },
+    {
+      "pin": "J7:4",
+      "net": "I2C_SCL",
+      "kind": "net_port_bi",
+      "pinX": 370,
+      "pinY": 375,
+      "selected": {
+        "direction": "right",
+        "offset": 30,
+        "endPoint": {
+          "x": 400,
+          "y": 375
+        },
+        "score": -27,
+        "reasons": [
+          {
+            "cost": 3,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 78,
+          "score": 1000001607.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 3000000151.8,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "389c4274b037855a",
+      "flagPrimitiveId": "da8dd8ef95e82ce8",
+      "state": "new"
+    }
+  ]
+}

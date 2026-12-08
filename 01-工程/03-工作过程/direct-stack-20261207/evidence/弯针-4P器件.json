@@ -1,0 +1,104 @@
+{
+  "id": "req_7993",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T00:30:50.8879707Z",
+  "ok": true,
+  "result": {
+    "device": {
+      "association": {
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "02093b62aa564933978226ade8012fd9"
+        },
+        "footprintUuid": "02093b62aa564933978226ade8012fd9",
+        "images": [
+          "https://alimg.szlcsc.com/upload/public/product/middle/20250421/6CA3A1A1A3B913411156E347085530D5.jpg"
+        ],
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "type": 2,
+          "uuid": "730c88f93ccf476e90aedaed9170f5d4"
+        },
+        "symbolType": 2,
+        "symbolUuid": "730c88f93ccf476e90aedaed9170f5d4"
+      },
+      "classification": [
+        "连接器",
+        "排针"
+      ],
+      "description": "插针结构:1x4P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:卧贴;排数:单排;总PIN位数:4P;额定电流:3A;额定电压:1kV;配合针长度:6mm;塑高:2.5mm;端接针长度:-;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;颜色:黑色;",
+      "libraryType": "3",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "HX PZ2.54-1x4P WT",
+      "property": {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "designator": "H?",
+        "manufacturer": "hanxia(韩下)",
+        "manufacturerId": "HX PZ2.54-1x4P WT",
+        "name": "HX PZ2.54-1x4P WT",
+        "otherProperty": {
+          "Add into BOM": "yes",
+          "Circluar Pins/Square Pins": "方针",
+          "Color": "黑色",
+          "Contact Material": "黄铜",
+          "Contact Plating": "金",
+          "Convert to PCB": "yes",
+          "Current Rating": "3A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/HX%2520PZ2.54-1x4P%2520WT/48170537.html",
+          "Description": "插针结构:1x4P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:卧贴;排数:单排;总PIN位数:4P;额定电流:3A;额定电压:1kV;配合针长度:6mm;塑高:2.5mm;端接针长度:-;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;颜色:黑色;",
+          "Designator": "H?",
+          "Footprint": "02093b62aa564933978226ade8012fd9",
+          "Insulation Height": "2.5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "配套排母：HX PM2.54-1x4P系列 1x4P 间距:2.54mm 方针 卧贴",
+          "Length of End Connection Pin": "-",
+          "Length of Mating Pin": "6mm",
+          "Manufacturer": "hanxia(韩下)",
+          "Manufacturer Part": "HX PZ2.54-1x4P WT",
+          "Mounting Type": "卧贴",
+          "Name": "={Manufacturer Part}",
+          "Number of Pins": "4P",
+          "Number of Rows": "单排",
+          "Operating Temperature": "-40℃~+105℃",
+          "Pin Structure": "1x4P",
+          "Pitch": "2.54mm",
+          "Row Spacing": "-",
+          "Supplementary Features": "-",
+          "Supplier": "LCSC",
+          "Supplier Footprint": "SMD,P=2.54mm,卧贴",
+          "Supplier Part": "C46061677",
+          "Symbol": "730c88f93ccf476e90aedaed9170f5d4",
+          "Voltage Rating (Max)": "1kV"
+        },
+        "supplier": "LCSC",
+        "supplierId": "C46061677"
+      },
+      "subPartNames": [
+        "HX PZ2.54-1X4P WT.1"
+      ],
+      "uuid": "2aca0ba3c5bd43a6bd74b62b1c629bb3"
+    }
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "2d-d27e6bbf3eec030f",
+    "documentType": "type_15",
+    "tabId": "2d-d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "2d-d27e6bbf3eec030f",
+    "documentType": "type_15",
+    "tabId": "2d-d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 1450,
+  "seqAbandoned": 0
+}

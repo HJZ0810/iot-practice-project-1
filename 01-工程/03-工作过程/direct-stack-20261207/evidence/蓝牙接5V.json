@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "succeeded": [
+    "J6:1"
+  ],
+  "connections": [
+    {
+      "pin": "J6:1",
+      "net": "V5_LOGIC",
+      "kind": "power",
+      "pinX": 850,
+      "pinY": 485,
+      "selected": {
+        "direction": "left",
+        "offset": 42,
+        "endPoint": {
+          "x": 810,
+          "y": 485
+        },
+        "score": 84.2,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4.2,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000091.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 18,
+          "score": 1000010601.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 42,
+          "score": 3000000004.2,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "81b7cf44a6992f66",
+      "flagPrimitiveId": "a242079eedeeea72",
+      "state": "new"
+    }
+  ]
+}

@@ -1,0 +1,1619 @@
+{
+  "ok": true,
+  "succeeded": [
+    "U3:1",
+    "U3:2",
+    "U3:3",
+    "U3:4",
+    "U3:5",
+    "U3:6",
+    "U3:7",
+    "U3:8",
+    "U3:9",
+    "U3:10",
+    "U3:13",
+    "U3:14",
+    "U3:15",
+    "U3:16",
+    "U3:17",
+    "U3:18",
+    "U3:19",
+    "U3:20",
+    "C5:1",
+    "C5:2",
+    "J6:1",
+    "J6:2",
+    "J6:3",
+    "J6:4",
+    "J6:5",
+    "J7:1",
+    "J7:2",
+    "J7:3",
+    "J7:4",
+    "J7:7"
+  ],
+  "connections": [
+    {
+      "pin": "U3:1",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 485,
+      "pinY": 675,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 445,
+          "y": 675
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 1000000104,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000011094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "f80e96294bd9221e",
+      "flagPrimitiveId": "3bb785a5cae63c1f",
+      "state": "new"
+    },
+    {
+      "pin": "U3:2",
+      "net": "EA_RAW",
+      "kind": "net_label",
+      "pinX": 485,
+      "pinY": 665,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 445,
+          "y": 665
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000011094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 3000000104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "fa2c569f6bfd1967",
+      "flagPrimitiveId": "0adb52ba99559904",
+      "state": "new"
+    },
+    {
+      "pin": "U3:3",
+      "net": "EB_RAW",
+      "kind": "net_label",
+      "pinX": 485,
+      "pinY": 655,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 445,
+          "y": 655
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000011094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 3000000104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "b45f590e21097838",
+      "flagPrimitiveId": "80b25ecb5e40b4ed",
+      "state": "new"
+    },
+    {
+      "pin": "U3:4",
+      "net": "EC_RAW",
+      "kind": "net_label",
+      "pinX": 485,
+      "pinY": 645,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 445,
+          "y": 645
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000011094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 3000010104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "1ea8f9abe45fd19f",
+      "flagPrimitiveId": "dff0af593e93a40e",
+      "state": "new"
+    },
+    {
+      "pin": "U3:5",
+      "net": "ED_RAW",
+      "kind": "net_label",
+      "pinX": 485,
+      "pinY": 635,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 445,
+          "y": 635
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000011094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 3000010104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "48c7d34f7d631654",
+      "flagPrimitiveId": "05b2d11d441f3ddd",
+      "state": "new"
+    },
+    {
+      "pin": "U3:6",
+      "net": "IR_TX_RAW",
+      "kind": "net_label",
+      "pinX": 485,
+      "pinY": 625,
+      "selected": {
+        "direction": "left",
+        "offset": 55,
+        "endPoint": {
+          "x": 430,
+          "y": 625
+        },
+        "score": 85.5,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 5.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 55,
+          "score": 1000010605.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 55,
+          "score": 2000011095.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 55,
+          "score": 3000010105.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "ccd52b6962d47c03",
+      "flagPrimitiveId": "03e283a65c35f64b",
+      "state": "new"
+    },
+    {
+      "pin": "U3:7",
+      "net": "UART_AUX_RX_IN",
+      "kind": "net_label",
+      "pinX": 485,
+      "pinY": 615,
+      "selected": {
+        "direction": "left",
+        "offset": 75,
+        "endPoint": {
+          "x": 410,
+          "y": 615
+        },
+        "score": 87.5,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 7.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 75,
+          "score": 1000010607.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 75,
+          "score": 2000001097.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 75,
+          "score": 3000000107.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "848b67e2e8a8ae79",
+      "flagPrimitiveId": "2c8c60d13094e630",
+      "state": "new"
+    },
+    {
+      "pin": "U3:8",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 485,
+      "pinY": 605,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 445,
+          "y": 605
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000001094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 3000010104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "867c07a22bc7c024",
+      "flagPrimitiveId": "f9e619a8db7c4b21",
+      "state": "new"
+    },
+    {
+      "pin": "U3:9",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 485,
+      "pinY": 595,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 445,
+          "y": 595
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000001094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 3000010104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "c83908e162db8d9d",
+      "flagPrimitiveId": "3b03223f61a429c9",
+      "state": "new"
+    },
+    {
+      "pin": "U3:10",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 485,
+      "pinY": 585,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 445,
+          "y": 585
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 1000000094,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 3000010104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "15f454383f99ab2f",
+      "flagPrimitiveId": "dfbeefd259b6a225",
+      "state": "new"
+    },
+    {
+      "pin": "U3:13",
+      "net": "UART_AUX_RX",
+      "kind": "net_label",
+      "pinX": 575,
+      "pinY": 605,
+      "selected": {
+        "direction": "right",
+        "offset": 60,
+        "endPoint": {
+          "x": 635,
+          "y": 605
+        },
+        "score": 86,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 6,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 60,
+          "score": 1000010606,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 60,
+          "score": 2000001096,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 60,
+          "score": 2000001106,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "01d196bc5a6cc667",
+      "flagPrimitiveId": "2852f386657114ac",
+      "state": "new"
+    },
+    {
+      "pin": "U3:14",
+      "net": "IR_RX",
+      "kind": "net_label",
+      "pinX": 575,
+      "pinY": 615,
+      "selected": {
+        "direction": "right",
+        "offset": 40,
+        "endPoint": {
+          "x": 615,
+          "y": 615
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 2000001104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 3000001094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "1324c3847d3ac1ed",
+      "flagPrimitiveId": "b1d05948c58bb423",
+      "state": "new"
+    },
+    {
+      "pin": "U3:15",
+      "net": "ED",
+      "kind": "net_label",
+      "pinX": 575,
+      "pinY": 625,
+      "selected": {
+        "direction": "right",
+        "offset": 40,
+        "endPoint": {
+          "x": 615,
+          "y": 625
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 2000001104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 3000001094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "7032f1ec32833695",
+      "flagPrimitiveId": "0ecbd7cf7403473b",
+      "state": "new"
+    },
+    {
+      "pin": "U3:16",
+      "net": "EC",
+      "kind": "net_label",
+      "pinX": 575,
+      "pinY": 635,
+      "selected": {
+        "direction": "right",
+        "offset": 40,
+        "endPoint": {
+          "x": 615,
+          "y": 635
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 2000001104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 3000001094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "728f6c0b2898436e",
+      "flagPrimitiveId": "fec6256460aed625",
+      "state": "new"
+    },
+    {
+      "pin": "U3:17",
+      "net": "EB",
+      "kind": "net_label",
+      "pinX": 575,
+      "pinY": 645,
+      "selected": {
+        "direction": "right",
+        "offset": 40,
+        "endPoint": {
+          "x": 615,
+          "y": 645
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 2000001104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 3000000094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "bec4c674b0ade2a7",
+      "flagPrimitiveId": "5b2477afe34d072a",
+      "state": "new"
+    },
+    {
+      "pin": "U3:18",
+      "net": "EA",
+      "kind": "net_label",
+      "pinX": 575,
+      "pinY": 655,
+      "selected": {
+        "direction": "right",
+        "offset": 40,
+        "endPoint": {
+          "x": 615,
+          "y": 655
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 2000001104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 3000000094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "24d6613af1d63a55",
+      "flagPrimitiveId": "2d9cb841f7d3a22b",
+      "state": "new"
+    },
+    {
+      "pin": "U3:19",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 575,
+      "pinY": 665,
+      "selected": {
+        "direction": "right",
+        "offset": 40,
+        "endPoint": {
+          "x": 615,
+          "y": 665
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 2000001104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 3000000094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "98d1006e6695dc61",
+      "flagPrimitiveId": "ebf9b714870eacf5",
+      "state": "new"
+    },
+    {
+      "pin": "U3:20",
+      "net": "V3V3",
+      "kind": "net_label",
+      "pinX": 575,
+      "pinY": 675,
+      "selected": {
+        "direction": "right",
+        "offset": 40,
+        "endPoint": {
+          "x": 615,
+          "y": 675
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 1000000104,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 40,
+          "score": 1000010604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 3000000094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "7a52159896be2616",
+      "flagPrimitiveId": "e8b42e173484527d",
+      "state": "new"
+    },
+    {
+      "pin": "C5:1",
+      "net": "V3V3",
+      "kind": "net_label",
+      "pinX": 510,
+      "pinY": 440,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 470,
+          "y": 440
+        },
+        "score": -16,
+        "reasons": [
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 999999994,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 1000000004,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 2000001504,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "3649cfb9d5098b84",
+      "flagPrimitiveId": "7163f3922af195ba",
+      "state": "new"
+    },
+    {
+      "pin": "C5:2",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 550,
+      "pinY": 440,
+      "selected": {
+        "direction": "right",
+        "offset": 40,
+        "endPoint": {
+          "x": 590,
+          "y": 440
+        },
+        "score": -16,
+        "reasons": [
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 999999994,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 1000000004,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 40,
+          "score": 3000010504,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "6b271ac5f5a7aa93",
+      "flagPrimitiveId": "1698083f24a443bb",
+      "state": "new"
+    },
+    {
+      "pin": "J6:1",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 850,
+      "pinY": 490,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 810,
+          "y": 490
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 1000000104,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000000604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000010994,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "ae6d53dfed6b21fa",
+      "flagPrimitiveId": "3daabaa26c1d3a8f",
+      "state": "new"
+    },
+    {
+      "pin": "J6:2",
+      "net": "UART_AUX_TX",
+      "kind": "net_label",
+      "pinX": 850,
+      "pinY": 480,
+      "selected": {
+        "direction": "left",
+        "offset": 60,
+        "endPoint": {
+          "x": 790,
+          "y": 480
+        },
+        "score": 86,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 6,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 60,
+          "score": 1000000606,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 60,
+          "score": 2000001096,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 60,
+          "score": 3000000106,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "0a74cc6f17c3a321",
+      "flagPrimitiveId": "9668382b6b98760f",
+      "state": "new"
+    },
+    {
+      "pin": "J6:3",
+      "net": "UART_AUX_RX_IN",
+      "kind": "net_label",
+      "pinX": 850,
+      "pinY": 470,
+      "selected": {
+        "direction": "left",
+        "offset": 75,
+        "endPoint": {
+          "x": 775,
+          "y": 470
+        },
+        "score": 87.5,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 7.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 75,
+          "score": 1000000607.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 75,
+          "score": 2000001097.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 75,
+          "score": 3000000107.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "71a66228e4bb34b5",
+      "flagPrimitiveId": "0d135bcdcab986d9",
+      "state": "new"
+    },
+    {
+      "pin": "J6:4",
+      "net": "V5_LOGIC",
+      "kind": "net_label",
+      "pinX": 850,
+      "pinY": 460,
+      "selected": {
+        "direction": "left",
+        "offset": 50,
+        "endPoint": {
+          "x": 800,
+          "y": 460
+        },
+        "score": 85,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 50,
+          "score": 1000000605,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 50,
+          "score": 2000001095,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 50,
+          "score": 3000000105,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "5314712f82aa2de2",
+      "flagPrimitiveId": "8b04f5ab5544e2ce",
+      "state": "new"
+    },
+    {
+      "pin": "J6:5",
+      "net": "DRV3V3_AUX",
+      "kind": "net_label",
+      "pinX": 850,
+      "pinY": 450,
+      "selected": {
+        "direction": "left",
+        "offset": 55,
+        "endPoint": {
+          "x": 795,
+          "y": 450
+        },
+        "score": 85.5,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 5.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 55,
+          "score": 1000000095.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 55,
+          "score": 1000000605.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 55,
+          "score": 3000000005.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "36abf0c8ba39da97",
+      "flagPrimitiveId": "5501fcca860967d3",
+      "state": "new"
+    },
+    {
+      "pin": "J7:1",
+      "net": "V3V3",
+      "kind": "net_label",
+      "pinX": 320,
+      "pinY": 425,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 280,
+          "y": 425
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 1000000104,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000000604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000011094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "fd8838e97a3dcfff",
+      "flagPrimitiveId": "62973c82c4988a11",
+      "state": "new"
+    },
+    {
+      "pin": "J7:2",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 320,
+      "pinY": 415,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 280,
+          "y": 415
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000000604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000011094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 3000000104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "4e53d1e3f36c2bce",
+      "flagPrimitiveId": "3fe65a081d62b707",
+      "state": "new"
+    },
+    {
+      "pin": "J7:3",
+      "net": "I2C_SCL",
+      "kind": "net_label",
+      "pinX": 320,
+      "pinY": 405,
+      "selected": {
+        "direction": "left",
+        "offset": 45,
+        "endPoint": {
+          "x": 275,
+          "y": 405
+        },
+        "score": 84.5,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 45,
+          "score": 1000000604.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 45,
+          "score": 2000011094.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 45,
+          "score": 3000000104.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "ec0b553cb551660e",
+      "flagPrimitiveId": "b45dbb9ec3ec4877",
+      "state": "new"
+    },
+    {
+      "pin": "J7:4",
+      "net": "I2C_SDA",
+      "kind": "net_label",
+      "pinX": 320,
+      "pinY": 395,
+      "selected": {
+        "direction": "left",
+        "offset": 45,
+        "endPoint": {
+          "x": 275,
+          "y": 395
+        },
+        "score": 84.5,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 45,
+          "score": 1000000604.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 45,
+          "score": 2000011094.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 45,
+          "score": 3000000104.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "14ca229b5a1927b1",
+      "flagPrimitiveId": "b71321d58e28b0c3",
+      "state": "new"
+    },
+    {
+      "pin": "J7:7",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 320,
+      "pinY": 365,
+      "selected": {
+        "direction": "left",
+        "offset": 40,
+        "endPoint": {
+          "x": 280,
+          "y": 365
+        },
+        "score": 84,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 40,
+          "score": 1000000604,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 2000001094,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 3000011104,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "82e5b8ed47f7662c",
+      "flagPrimitiveId": "4cf798bc7c486c68",
+      "state": "new"
+    }
+  ]
+}

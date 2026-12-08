@@ -1,0 +1,286 @@
+{
+  "pads": [
+    {
+      "number": "1",
+      "layer": 1,
+      "x": -175.0,
+      "y": -132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "2",
+      "layer": 1,
+      "x": -125.0,
+      "y": -132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "3",
+      "layer": 1,
+      "x": -75.0,
+      "y": -132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "4",
+      "layer": 1,
+      "x": -25.0,
+      "y": -132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "5",
+      "layer": 1,
+      "x": 25.0,
+      "y": -132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "6",
+      "layer": 1,
+      "x": 75.0,
+      "y": -132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "7",
+      "layer": 1,
+      "x": 125.0,
+      "y": -132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "8",
+      "layer": 1,
+      "x": 175.0,
+      "y": -132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "16",
+      "layer": 1,
+      "x": -175.0,
+      "y": 132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "15",
+      "layer": 1,
+      "x": -125.0,
+      "y": 132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "14",
+      "layer": 1,
+      "x": -75.0,
+      "y": 132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "13",
+      "layer": 1,
+      "x": -25.0,
+      "y": 132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "12",
+      "layer": 1,
+      "x": 25.0,
+      "y": 132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "11",
+      "layer": 1,
+      "x": 75.0,
+      "y": 132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "10",
+      "layer": 1,
+      "x": 125.0,
+      "y": 132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    },
+    {
+      "number": "9",
+      "layer": 1,
+      "x": 175.0,
+      "y": 132.78504,
+      "shape": [
+        "OVAL",
+        22,
+        108.07007874015748
+      ],
+      "rotation": 0,
+      "solderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 2.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "layer": 3,
+      "startX": -202.75590551181105,
+      "startY": -83.85826771653544,
+      "endX": 202.75590551181105,
+      "endY": -83.85826771653544,
+      "width": 3.2
+    },
+    {
+      "layer": 3,
+      "startX": 202.75590551181105,
+      "startY": -83.85826771653544,
+      "endX": 202.75590551181105,
+      "endY": 83.85826771653544,
+      "width": 3.2
+    },
+    {
+      "layer": 3,
+      "startX": 202.75590551181105,
+      "startY": 83.85826771653544,
+      "endX": -202.75590551181105,
+      "endY": 83.85826771653544,
+      "width": 3.2
+    },
+    {
+      "layer": 3,
+      "startX": -202.75590551181105,
+      "startY": 83.85826771653544,
+      "endX": -202.75590551181105,
+      "endY": -83.85826771653544,
+      "width": 3.2
+    },
+    {
+      "layer": 3,
+      "startX": -184.75590551181105,
+      "startY": -70.85826771653544,
+      "endX": -194.75590551181105,
+      "endY": -70.85826771653544,
+      "width": 3.2
+    }
+  ]
+}

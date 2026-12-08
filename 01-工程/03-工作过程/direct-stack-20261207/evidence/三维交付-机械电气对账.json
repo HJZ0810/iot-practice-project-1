@@ -1,0 +1,24 @@
+{
+  "components": 22,
+  "pads": 146,
+  "named_pin_nets": 126,
+  "component_drills": 0,
+  "drc_connection_errors": 125,
+  "three_d_models": 22,
+  "other_native_drc_violations": 0,
+  "solder_silk_overlap": 0,
+  "outline_unchanged": true,
+  "dock_registration": {
+    "J10": {
+      "contacts": 8,
+      "max_center_error_mm": 6.679976252992234e-05
+    },
+    "J1": {
+      "contacts": 8,
+      "max_center_error_mm": 0.00015853174336928548
+    }
+  },
+  "dc_swept_floor_gap_mm": 2.05427167549629,
+  "dc_housing_roof_gap_mm": 0.8400044960000006,
+  "archive_sha256": "f4a80dafdf30a3ecd5931e5012716ca5201f19bdc3fd44e00b73902d46ef0d05"
+}

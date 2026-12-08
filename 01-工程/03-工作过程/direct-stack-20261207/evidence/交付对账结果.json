@@ -1,0 +1,16 @@
+{
+  "components": 22,
+  "pads_checked": 146,
+  "defined_pin_nets": 126,
+  "drilled_component_pads": 0,
+  "board_outline_unchanged": true,
+  "copper_layers": 6,
+  "mounting_offset_mm": [
+    49.931089,
+    1.370805
+  ],
+  "layout_short_overlap_or_silk_warnings": 0,
+  "native_DRC": {
+    "Connection Error": 125
+  }
+}

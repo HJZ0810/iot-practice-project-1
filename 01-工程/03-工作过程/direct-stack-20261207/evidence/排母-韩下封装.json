@@ -1,0 +1,40 @@
+{
+  "id": "req_6179",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T14:32:33.0657938Z",
+  "ok": true,
+  "result": {
+    "footprint": {
+      "classification": [
+        "HDR-SMD"
+      ],
+      "description": ";SMD-8",
+      "libraryType": "4",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "HDR-SMD_8P-P2.54-V-F-R2-C4-S7.2",
+      "otherProperty": {},
+      "uuid": "f0c977ad30ee4ad1952d9e675d3443ab"
+    }
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 265,
+  "seqAbandoned": 0
+}

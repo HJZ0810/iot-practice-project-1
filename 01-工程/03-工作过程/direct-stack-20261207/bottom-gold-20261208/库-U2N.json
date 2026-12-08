@@ -1,0 +1,93 @@
+{
+  "id": "req_9259",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:52:05.4386671Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "功能:并行或串行至串行;工作电压:2V~6V;时钟频率(fc):62MHz;元件数:1;",
+        "footprintName": "DIP-16_L19.8-W6.5-P2.54-LS7.6-BL",
+        "lcsc": "C2909",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "SN74HC165N",
+        "name": "SN74HC165N",
+        "score": 3,
+        "symbolName": "SN74HC165N",
+        "uuid": "9bb49e9fa5b44ecbbef5e0a8ac2fda44"
+      },
+      {
+        "description": "功能:并行至串行;工作电压:2V~6V;时钟频率(fc):62MHz;元件数:-;",
+        "footprintName": "DIP-16_L19.8-W6.5-P2.54-LS7.6-BL",
+        "lcsc": "C20345718",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "SN74HC165NE4",
+        "name": "SN74HC165NE4",
+        "score": 3,
+        "symbolName": "SN74HC165NE4",
+        "uuid": "805afada4f474cc38f7dc6e44835292b"
+      },
+      {
+        "description": "功能:并行至串行;工作电压:2V~6V;时钟频率(fc):35MHz;元件数:1;",
+        "footprintName": "PDIP-16_L19.7-W6.6-P2.54-LS7.6-BL",
+        "lcsc": "C41349430",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "LX(灵星芯微)",
+        "manufacturerId": "SN74HC165N(LX)",
+        "name": "SN74HC165N(LX)",
+        "score": 3,
+        "symbolName": "SN74HC165N(LX)",
+        "uuid": "494644124daf46ca91257b4358f11887"
+      },
+      {
+        "description": "功能:并行至串行;工作电压:2V~6V;时钟频率(fc):56MHz;元件数:1;",
+        "footprintName": "PDIP-16_L19.2-W6.6-P2.54-LS7.62-BL",
+        "lcsc": "C18723511",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "XBLW(芯伯乐)",
+        "manufacturerId": "SN74HC165N(XBLW)",
+        "name": "SN74HC165N(XBLW)",
+        "score": 3,
+        "symbolName": "SN74HC165N(XBLW)",
+        "uuid": "d2ea266094ff4e6ca08f85b1338d8e0a"
+      },
+      {
+        "description": "功能:并行或串行至串行;工作电压:2V~6V;时钟频率(fc):62MHz;元件数:-;",
+        "footprintName": "SOP-16_L10.3-W5.4-P1.27-LS7.8-BL",
+        "lcsc": "C129935",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "SN74HC165NSR",
+        "name": "SN74HC165NSR",
+        "score": 3,
+        "symbolName": "SN74HC165NSR",
+        "uuid": "9fa39a5beb634321a5e32a6428d03fbd"
+      }
+    ],
+    "count": 5,
+    "query": "SN74HC165N"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 2375,
+  "seqAbandoned": 0
+}

@@ -1,0 +1,1186 @@
+{
+  "report": {
+    "ok": true,
+    "incomplete": false,
+    "coverage": {
+      "complete": true,
+      "componentsInventoryKnown": true,
+      "padsInventoryKnown": true,
+      "componentCount": 22,
+      "totalPads": 147,
+      "knownGeometryPads": 147,
+      "unsupportedGeometryPads": 0,
+      "unknownGeometryPads": 0,
+      "legacyGeometryPads": 0
+    },
+    "score": 0,
+    "verdict": "very-hard",
+    "componentCount": 22,
+    "minGapMil": 5.98,
+    "overlaps": null,
+    "outsideOutline": null,
+    "tightSpacing": null,
+    "silk": [
+      {
+        "type": "silk-over-pad",
+        "level": "WARN",
+        "layer": 4,
+        "designator": "J4",
+        "primitives": [
+          "2be4ef5ead104f23e50"
+        ],
+        "message": "silk text Designator \"J4\" overlaps pad J4.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+        "at": {
+          "x": 1525.6,
+          "y": 2232.3
+        }
+      },
+      {
+        "type": "silk-over-pad",
+        "level": "WARN",
+        "layer": 3,
+        "designator": "C2",
+        "primitives": [
+          "6ac099893758ef3de20"
+        ],
+        "message": "silk text Designator \"C2\" overlaps pad C2.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+        "at": {
+          "x": 2870.2,
+          "y": 2315.9
+        }
+      },
+      {
+        "type": "silk-over-pad",
+        "level": "WARN",
+        "layer": 4,
+        "designator": "U3",
+        "primitives": [
+          "4811f352898ecb6be72"
+        ],
+        "message": "silk text Designator \"U3\" overlaps pad U3.6 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+        "at": {
+          "x": 1783.5,
+          "y": 1198.2
+        }
+      },
+      {
+        "type": "silk-over-pad",
+        "level": "WARN",
+        "layer": 4,
+        "designator": "U3",
+        "primitives": [
+          "e560cebaf240d7b2"
+        ],
+        "message": "silk text 电平 overlaps pad U3.11 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+        "at": {
+          "x": 2153.5,
+          "y": 1398.2
+        }
+      },
+      {
+        "type": "silk-over-pad",
+        "level": "WARN",
+        "layer": 4,
+        "designator": "U2",
+        "primitives": [
+          "aeef9808baf60de0"
+        ],
+        "message": "silk text 采集 overlaps pad U2.12 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+        "at": {
+          "x": 2083.1,
+          "y": 1890
+        }
+      }
+    ],
+    "underShellPairs": [
+      {
+        "type": "under-shell",
+        "a": "C4",
+        "b": "J5",
+        "side": "top",
+        "overlapX": 119.37,
+        "overlapY": 10.24
+      },
+      {
+        "type": "under-shell",
+        "a": "J5",
+        "b": "TP2",
+        "side": "top",
+        "overlapX": 56.97,
+        "overlapY": 70.1
+      }
+    ],
+    "sides": {
+      "bottom": 7,
+      "top": 15
+    },
+    "signalNets": 40,
+    "ratsnestLenMil": 48821.61,
+    "crossingCount": 177,
+    "crossings": [
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "EA_RAW",
+        "x": 1329.93,
+        "y": 777.74
+      },
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "EB_RAW",
+        "x": 1190.57,
+        "y": 802.14
+      },
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "EC_RAW",
+        "x": 1067.17,
+        "y": 823.76
+      },
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "ED_RAW",
+        "x": 1164.1,
+        "y": 806.78
+      },
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "I2C_SCL",
+        "x": 1164.2,
+        "y": 806.76
+      },
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "I2C_SDA",
+        "x": 1268.82,
+        "y": 788.44
+      },
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "IN_A1",
+        "x": 1192.23,
+        "y": 801.85
+      },
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "IN_A2",
+        "x": 1234.51,
+        "y": 794.45
+      },
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "IN_B1",
+        "x": 1134.28,
+        "y": 812
+      },
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "IN_B2",
+        "x": 1111.27,
+        "y": 816.03
+      },
+      {
+        "netA": "DRV3V3_AUX",
+        "netB": "V3V3",
+        "x": 1217.32,
+        "y": 797.46
+      },
+      {
+        "netA": "EA",
+        "netB": "EB",
+        "x": 1968.27,
+        "y": 1495.47
+      },
+      {
+        "netA": "EA",
+        "netB": "EC",
+        "x": 2014.58,
+        "y": 1383.65
+      },
+      {
+        "netA": "EA",
+        "netB": "ED",
+        "x": 2001.95,
+        "y": 1414.15
+      },
+      {
+        "netA": "EA",
+        "netB": "GRAY_CLK",
+        "x": 1837.43,
+        "y": 1811.38
+      },
+      {
+        "netA": "EA",
+        "netB": "GRAY_LD",
+        "x": 1816.28,
+        "y": 1862.46
+      },
+      {
+        "netA": "EA",
+        "netB": "IR_TX_RAW",
+        "x": 2099.36,
+        "y": 1178.93
+      },
+      {
+        "netA": "EA",
+        "netB": "STEER_PWM",
+        "x": 1705.5,
+        "y": 2129.96
+      },
+      {
+        "netA": "EA",
+        "netB": "UART_AUX_TX",
+        "x": 1883.95,
+        "y": 1699.06
+      },
+      {
+        "netA": "EA",
+        "netB": "V3V3",
+        "x": 1755.88,
+        "y": 2008.3
+      },
+      {
+        "netA": "EA",
+        "netB": "V3V3",
+        "x": 1946.14,
+        "y": 1548.89
+      },
+      {
+        "netA": "EA_RAW",
+        "netB": "I2C_SCL",
+        "x": 1102.68,
+        "y": 667.28
+      },
+      {
+        "netA": "EA_RAW",
+        "netB": "I2C_SDA",
+        "x": 1254.7,
+        "y": 741.17
+      },
+      {
+        "netA": "EA_RAW",
+        "netB": "IN_A1",
+        "x": 1138.79,
+        "y": 684.83
+      },
+      {
+        "netA": "EA_RAW",
+        "netB": "IN_A2",
+        "x": 1197.48,
+        "y": 713.36
+      },
+      {
+        "netA": "EA_RAW",
+        "netB": "V3V3",
+        "x": 1744,
+        "y": 979
+      },
+      {
+        "netA": "EA_RAW",
+        "netB": "V5_LOGIC",
+        "x": 1779.04,
+        "y": 996.03
+      },
+      {
+        "netA": "EB",
+        "netB": "EC",
+        "x": 2042.36,
+        "y": 1336.56
+      },
+      {
+        "netA": "EB",
+        "netB": "ED",
+        "x": 2014.58,
+        "y": 1396.15
+      },
+      {
+        "netA": "EB",
+        "netB": "GRAY_LD",
+        "x": 1835.81,
+        "y": 1779.55
+      },
+      {
+        "netA": "EB",
+        "netB": "IR_TX_RAW",
+        "x": 2116.34,
+        "y": 1177.89
+      },
+      {
+        "netA": "EB",
+        "netB": "STEER_PWM",
+        "x": 1677.86,
+        "y": 2118.3
+      },
+      {
+        "netA": "EB",
+        "netB": "UART_AUX_TX",
+        "x": 1875.13,
+        "y": 1695.22
+      },
+      {
+        "netA": "EB",
+        "netB": "V3V3",
+        "x": 1706.96,
+        "y": 2055.88
+      },
+      {
+        "netA": "EB",
+        "netB": "V3V3",
+        "x": 1944.26,
+        "y": 1546.95
+      },
+      {
+        "netA": "EB_RAW",
+        "netB": "I2C_SCL",
+        "x": 1155.79,
+        "y": 787.71
+      },
+      {
+        "netA": "EB_RAW",
+        "netB": "I2C_SDA",
+        "x": 1284.56,
+        "y": 841.15
+      },
+      {
+        "netA": "EB_RAW",
+        "netB": "IN_A1",
+        "x": 1192.78,
+        "y": 803.06
+      },
+      {
+        "netA": "EB_RAW",
+        "netB": "IN_A2",
+        "x": 1249.12,
+        "y": 826.44
+      },
+      {
+        "netA": "EB_RAW",
+        "netB": "IN_B1",
+        "x": 1102.57,
+        "y": 765.63
+      },
+      {
+        "netA": "EB_RAW",
+        "netB": "V3V3",
+        "x": 1636.28,
+        "y": 987.11
+      },
+      {
+        "netA": "EB_RAW",
+        "netB": "V3V3",
+        "x": 1390.65,
+        "y": 885.17
+      },
+      {
+        "netA": "EB_RAW",
+        "netB": "V5_LOGIC",
+        "x": 1660.95,
+        "y": 997.34
+      },
+      {
+        "netA": "EC",
+        "netB": "ED",
+        "x": 1968.27,
+        "y": 1462.13
+      },
+      {
+        "netA": "EC",
+        "netB": "IR_TX_RAW",
+        "x": 2136.72,
+        "y": 1176.65
+      },
+      {
+        "netA": "EC",
+        "netB": "STEER_PWM",
+        "x": 1600.38,
+        "y": 2085.63
+      },
+      {
+        "netA": "EC",
+        "netB": "UART_AUX_TX",
+        "x": 1839.81,
+        "y": 1679.84
+      },
+      {
+        "netA": "EC",
+        "netB": "V3V3",
+        "x": 1928.06,
+        "y": 1530.27
+      },
+      {
+        "netA": "EC_RAW",
+        "netB": "ED_RAW",
+        "x": 1486.03,
+        "y": 984.23
+      },
+      {
+        "netA": "EC_RAW",
+        "netB": "I2C_SCL",
+        "x": 1192.94,
+        "y": 871.94
+      },
+      {
+        "netA": "EC_RAW",
+        "netB": "I2C_SDA",
+        "x": 1306.78,
+        "y": 915.56
+      },
+      {
+        "netA": "EC_RAW",
+        "netB": "IN_A1",
+        "x": 1230.87,
+        "y": 886.48
+      },
+      {
+        "netA": "EC_RAW",
+        "netB": "IN_A2",
+        "x": 1286.22,
+        "y": 907.68
+      },
+      {
+        "netA": "EC_RAW",
+        "netB": "IN_B1",
+        "x": 1168.98,
+        "y": 862.76
+      },
+      {
+        "netA": "EC_RAW",
+        "netB": "IN_B2",
+        "x": 1142.17,
+        "y": 852.49
+      },
+      {
+        "netA": "EC_RAW",
+        "netB": "V3V3",
+        "x": 1597.8,
+        "y": 1027.05
+      },
+      {
+        "netA": "EC_RAW",
+        "netB": "V5_LOGIC",
+        "x": 1524.21,
+        "y": 998.86
+      },
+      {
+        "netA": "ED",
+        "netB": "UART_AUX_TX",
+        "x": 1821.18,
+        "y": 1671.72
+      },
+      {
+        "netA": "ED",
+        "netB": "V3V3",
+        "x": 1923.64,
+        "y": 1525.71
+      },
+      {
+        "netA": "ED_RAW",
+        "netB": "I2C_SCL",
+        "x": 1164.24,
+        "y": 806.86
+      },
+      {
+        "netA": "ED_RAW",
+        "netB": "I2C_SDA",
+        "x": 1296.01,
+        "y": 879.49
+      },
+      {
+        "netA": "ED_RAW",
+        "netB": "IN_A1",
+        "x": 1204.7,
+        "y": 829.16
+      },
+      {
+        "netA": "ED_RAW",
+        "netB": "IN_A2",
+        "x": 1265.73,
+        "y": 862.8
+      },
+      {
+        "netA": "ED_RAW",
+        "netB": "IN_B1",
+        "x": 1110.52,
+        "y": 777.25
+      },
+      {
+        "netA": "ED_RAW",
+        "netB": "IN_B2",
+        "x": 1050.21,
+        "y": 744
+      },
+      {
+        "netA": "ED_RAW",
+        "netB": "V3V3",
+        "x": 1597.8,
+        "y": 1045.84
+      },
+      {
+        "netA": "ED_RAW",
+        "netB": "V5_LOGIC",
+        "x": 1512.8,
+        "y": 998.99
+      },
+      {
+        "netA": "GL1",
+        "netB": "GL2",
+        "x": 1982.12,
+        "y": 2021.84
+      },
+      {
+        "netA": "GL1",
+        "netB": "GL3",
+        "x": 2019.99,
+        "y": 1991.14
+      },
+      {
+        "netA": "GL1",
+        "netB": "GL4",
+        "x": 2057.9,
+        "y": 1960.42
+      },
+      {
+        "netA": "GL1",
+        "netB": "GL5",
+        "x": 1989.33,
+        "y": 2015.99
+      },
+      {
+        "netA": "GL1",
+        "netB": "GL6",
+        "x": 2005.45,
+        "y": 2002.92
+      },
+      {
+        "netA": "GL1",
+        "netB": "GL7",
+        "x": 2006.37,
+        "y": 2002.18
+      },
+      {
+        "netA": "GL1",
+        "netB": "GL8",
+        "x": 1993.95,
+        "y": 2012.24
+      },
+      {
+        "netA": "GL1",
+        "netB": "GRAY_CLK",
+        "x": 1722.7,
+        "y": 2232.06
+      },
+      {
+        "netA": "GL1",
+        "netB": "GRAY_LD",
+        "x": 1730.76,
+        "y": 2225.53
+      },
+      {
+        "netA": "GL1",
+        "netB": "STEER_PWM",
+        "x": 1799.68,
+        "y": 2169.67
+      },
+      {
+        "netA": "GL2",
+        "netB": "GL3",
+        "x": 2037.21,
+        "y": 1949.91
+      },
+      {
+        "netA": "GL2",
+        "netB": "GL4",
+        "x": 2064.78,
+        "y": 1913.92
+      },
+      {
+        "netA": "GL2",
+        "netB": "GL5",
+        "x": 1988.15,
+        "y": 2013.96
+      },
+      {
+        "netA": "GL2",
+        "netB": "GL6",
+        "x": 2000.64,
+        "y": 1997.65
+      },
+      {
+        "netA": "GL2",
+        "netB": "GL7",
+        "x": 2000.53,
+        "y": 1997.79
+      },
+      {
+        "netA": "GL2",
+        "netB": "GL8",
+        "x": 1990.75,
+        "y": 2010.56
+      },
+      {
+        "netA": "GL2",
+        "netB": "STEER_PWM",
+        "x": 1851.98,
+        "y": 2191.72
+      },
+      {
+        "netA": "GL3",
+        "netB": "GL4",
+        "x": 2071.65,
+        "y": 1867.42
+      },
+      {
+        "netA": "GL3",
+        "netB": "GL5",
+        "x": 2001.18,
+        "y": 2036.2
+      },
+      {
+        "netA": "GL3",
+        "netB": "GL6",
+        "x": 2012.05,
+        "y": 2010.16
+      },
+      {
+        "netA": "GL3",
+        "netB": "GL7",
+        "x": 2013.23,
+        "y": 2007.33
+      },
+      {
+        "netA": "GL3",
+        "netB": "GL8",
+        "x": 2008.07,
+        "y": 2019.69
+      },
+      {
+        "netA": "GL3",
+        "netB": "GRAY_DATA",
+        "x": 1946.84,
+        "y": 2166.35
+      },
+      {
+        "netA": "GL3",
+        "netB": "STEER_PWM",
+        "x": 1923.63,
+        "y": 2221.94
+      },
+      {
+        "netA": "GL4",
+        "netB": "GL5",
+        "x": 2037.53,
+        "y": 2098.22
+      },
+      {
+        "netA": "GL4",
+        "netB": "GL6",
+        "x": 2045.17,
+        "y": 2046.49
+      },
+      {
+        "netA": "GL4",
+        "netB": "GL7",
+        "x": 2047.2,
+        "y": 2032.82
+      },
+      {
+        "netA": "GL4",
+        "netB": "GL8",
+        "x": 2046.17,
+        "y": 2039.77
+      },
+      {
+        "netA": "GL4",
+        "netB": "GRAY_DATA",
+        "x": 2040.26,
+        "y": 2079.72
+      },
+      {
+        "netA": "GL5",
+        "netB": "GL6",
+        "x": 1938.91,
+        "y": 1929.94
+      },
+      {
+        "netA": "GL5",
+        "netB": "GL7",
+        "x": 1961.51,
+        "y": 1968.51
+      },
+      {
+        "netA": "GL5",
+        "netB": "GL8",
+        "x": 1984.1,
+        "y": 2007.05
+      },
+      {
+        "netA": "GL5",
+        "netB": "GRAY_DATA",
+        "x": 2031.47,
+        "y": 2087.88
+      },
+      {
+        "netA": "GL5",
+        "netB": "V3V3",
+        "x": 1901.7,
+        "y": 1866.45
+      },
+      {
+        "netA": "GL6",
+        "netB": "GL7",
+        "x": 2001.31,
+        "y": 1998.38
+      },
+      {
+        "netA": "GL6",
+        "netB": "GL8",
+        "x": 2032.47,
+        "y": 2032.55
+      },
+      {
+        "netA": "GL6",
+        "netB": "GRAY_DATA",
+        "x": 2059.34,
+        "y": 2062.03
+      },
+      {
+        "netA": "GL6",
+        "netB": "V3V3",
+        "x": 1890.74,
+        "y": 1877.11
+      },
+      {
+        "netA": "GL7",
+        "netB": "GL8",
+        "x": 2080.76,
+        "y": 2058.01
+      },
+      {
+        "netA": "GL7",
+        "netB": "GRAY_DATA",
+        "x": 2071.32,
+        "y": 2050.92
+      },
+      {
+        "netA": "GL7",
+        "netB": "V3V3",
+        "x": 1868.53,
+        "y": 1898.72
+      },
+      {
+        "netA": "GL8",
+        "netB": "GRAY_DATA",
+        "x": 2069.87,
+        "y": 2052.27
+      },
+      {
+        "netA": "GL8",
+        "netB": "IR_TX",
+        "x": 2325.31,
+        "y": 2186.92
+      },
+      {
+        "netA": "GL8",
+        "netB": "PAN_PWM",
+        "x": 2363.02,
+        "y": 2206.8
+      },
+      {
+        "netA": "GRAY_CLK",
+        "netB": "GRAY_DATA",
+        "x": 1670.81,
+        "y": 2422.3
+      },
+      {
+        "netA": "GRAY_CLK",
+        "netB": "GRAY_LD",
+        "x": 1770.53,
+        "y": 2056.67
+      },
+      {
+        "netA": "GRAY_CLK",
+        "netB": "STEER_PWM",
+        "x": 1745.9,
+        "y": 2146.99
+      },
+      {
+        "netA": "GRAY_CLK",
+        "netB": "V3V3",
+        "x": 1793.78,
+        "y": 1971.43
+      },
+      {
+        "netA": "GRAY_CLK",
+        "netB": "V3V3",
+        "x": 1628.22,
+        "y": 2578.45
+      },
+      {
+        "netA": "GRAY_CLK",
+        "netB": "V_SERVO",
+        "x": 1678.83,
+        "y": 2392.9
+      },
+      {
+        "netA": "GRAY_DATA",
+        "netB": "GRAY_LD",
+        "x": 1688.21,
+        "y": 2406.17
+      },
+      {
+        "netA": "GRAY_DATA",
+        "netB": "STEER_PWM",
+        "x": 1898.38,
+        "y": 2211.29
+      },
+      {
+        "netA": "GRAY_DATA",
+        "netB": "V3V3",
+        "x": 1601.1,
+        "y": 2486.94
+      },
+      {
+        "netA": "GRAY_DATA",
+        "netB": "V_SERVO",
+        "x": 1702.52,
+        "y": 2392.9
+      },
+      {
+        "netA": "GRAY_LD",
+        "netB": "STEER_PWM",
+        "x": 1748.95,
+        "y": 2148.28
+      },
+      {
+        "netA": "GRAY_LD",
+        "netB": "V3V3",
+        "x": 1789.67,
+        "y": 1975.43
+      },
+      {
+        "netA": "GRAY_LD",
+        "netB": "V3V3",
+        "x": 1639.04,
+        "y": 2614.92
+      },
+      {
+        "netA": "GRAY_LD",
+        "netB": "V_SERVO",
+        "x": 1691.34,
+        "y": 2392.9
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "I2C_SDA",
+        "x": 1505.28,
+        "y": 1580.19
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "IN_B1",
+        "x": 1225.07,
+        "y": 944.81
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "IN_B2",
+        "x": 1230.11,
+        "y": 956.24
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "UART_AUX_RX_IN",
+        "x": 1331.31,
+        "y": 1185.72
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "UART_AUX_TX",
+        "x": 1480.11,
+        "y": 1523.12
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "V3V3",
+        "x": 1143.65,
+        "y": 760.18
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "V5_LOGIC",
+        "x": 1250.25,
+        "y": 1001.9
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "IN_A1",
+        "x": 1425.17,
+        "y": 1311.95
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "IN_A2",
+        "x": 1338.85,
+        "y": 1022.93
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "IN_B1",
+        "x": 1385.68,
+        "y": 1179.72
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "IN_B2",
+        "x": 1367.25,
+        "y": 1118.01
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "UART_AUX_RX_IN",
+        "x": 1389.88,
+        "y": 1193.81
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "UART_AUX_TX",
+        "x": 1489.45,
+        "y": 1527.19
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "V3V3",
+        "x": 1281.16,
+        "y": 829.77
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "V5_LOGIC",
+        "x": 1332.3,
+        "y": 1000.99
+      },
+      {
+        "netA": "IN_A1",
+        "netB": "IN_B1",
+        "x": 1322.76,
+        "y": 1087.69
+      },
+      {
+        "netA": "IN_A1",
+        "netB": "IN_B2",
+        "x": 1300.82,
+        "y": 1039.65
+      },
+      {
+        "netA": "IN_A1",
+        "netB": "UART_AUX_RX_IN",
+        "x": 1369.96,
+        "y": 1191.06
+      },
+      {
+        "netA": "IN_A1",
+        "netB": "UART_AUX_TX",
+        "x": 1531.9,
+        "y": 1545.68
+      },
+      {
+        "netA": "IN_A1",
+        "netB": "V3V3",
+        "x": 1182.08,
+        "y": 779.63
+      },
+      {
+        "netA": "IN_A1",
+        "netB": "V5_LOGIC",
+        "x": 1283.41,
+        "y": 1001.53
+      },
+      {
+        "netA": "IN_A2",
+        "netB": "IN_B1",
+        "x": 1460.28,
+        "y": 1288.85
+      },
+      {
+        "netA": "IN_A2",
+        "netB": "IN_B2",
+        "x": 1399.81,
+        "y": 1156.43
+      },
+      {
+        "netA": "IN_A2",
+        "netB": "UART_AUX_RX_IN",
+        "x": 1418.7,
+        "y": 1197.79
+      },
+      {
+        "netA": "IN_A2",
+        "netB": "UART_AUX_TX",
+        "x": 1588.91,
+        "y": 1570.52
+      },
+      {
+        "netA": "IN_A2",
+        "netB": "V3V3",
+        "x": 1241.47,
+        "y": 809.68
+      },
+      {
+        "netA": "IN_A2",
+        "netB": "V5_LOGIC",
+        "x": 1328.85,
+        "y": 1001.03
+      },
+      {
+        "netA": "IN_B1",
+        "netB": "IN_B2",
+        "x": 1244.45,
+        "y": 973.15
+      },
+      {
+        "netA": "IN_B1",
+        "netB": "UART_AUX_RX_IN",
+        "x": 1395.87,
+        "y": 1194.64
+      },
+      {
+        "netA": "IN_B1",
+        "netB": "V3V3",
+        "x": 1075.15,
+        "y": 725.52
+      },
+      {
+        "netA": "IN_B1",
+        "netB": "V5_LOGIC",
+        "x": 1264,
+        "y": 1001.75
+      },
+      {
+        "netA": "IN_B2",
+        "netB": "UART_AUX_RX_IN",
+        "x": 1437.02,
+        "y": 1200.32
+      },
+      {
+        "netA": "IN_B2",
+        "netB": "V3V3",
+        "x": 1004.03,
+        "y": 689.53
+      },
+      {
+        "netA": "IN_B2",
+        "netB": "V5_LOGIC",
+        "x": 1268.65,
+        "y": 1001.7
+      },
+      {
+        "netA": "IR_RX",
+        "netB": "UART_AUX_RX",
+        "x": 2177.6,
+        "y": 1368.46
+      },
+      {
+        "netA": "IR_RX",
+        "netB": "UART_AUX_TX",
+        "x": 2278.28,
+        "y": 1870.87
+      },
+      {
+        "netA": "IR_TX",
+        "netB": "PAN_PWM",
+        "x": 2417.59,
+        "y": 2095.59
+      },
+      {
+        "netA": "IR_TX",
+        "netB": "PAN_SIG",
+        "x": 2494.11,
+        "y": 2019.85
+      },
+      {
+        "netA": "IR_TX",
+        "netB": "V5_LOGIC",
+        "x": 3294.62,
+        "y": 1227.55
+      },
+      {
+        "netA": "IR_TX",
+        "netB": "V_SERVO",
+        "x": 2948.47,
+        "y": 1570.14
+      },
+      {
+        "netA": "IR_TX_RAW",
+        "netB": "V5_LOGIC",
+        "x": 2322.2,
+        "y": 1165.33
+      },
+      {
+        "netA": "IR_TX_RAW",
+        "netB": "V5_LOGIC",
+        "x": 3260.37,
+        "y": 1108.08
+      },
+      {
+        "netA": "IR_TX_RAW",
+        "netB": "V_SERVO",
+        "x": 3071.51,
+        "y": 1119.6
+      },
+      {
+        "netA": "PAN_SIG",
+        "netB": "V_SERVO",
+        "x": 2754.09,
+        "y": 2282
+      },
+      {
+        "netA": "STEER_PWM",
+        "netB": "V3V3",
+        "x": 1653.4,
+        "y": 2107.99
+      },
+      {
+        "netA": "STEER_SIG",
+        "netB": "V3V3",
+        "x": 1319.96,
+        "y": 2272.67
+      },
+      {
+        "netA": "STEER_SIG",
+        "netB": "V_SERVO",
+        "x": 1300.41,
+        "y": 2392.9
+      },
+      {
+        "netA": "UART_AUX_RX_IN",
+        "netB": "V3V3",
+        "x": 1634.27,
+        "y": 1227.58
+      },
+      {
+        "netA": "UART_AUX_TX",
+        "netB": "V3V3",
+        "x": 2015.06,
+        "y": 1756.19
+      },
+      {
+        "netA": "V3V3",
+        "netB": "V5_LOGIC",
+        "x": 1597.8,
+        "y": 998.04
+      },
+      {
+        "netA": "V3V3",
+        "netB": "V_SERVO",
+        "x": 1573.21,
+        "y": 2392.9
+      },
+      {
+        "netA": "V5_LOGIC",
+        "netB": "V_SERVO",
+        "x": 3135.98,
+        "y": 1006.62
+      }
+    ],
+    "summary": "score 0/100 (very-hard): 22 comps [bottom 7 / top 15], 0 short, 0 overlap, 0 off-board, 0 tight; 40 signal nets, ratsnest 48822mil, 177 crossings"
+  }
+}

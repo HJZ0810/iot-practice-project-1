@@ -1,0 +1,17 @@
+{
+  "active": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c"
+  },
+  "opened": {
+    "uuid": "d27e6bbf3eec030f",
+    "type": "pcb",
+    "name": "PCB1",
+    "parent": "3df030ee7bd54103af250c445e56547c",
+    "active": false
+  },
+  "ready": true
+}

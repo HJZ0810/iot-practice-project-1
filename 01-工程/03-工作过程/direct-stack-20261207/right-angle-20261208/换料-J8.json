@@ -1,0 +1,166 @@
+{
+  "id": "req_8033",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T00:36:46.0106879Z",
+  "ok": true,
+  "result": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HX PZ2.54-1x3P WT",
+        "uuid": "c2e456622512f8c1"
+      },
+      "componentType": "part",
+      "designator": "J8",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Manufacturer Part}",
+        "uuid": "c2e456622512f8c1"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HDR-SMD_3P-P2.54-H-M_KH-2.54PH-1X3P-L13.5-WT",
+        "uuid": "ce347253e1eba6cc"
+      },
+      "manufacturer": "hanxia(韩下)",
+      "manufacturerId": "HX PZ2.54-1x3P WT",
+      "mirror": false,
+      "name": "={Manufacturer Part}",
+      "net": "",
+      "otherProperty": {
+        "Circluar Pins/Square Pins": "方针",
+        "Color": "黑色",
+        "Contact Material": "黄铜",
+        "Contact Plating": "金",
+        "Current Rating": "3A",
+        "Datasheet": "https://item.szlcsc.com/datasheet/HX%2520PZ2.54-1x3P%2520WT/48170536.html",
+        "Description": "插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:卧贴;排数:单排;总PIN位数:3P;额定电流:3A;额定电压:1kV;配合针长度:6mm;塑高:2.5mm;端接针长度:-;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;颜色:黑色;",
+        "Insulation Height": "2.5mm",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "配套排母：HX PM2.54-1x3P系列 1x3P 间距:2.54mm 方针 卧贴",
+        "Length of End Connection Pin": "-",
+        "Length of Mating Pin": "6mm",
+        "Mounting Type": "卧贴",
+        "Number of Pins": "3P",
+        "Number of Rows": "单排",
+        "Operating Temperature": "-40℃~+105℃",
+        "PCB Layer": "Default",
+        "Pin Structure": "1x3P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Supplementary Features": "-",
+        "Supplier Footprint": "SMD,P=2.54mm,卧贴",
+        "Voltage Rating (Max)": "1kV"
+      },
+      "primitiveId": "8dc770845a0427e2",
+      "rotation": 0,
+      "subPartName": "HX PZ2.54-1X3P WT.1",
+      "supplier": "LCSC",
+      "supplierId": "C46061676",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HX PZ2.54-1X3P WT",
+        "uuid": "a18468601dc6ee21"
+      },
+      "uniqueId": "gge15",
+      "x": 950,
+      "y": 485
+    },
+    "device": {
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "HX PZ2.54-1x3P WT",
+      "uuid": "d7a53da4ea6544809cebe8918278855e"
+    },
+    "geometryGuard": {
+      "baselineFindings": null,
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "pinDiff": {
+      "added": [],
+      "addedCount": 0,
+      "available": true,
+      "moved": [
+        {
+          "from": {
+            "x": 930,
+            "y": 490
+          },
+          "pinName": "1",
+          "pinNumber": "1",
+          "to": {
+            "x": 930,
+            "y": 495
+          }
+        },
+        {
+          "from": {
+            "x": 970,
+            "y": 485
+          },
+          "pinName": "2",
+          "pinNumber": "2",
+          "to": {
+            "x": 930,
+            "y": 485
+          }
+        },
+        {
+          "from": {
+            "x": 930,
+            "y": 480
+          },
+          "pinName": "3",
+          "pinNumber": "3",
+          "to": {
+            "x": 930,
+            "y": 475
+          }
+        }
+      ],
+      "movedCount": 3,
+      "newCount": 3,
+      "oldCount": 3,
+      "removed": [],
+      "removedCount": 0
+    },
+    "previousDevice": {
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "={Manufacturer Part}",
+      "resolvedVia": "native-device-source",
+      "uuid": "525b5801241b46c7a7e732d2a1f3c1e4"
+    },
+    "previousPrimitiveId": "ee4b7e7f9101cb2a",
+    "primitiveId": "8dc770845a0427e2"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "13cc87eed5e2d531",
+    "documentType": "schematic",
+    "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "13cc87eed5e2d531",
+    "documentType": "schematic",
+    "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "warnings": [
+    "Re-placing minted a new primitiveId; wires on the old pins may need re-drawing — run `sch drc` / `sch check` to confirm connectivity.",
+    "Pin geometry differs from the old device (removed=0, added=0, moved=3) — existing wires will NOT line up; re-wire the affected pins."
+  ],
+  "seq": 1479,
+  "seqAbandoned": 0
+}

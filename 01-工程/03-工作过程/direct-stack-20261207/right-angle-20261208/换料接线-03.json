@@ -1,0 +1,64 @@
+{
+  "connections": [
+    {
+      "kind": "net_label",
+      "net": "GND",
+      "pin": "J5:1"
+    },
+    {
+      "kind": "net_label",
+      "net": "IR_TX",
+      "pin": "J5:2"
+    },
+    {
+      "kind": "net_label",
+      "net": "IR_TX_RAW",
+      "pin": "J5:3"
+    },
+    {
+      "kind": "net_label",
+      "net": "V5_LOGIC",
+      "pin": "J5:4"
+    },
+    {
+      "kind": "net_label",
+      "net": "GND",
+      "pin": "J6:1"
+    },
+    {
+      "kind": "net_label",
+      "net": "BT_TX",
+      "pin": "J6:2"
+    },
+    {
+      "kind": "net_label",
+      "net": "BT_TX_RAW",
+      "pin": "J6:3"
+    },
+    {
+      "kind": "net_label",
+      "net": "V5_LOGIC",
+      "pin": "J6:4"
+    },
+    {
+      "kind": "net_label",
+      "net": "V3V3",
+      "pin": "J7:1"
+    },
+    {
+      "kind": "net_label",
+      "net": "GND",
+      "pin": "J7:2"
+    },
+    {
+      "kind": "net_label",
+      "net": "I2C_SDA",
+      "pin": "J7:3"
+    },
+    {
+      "kind": "net_label",
+      "net": "I2C_SCL",
+      "pin": "J7:4"
+    }
+  ]
+}

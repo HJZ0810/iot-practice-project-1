@@ -1,0 +1,48 @@
+{
+  "id": "req_7811",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T15:42:20.4546311Z",
+  "ok": true,
+  "result": {
+    "applied": [
+      "x",
+      "y"
+    ],
+    "component": {
+      "addIntoBom": true,
+      "designator": "J8",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "HX PZ2.54-1x3P TP-YQ",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "14e6c21d59678583",
+      "rotation": 180,
+      "supplierId": "C41417360",
+      "uniqueId": "gge15",
+      "x": 1358.2677165354332,
+      "y": 2433.0708661417325
+    },
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 1323,
+  "seqAbandoned": 0
+}

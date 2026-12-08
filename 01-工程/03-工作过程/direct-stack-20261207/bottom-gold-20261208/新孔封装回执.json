@@ -1,0 +1,44 @@
+{
+  "id": "req_9262",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:53:58.4310751Z",
+  "ok": true,
+  "result": {
+    "footprint": {
+      "classification": [],
+      "description": "Isolated plated mounting pad with both copper faces exposed",
+      "libraryType": "4",
+      "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+      "name": "EA_AGENT__DOT_M3_PTH_D3_20_OD6_00_ENIG",
+      "otherProperty": {},
+      "uuid": "1cc0877241fe495fbc38a0006c93cd6f"
+    },
+    "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+    "name": "EA_AGENT__DOT_M3_PTH_D3_20_OD6_00_ENIG",
+    "namespace": "EA_AGENT",
+    "requestedName": "DOT M3 PTH D3.20 OD6.00 ENIG",
+    "uuid": "1cc0877241fe495fbc38a0006c93cd6f",
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 2377,
+  "seqAbandoned": 0
+}

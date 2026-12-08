@@ -1,0 +1,105 @@
+{
+  "id": "req_6178",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T14:32:31.526403Z",
+  "ok": true,
+  "result": {
+    "device": {
+      "association": {
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "f0c977ad30ee4ad1952d9e675d3443ab"
+        },
+        "footprintUuid": "f0c977ad30ee4ad1952d9e675d3443ab",
+        "images": [
+          "https://alimg.szlcsc.com/upload/public/product/middle/20240920/3E3D618D4E199A1FEDE270E05DB30F7C.jpg"
+        ],
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "type": 2,
+          "uuid": "0f0aae42dd2f4dd89e74ad3dde2f7b36"
+        },
+        "symbolType": 2,
+        "symbolUuid": "0f0aae42dd2f4dd89e74ad3dde2f7b36"
+      },
+      "classification": [
+        "连接器",
+        "排母"
+      ],
+      "description": "插孔结构:2x4P;间距:2.54mm;行距:2.54mm;圆孔/方孔:方孔;安装方式:立贴;排数:双排;总孔位数:8P;额定电流:3A;额定电压:1kV;插孔方向:顶部;塑高:8.5mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+      "libraryType": "3",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "HX PM2.54-2x4P TP",
+      "property": {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "designator": "U?",
+        "manufacturer": "hanxia(韩下)",
+        "manufacturerId": "HX PM2.54-2x4P TP",
+        "name": "HX PM2.54-2x4P TP",
+        "otherProperty": {
+          "3D Model": "9985920181a74d23a5a8c8a792d361fb",
+          "3D Model Title": "HDR-SMD_8P-P2.54-F-LS-2X4P",
+          "3D Model Transform": "399.999,282.6766,0,0,0,0,0,0,0",
+          "Add into BOM": "yes",
+          "Circular Hole / Square Hole": "方孔",
+          "Contact Material": "黄铜",
+          "Contact Plating": "金",
+          "Convert to PCB": "yes",
+          "Current Rating": "3A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/HX%2520PM2.54-2x4P%2520TP/43189215.html",
+          "Description": "插孔结构:2x4P;间距:2.54mm;行距:2.54mm;圆孔/方孔:方孔;安装方式:立贴;排数:双排;总孔位数:8P;额定电流:3A;额定电压:1kV;插孔方向:顶部;塑高:8.5mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+          "Designator": "U?",
+          "Footprint": "f0c977ad30ee4ad1952d9e675d3443ab",
+          "Holes Direction": "顶部",
+          "Holes Structure": "2x4P",
+          "Insulation Height": "8.5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "2x4P 间距:2.54mm 立贴",
+          "Manufacturer": "hanxia(韩下)",
+          "Manufacturer Part": "HX PM2.54-2x4P TP",
+          "Mounting Type": "立贴",
+          "Name": "={Manufacturer Part}",
+          "Number of Positions": "8P",
+          "Number of Rows": "双排",
+          "Operating Temperature": "-40℃~+105℃",
+          "PIN Length": "-",
+          "Pitch": "2.54mm",
+          "Row Spacing": "2.54mm",
+          "Supplier": "LCSC",
+          "Supplier Footprint": "SMD,P=2.54mm",
+          "Supplier Part": "C41397153",
+          "Symbol": "0f0aae42dd2f4dd89e74ad3dde2f7b36",
+          "Voltage Rating (Max)": "1kV"
+        },
+        "supplier": "LCSC",
+        "supplierId": "C41397153"
+      },
+      "subPartNames": [
+        "HX PM2.54-2X4P TP.1"
+      ],
+      "uuid": "a9fdf513822645ecb458ed1e1237eafc"
+    }
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 264,
+  "seqAbandoned": 0
+}

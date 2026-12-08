@@ -1,0 +1,15 @@
+{
+  "mount_x_delta_mm": 49.931089,
+  "mount_y_delta_mm": 1.370805,
+  "derived_z_face_mm": 12.640049,
+  "assumed_plug_overmold_diameter_mm": 12.0,
+  "plug_plane_exterior_clearance_mm": 1.104,
+  "dc_jack_top_projected_z_gap_mm": 0.44,
+  "mounting_connector_outline_clearance_mm": {
+    "J10": 0.571,
+    "J1": 1.92,
+    "J7": 1.223,
+    "J8": 0.807,
+    "J9": 0.807
+  }
+}

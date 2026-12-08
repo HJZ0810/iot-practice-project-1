@@ -1,0 +1,50 @@
+{
+  "id": "req_6647",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T14:50:48.0465435Z",
+  "ok": true,
+  "result": {
+    "applied": [
+      "layer",
+      "rotation",
+      "x",
+      "y"
+    ],
+    "component": {
+      "addIntoBom": true,
+      "designator": "U2",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "SN74HC165DR",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "6fb08cc7ee8790e9",
+      "rotation": 90,
+      "supplierId": "C61060",
+      "uniqueId": "gge2",
+      "x": 1968.5039370078741,
+      "y": 1614.1732283464567
+    },
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 600,
+  "seqAbandoned": 0
+}

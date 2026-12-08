@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "target": "fdaf987154487a32",
+  "documentType": "schematic",
+  "saved": true,
+  "closed": true,
+  "reloaded": "fdaf987154487a32",
+  "activeRestored": "13cc87eed5e2d531",
+  "startedAt": "2026-12-07T14:54:13.2120132Z",
+  "completedAt": "2026-12-07T14:54:17.6942308Z",
+  "timeSource": "cli-host-observation",
+  "targetContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "fdaf987154487a32",
+    "documentType": "schematic",
+    "tabId": "fdaf987154487a32@3df030ee7bd54103af250c445e56547c"
+  },
+  "finalContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "13cc87eed5e2d531",
+    "documentType": "schematic",
+    "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c"
+  },
+  "readiness": {
+    "ready": true,
+    "scope": "component-inventory-readiness",
+    "active": {
+      "projectUuid": "3df030ee7bd54103af250c445e56547c",
+      "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+      "documentUuid": "fdaf987154487a32",
+      "documentType": "schematic",
+      "tabId": "fdaf987154487a32@3df030ee7bd54103af250c445e56547c"
+    },
+    "componentCount": 20,
+    "componentSha256": "45a874a4bc8a1be4d8536cdac4ef72c97357ce03ba8c87fb8d78607cce9d28c2",
+    "samples": 2,
+    "stableSamples": 2,
+    "requestIds": [
+      "req_6900",
+      "req_6901",
+      "req_6902",
+      "req_6903",
+      "req_6904"
+    ],
+    "observedAt": "2026-12-07T14:54:16.8481652Z"
+  },
+  "steps": [
+    {
+      "stage": "inspect",
+      "action": "document.current",
+      "startedAt": "2026-12-07T14:54:13.2120132Z",
+      "completedAt": "2026-12-07T14:54:13.2215597Z",
+      "requestId": "req_6889",
+      "responseCreatedAt": "2026-12-07T14:54:13.2200498Z",
+      "context": {
+        "projectUuid": "3df030ee7bd54103af250c445e56547c",
+        "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+        "documentUuid": "13cc87eed5e2d531",
+        "documentType": "schematic",
+        "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c"
+      },
+      "ok": true
+    },
+    {
+      "stage": "activate",
+      "action": "document.open",
+      "startedAt": "2026-12-07T14:54:13.2215597Z",
+      "completedAt": "2026-12-07T14:54:14.01324Z",
+      "requestId": "req_6890",
+      "responseCreatedAt": "2026-12-07T14:54:14.0122146Z",
+      "context": {
+        "projectUuid": "3df030ee7bd54103af250c445e56547c",
+        "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+        "documentUuid": "fdaf987154487a32",
+        "documentType": "schematic",
+        "tabId": "fdaf987154487a32@3df030ee7bd54103af250c445e56547c"
+      },
+      "ok": true
+    },
+    {
+      "stage": "inspect",
+      "action": "document.current",
+      "startedAt": "2026-12-07T14:54:14.01324Z",
+      "completedAt": "2026-12-07T14:54:14.0213279Z",
+      "requestId": "req_6891",
+      "responseCreatedAt": "2026-12-07T14:54:14.0202877Z",
+      "context": {
+        "projectUuid": "3df030ee7bd54103af250c445e56547c",
+        "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+        "documentUuid": "fdaf987154487a32",
+        "documentType": "schematic",
+        "tabId": "fdaf987154487a32@3df030ee7bd54103af250c445e56547c"
+      },
+      "ok": true
+    },
+    {
+      "stage": "save",
+      "action": "schematic.save",
+      "startedAt": "2026-12-07T14:54:14.5321405Z",
+      "completedAt": "2026-12-07T14:54:14.5958424Z",
+      "requestId": "req_6896",
+      "responseCreatedAt": "2026-12-07T14:54:14.5936425Z",
+      "context": {
+        "projectUuid": "3df030ee7bd54103af250c445e56547c",
+        "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+        "documentUuid": "fdaf987154487a32",
+        "documentType": "schematic",
+        "tabId": "fdaf987154487a32@3df030ee7bd54103af250c445e56547c"
+      },
+      "ok": true
+    },
+    {
+      "stage": "close",
+      "action": "document.close",
+      "startedAt": "2026-12-07T14:54:14.5958424Z",
+      "completedAt": "2026-12-07T14:54:14.7428912Z",
+      "requestId": "req_6897",
+      "responseCreatedAt": "2026-12-07T14:54:14.7413291Z",
+      "context": {
+        "projectUuid": "3df030ee7bd54103af250c445e56547c",
+        "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+        "documentUuid": "13cc87eed5e2d531",
+        "documentType": "schematic",
+        "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c"
+      },
+      "ok": true
+    },
+    {
+      "stage": "close-settle",
+      "action": "document.current",
+      "startedAt": "2026-12-07T14:54:14.7428912Z",
+      "completedAt": "2026-12-07T14:54:14.9349391Z",
+      "requestId": "req_6898",
+      "responseCreatedAt": "2026-12-07T14:54:14.9339123Z",
+      "context": {
+        "projectUuid": "3df030ee7bd54103af250c445e56547c",
+        "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+        "documentUuid": "13cc87eed5e2d531",
+        "documentType": "schematic",
+        "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c"
+      },
+      "ok": true
+    },
+    {
+      "stage": "reopen",
+      "action": "document.open",
+      "startedAt": "2026-12-07T14:54:14.9349391Z",
+      "completedAt": "2026-12-07T14:54:16.3167788Z",
+      "requestId": "req_6899",
+      "responseCreatedAt": "2026-12-07T14:54:16.3157378Z",
+      "context": {
+        "projectUuid": "3df030ee7bd54103af250c445e56547c",
+        "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+        "documentUuid": "fdaf987154487a32",
+        "documentType": "schematic",
+        "tabId": "fdaf987154487a32@3df030ee7bd54103af250c445e56547c"
+      },
+      "ok": true
+    },
+    {
+      "stage": "ready",
+      "startedAt": "2026-12-07T14:54:16.3167788Z",
+      "completedAt": "2026-12-07T14:54:16.8481652Z",
+      "context": {
+        "projectUuid": "3df030ee7bd54103af250c445e56547c",
+        "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+        "documentUuid": "fdaf987154487a32",
+        "documentType": "schematic",
+        "tabId": "fdaf987154487a32@3df030ee7bd54103af250c445e56547c"
+      },
+      "ok": true
+    },
+    {
+      "stage": "restore",
+      "action": "document.open",
+      "startedAt": "2026-12-07T14:54:16.8481652Z",
+      "completedAt": "2026-12-07T14:54:17.6873917Z",
+      "requestId": "req_6905",
+      "responseCreatedAt": "2026-12-07T14:54:17.6862192Z",
+      "context": {
+        "projectUuid": "3df030ee7bd54103af250c445e56547c",
+        "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+        "documentUuid": "13cc87eed5e2d531",
+        "documentType": "schematic",
+        "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c"
+      },
+      "ok": true
+    },
+    {
+      "stage": "restore-verify",
+      "action": "document.current",
+      "startedAt": "2026-12-07T14:54:17.6873917Z",
+      "completedAt": "2026-12-07T14:54:17.6942308Z",
+      "requestId": "req_6906",
+      "responseCreatedAt": "2026-12-07T14:54:17.6932036Z",
+      "context": {
+        "projectUuid": "3df030ee7bd54103af250c445e56547c",
+        "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+        "documentUuid": "13cc87eed5e2d531",
+        "documentType": "schematic",
+        "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c"
+      },
+      "ok": true
+    }
+  ]
+}

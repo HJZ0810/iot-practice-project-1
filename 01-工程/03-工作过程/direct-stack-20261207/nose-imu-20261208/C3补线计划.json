@@ -1,0 +1,14 @@
+{
+  "connections": [
+    {
+      "pin": "C3:1",
+      "net": "V5_LOGIC",
+      "kind": "net_label"
+    },
+    {
+      "pin": "C3:2",
+      "net": "GND",
+      "kind": "net_label"
+    }
+  ]
+}

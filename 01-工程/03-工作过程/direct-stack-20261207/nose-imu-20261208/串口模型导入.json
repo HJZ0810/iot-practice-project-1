@@ -1,0 +1,46 @@
+{
+  "id": "req_8839",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:27:19.7789711Z",
+  "ok": true,
+  "result": {
+    "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+    "model": {
+      "classification": [],
+      "description": "HX-PZ254-5P-WT-C46061678",
+      "libraryType": "5",
+      "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+      "name": "EA_AGENT__DOT_HANXIA_WT_SMT_RA_5_PIN_C46061678",
+      "uuid": "31632ad5f469468a9c36daa362e38a36"
+    },
+    "name": "EA_AGENT__DOT_HANXIA_WT_SMT_RA_5_PIN_C46061678",
+    "namespace": "EA_AGENT",
+    "requestedName": "DOT Hanxia WT SMT RA 5 pin C46061678",
+    "uuid": "31632ad5f469468a9c36daa362e38a36",
+    "uuids": [
+      "31632ad5f469468a9c36daa362e38a36"
+    ],
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 2179,
+  "seqAbandoned": 0
+}

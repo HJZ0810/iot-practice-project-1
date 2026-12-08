@@ -1,0 +1,14 @@
+{
+  "id": "req_7546",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T15:34:24.1294072Z",
+  "ok": false,
+  "error": {
+    "code": "EDA_CALL_FAILED",
+    "message": "EasyEDA returned no UUID after importing the 3D model."
+  },
+  "seq": 1193,
+  "seqAbandoned": 0
+}

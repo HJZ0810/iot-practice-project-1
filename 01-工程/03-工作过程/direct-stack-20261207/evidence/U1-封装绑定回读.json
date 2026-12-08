@@ -1,0 +1,87 @@
+{
+  "id": "req_6963",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T14:56:55.1040353Z",
+  "ok": true,
+  "result": {
+    "device": {
+      "association": {
+        "footprint": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "uuid": "125b53c03b0a47e8ac82bdf20edf7cbc"
+        },
+        "footprintUuid": "125b53c03b0a47e8ac82bdf20edf7cbc",
+        "images": [
+          ""
+        ],
+        "symbol": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "type": 2,
+          "uuid": "6df05076180f4d7ca1e3bedc3b164d0b"
+        },
+        "symbolType": 2,
+        "symbolUuid": "6df05076180f4d7ca1e3bedc3b164d0b"
+      },
+      "classification": [],
+      "description": "User-selected stand-alone LCKFB ESP32S3R8N8 module, half-hole direct solder",
+      "libraryType": "3",
+      "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+      "name": "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_R05_CASTELLATED",
+      "property": {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "designator": "U",
+        "manufacturer": "LCKFB",
+        "manufacturerId": "LCKFB-ESP32S3R8N8",
+        "name": "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_R05_CASTELLATED",
+        "otherProperty": {
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Datasheet": "https://www.lcsc.com/datasheet/C20626143.pdf",
+          "Description": "User-selected stand-alone LCKFB ESP32S3R8N8 module, half-hole direct solder",
+          "Designator": "U",
+          "Footprint": "125b53c03b0a47e8ac82bdf20edf7cbc",
+          "FootprintName": {
+            "name": "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_R05_SMT40",
+            "source": "",
+            "uuid": "125b53c03b0a47e8ac82bdf20edf7cbc"
+          },
+          "Manufacturer": "LCKFB",
+          "Manufacturer Part": "LCKFB-ESP32S3R8N8",
+          "Name": "",
+          "Symbol": "6df05076180f4d7ca1e3bedc3b164d0b",
+          "SymbolName": {
+            "name": "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_R05_PINOUT",
+            "source": "",
+            "uuid": "6df05076180f4d7ca1e3bedc3b164d0b"
+          }
+        }
+      },
+      "subPartNames": [
+        "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_R05_PINOUT.1"
+      ],
+      "uuid": "a549667bc4ef4f69975b7999e2d446d3"
+    }
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 795,
+  "seqAbandoned": 0
+}

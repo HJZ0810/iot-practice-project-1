@@ -1,0 +1,15 @@
+{
+  "id": "req_9237",
+  "ok": true,
+  "result": {
+    "bytes": 1054298,
+    "format": "epro2",
+    "path": "C:\\Users\\Administrator\\iot-practice-dot\\direct-stack-20261207\\nose-imu-20261208\\物联网实训-R0.7-机头循迹与尾部姿态.epro2",
+    "restoreVerified": false,
+    "sha256": "4f495a5a75f046b9ab47c9a5ff1a7957917bae9197ebded1a5f0ea8f4325215f",
+    "uuid": "3df030ee7bd54103af250c445e56547c",
+    "zipIntegrityVerified": true
+  },
+  "type": "response",
+  "version": "v1"
+}

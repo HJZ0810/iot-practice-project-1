@@ -1,0 +1,48 @@
+{
+  "board_devices": 22,
+  "board_pads": 147,
+  "matching_named_pin_assignments": 128,
+  "holes": [
+    {
+      "hole": "f489e3ea3fe08d57",
+      "keepout": "1ab736ad7f44a2bb",
+      "xy_mm": [
+        8.9,
+        18.1
+      ],
+      "hole_edge_material_mm": 3.321,
+      "standoff_to_drv_mesh_bounds_mm": 10.344,
+      "standoff_to_dc_grip_mm": 4.11
+    },
+    {
+      "hole": "c0e22517bd7d7b97",
+      "keepout": "5a285e7e7a2628ce",
+      "xy_mm": [
+        91.1,
+        18.1
+      ],
+      "hole_edge_material_mm": 3.321,
+      "standoff_to_drv_mesh_bounds_mm": 9.848,
+      "standoff_to_dc_grip_mm": 68.091
+    },
+    {
+      "hole": "9f4db7dde01094fe",
+      "keepout": "a16b04bea1b6075a",
+      "xy_mm": [
+        50.0,
+        92.45
+      ],
+      "hole_edge_material_mm": 1.898,
+      "standoff_to_drv_mesh_bounds_mm": 44.698,
+      "standoff_to_dc_grip_mm": 83.745
+    }
+  ],
+  "u3_to_drv_clearance_mm": 1.088,
+  "tracking_native_connector_height_mm": 6.092,
+  "tracking_body_front_mm": 65.476,
+  "imu_to_12mm_USB_shell_projected_gap_mm": 1.43,
+  "drc": {
+    "Connection Error": 128
+  },
+  "drc_passed": false
+}

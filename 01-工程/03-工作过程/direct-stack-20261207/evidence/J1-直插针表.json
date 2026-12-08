@@ -1,0 +1,44 @@
+{
+  "connections": [
+    {
+      "pin": "J1:1",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J1:2",
+      "kind": "power",
+      "net": "DRV5_IN"
+    },
+    {
+      "pin": "J1:3",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J1:4",
+      "kind": "power",
+      "net": "DRV5_IN"
+    },
+    {
+      "pin": "J1:5",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J1:6",
+      "kind": "power",
+      "net": "DRV5_IN"
+    },
+    {
+      "pin": "J1:7",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J1:8",
+      "kind": "power",
+      "net": "DRV3V3_AUX"
+    }
+  ]
+}

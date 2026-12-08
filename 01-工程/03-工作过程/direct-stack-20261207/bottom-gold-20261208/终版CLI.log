@@ -1,0 +1,4 @@
+✅ 25 component(s), outline=bbox → bottom-gold-20261208/最终PCB.json
+⚠️  outline polygon area is <50% of its bbox (likely an inner cutout, not the board edge) — demoted to the AABB
+⚠️  board outline is an AABB approximation (connector reported outline format implausible-polygon-area) — edge distances on a non-rectangular board are approximate
+pcb drc: native verdict failed; inspect the returned violations

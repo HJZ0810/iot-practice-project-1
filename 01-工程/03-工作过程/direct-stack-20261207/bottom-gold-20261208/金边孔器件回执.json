@@ -1,0 +1,88 @@
+{
+  "id": "req_9272",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:57:06.4552411Z",
+  "ok": true,
+  "result": {
+    "device": {
+      "association": {
+        "footprint": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "uuid": "1cc0877241fe495fbc38a0006c93cd6f"
+        },
+        "footprintUuid": "1cc0877241fe495fbc38a0006c93cd6f",
+        "images": [
+          ""
+        ],
+        "symbol": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "type": 2,
+          "uuid": "8b75bca32efb45469cff7db8572a91b7"
+        },
+        "symbolType": 2,
+        "symbolUuid": "8b75bca32efb45469cff7db8572a91b7"
+      },
+      "classification": [],
+      "description": "",
+      "libraryType": "3",
+      "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+      "name": "EA_AGENT__DOT_M3_PLATED_HOLE_3_20_6_00",
+      "property": {
+        "addIntoBom": false,
+        "addIntoPcb": true,
+        "designator": "H",
+        "name": "EA_AGENT__DOT_M3_PLATED_HOLE_3_20_6_00",
+        "otherProperty": {
+          "Add into BOM": "no",
+          "Convert to PCB": "yes",
+          "Description": "",
+          "Designator": "H",
+          "Footprint": "1cc0877241fe495fbc38a0006c93cd6f",
+          "FootprintName": {
+            "name": "EA_AGENT__DOT_M3_PTH_D3_20_OD6_00_ENIG",
+            "source": "",
+            "uuid": "1cc0877241fe495fbc38a0006c93cd6f"
+          },
+          "Name": "",
+          "Symbol": "8b75bca32efb45469cff7db8572a91b7",
+          "SymbolName": {
+            "name": "EA_AGENT__DOT_PLATED_MECHANICAL_M3",
+            "source": "",
+            "uuid": "8b75bca32efb45469cff7db8572a91b7"
+          }
+        }
+      },
+      "subPartNames": [
+        "EA_AGENT__DOT_PLATED_MECHANICAL_M3.1"
+      ],
+      "uuid": "0d3f6c07455646afbba50b8e22a9e8c2"
+    },
+    "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+    "name": "EA_AGENT__DOT_M3_PLATED_HOLE_3_20_6_00",
+    "namespace": "EA_AGENT",
+    "requestedName": "DOT M3 plated hole 3.20-6.00",
+    "uuid": "0d3f6c07455646afbba50b8e22a9e8c2",
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "8b75bca32efb45469cff7db8572a91b7",
+    "documentType": "symbol",
+    "tabId": "8b75bca32efb45469cff7db8572a91b7@e46f1de9d6fa485bb79ab357d0e37f35",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "8b75bca32efb45469cff7db8572a91b7",
+    "documentType": "symbol",
+    "tabId": "8b75bca32efb45469cff7db8572a91b7@e46f1de9d6fa485bb79ab357d0e37f35",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 2382,
+  "seqAbandoned": 0
+}

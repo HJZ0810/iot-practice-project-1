@@ -1,0 +1,99 @@
+{
+  "id": "req_9450",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T02:03:22.3646428Z",
+  "ok": true,
+  "result": {
+    "device": {
+      "association": {
+        "footprint": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "uuid": "1be9c163ff9b4ff6a5a27ee0b81a149c"
+        },
+        "footprintUuid": "1be9c163ff9b4ff6a5a27ee0b81a149c",
+        "images": [
+          ""
+        ],
+        "symbol": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "type": 2,
+          "uuid": "cde2260a35c144e19a43d6acaaf3bb02"
+        },
+        "symbolType": 2,
+        "symbolUuid": "cde2260a35c144e19a43d6acaaf3bb02"
+      },
+      "classification": [],
+      "description": "Same TI part with 1.00 mm outward pad toe extension",
+      "libraryType": "3",
+      "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+      "name": "EA_AGENT__DOT_TI_SN74HC165DR_HAND_SOLDER",
+      "property": {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "designator": "U",
+        "manufacturer": "Texas Instruments",
+        "manufacturerId": "SN74HC165DR",
+        "name": "EA_AGENT__DOT_TI_SN74HC165DR_HAND_SOLDER",
+        "otherProperty": {
+          "3D Model": "98a1a46902ea43159727d80fd8585429",
+          "3D Model Title": "EA_AGENT__DOT_SN74HC165DR_HAND_SOLDER_PACKAGE",
+          "3D Model Transform": "0, 0, 0, 0, 0, 0, 0, 0, 0",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Description": "Same TI part with 1.00 mm outward pad toe extension",
+          "Designator": "U",
+          "Footprint": "1be9c163ff9b4ff6a5a27ee0b81a149c",
+          "FootprintName": {
+            "name": "EA_AGENT__DOT_SOIC16_1_27MM_HAND_TOE_1MM",
+            "source": "",
+            "uuid": "1be9c163ff9b4ff6a5a27ee0b81a149c"
+          },
+          "Manufacturer": "Texas Instruments",
+          "Manufacturer Part": "SN74HC165DR",
+          "Name": "",
+          "Supplier": "LCSC",
+          "Supplier Part": "C61060",
+          "Symbol": "cde2260a35c144e19a43d6acaaf3bb02",
+          "SymbolName": {
+            "name": "SN74HC165DR",
+            "source": "",
+            "uuid": "cde2260a35c144e19a43d6acaaf3bb02"
+          }
+        },
+        "supplier": "LCSC",
+        "supplierId": "C61060"
+      },
+      "subPartNames": [
+        "SN74HC165DR.1"
+      ],
+      "uuid": "de5d7cf3a3924adf983fa586dc27cb1c"
+    },
+    "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+    "name": "EA_AGENT__DOT_TI_SN74HC165DR_HAND_SOLDER",
+    "namespace": "EA_AGENT",
+    "requestedName": "DOT TI SN74HC165DR HAND SOLDER",
+    "uuid": "de5d7cf3a3924adf983fa586dc27cb1c",
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "1be9c163ff9b4ff6a5a27ee0b81a149c",
+    "documentType": "footprint",
+    "tabId": "1be9c163ff9b4ff6a5a27ee0b81a149c@e46f1de9d6fa485bb79ab357d0e37f35",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "1be9c163ff9b4ff6a5a27ee0b81a149c",
+    "documentType": "footprint",
+    "tabId": "1be9c163ff9b4ff6a5a27ee0b81a149c@e46f1de9d6fa485bb79ab357d0e37f35",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 2470,
+  "seqAbandoned": 0
+}

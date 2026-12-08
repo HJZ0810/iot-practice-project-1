@@ -1,0 +1,34 @@
+{
+  "connections": [
+    {
+      "kind": "net_label",
+      "net": "GND",
+      "pin": "J8:1"
+    },
+    {
+      "kind": "net_label",
+      "net": "V_SERVO",
+      "pin": "J8:2"
+    },
+    {
+      "kind": "net_label",
+      "net": "STEER_SIG",
+      "pin": "J8:3"
+    },
+    {
+      "kind": "net_label",
+      "net": "GND",
+      "pin": "J9:1"
+    },
+    {
+      "kind": "net_label",
+      "net": "V_SERVO",
+      "pin": "J9:2"
+    },
+    {
+      "kind": "net_label",
+      "net": "PAN_SIG",
+      "pin": "J9:3"
+    }
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "id": "req_8836",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:25:07.4843069Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "designator": "C1",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "C1812",
+          "uuid": "63346a6963c2cbe5"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C1812_L4.5-W3.2-H2.6",
+          "raw": "654205cbd64044c4b833fe7af5979bc9|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "654205cbd64044c4b833fe7af5979bc9"
+        },
+        "primitiveId": "916f8d9a8196fc49",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0.0005,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "177.165,125.984,0,0,0,0,0.0005,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 177.165,
+            "y": 125.984,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "C2",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "C1812",
+          "uuid": "63346a6963c2cbe5"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C1812_L4.5-W3.2-H2.6",
+          "raw": "654205cbd64044c4b833fe7af5979bc9|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "654205cbd64044c4b833fe7af5979bc9"
+        },
+        "primitiveId": "6ac099893758ef3d",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0.0005,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "177.165,125.984,0,0,0,0,0.0005,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 177.165,
+            "y": 125.984,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "C3",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "C1812",
+          "uuid": "63346a6963c2cbe5"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C1812_L4.5-W3.2-H2.6",
+          "raw": "654205cbd64044c4b833fe7af5979bc9|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "654205cbd64044c4b833fe7af5979bc9"
+        },
+        "primitiveId": "54d08f209dd73aca",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0.0005,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "177.165,125.984,0,0,0,0,0.0005,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 177.165,
+            "y": 125.984,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "C4",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "CASE-D_7343",
+          "uuid": "abdd45269ef264b7"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CASE-D_L7.3-W4.3-H2.9",
+          "raw": "3c487ab1d88c4f2e8a2894c6a865e5a7|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "3c487ab1d88c4f2e8a2894c6a865e5a7"
+        },
+        "primitiveId": "0b5388aaa115c9fd",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "287.402,169.291,0,180,0,0,0,0,0",
+          "rotation": {
+            "x": 180,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 287.402,
+            "y": 169.291,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "C5",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "C1812",
+          "uuid": "63346a6963c2cbe5"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C1812_L4.5-W3.2-H2.6",
+          "raw": "654205cbd64044c4b833fe7af5979bc9|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "654205cbd64044c4b833fe7af5979bc9"
+        },
+        "primitiveId": "fd378097679eb908",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0.0005,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "177.165,125.984,0,0,0,0,0.0005,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 177.165,
+            "y": 125.984,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "F1",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "F1812",
+          "uuid": "298ef7133f4f051a"
+        },
+        "height": "1.8mm",
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "F1812_L4.5-W3.2-H1.0",
+          "raw": "bca21e458c564d38b781621ca22e660b|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "bca21e458c564d38b781621ca22e660b"
+        },
+        "primitiveId": "7d2f840f4f3dca58",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0.0005,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "177.165,125.984,0,0,0,0,0.0005,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 177.165,
+            "y": 125.984,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "J1",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "HDR-SMD_8P-P2.54-V-F-R2-C4-S7.2",
+          "uuid": "bc4ceb3c39d8ef48"
+        },
+        "height": null,
+        "layer": 2,
+        "model": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "name": "EA_AGENT__DOT_HX_PM254_2X4P_TP_8_90MM",
+          "raw": "2bb3225130d6457f896e5cf9d4aeb444|e46f1de9d6fa485bb79ab357d0e37f35",
+          "uuid": "2bb3225130d6457f896e5cf9d4aeb444"
+        },
+        "primitiveId": "ef42eab537f424e5",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "419.6853,283.4647,350.3939,0,0,0,0,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 419.6853,
+            "y": 283.4647,
+            "z": 350.3939
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "J4",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "CONN-SMD_10P-P2.50_HANXIA_HX-2.54-10P-WT",
+          "uuid": "ba0886b7d1d68390"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-SMD_10P-P2.50_HANXIA_HX-2.54-10P-WT",
+          "raw": "c987fa2e3ef5454684d58b5cdb0d2925|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "c987fa2e3ef5454684d58b5cdb0d2925"
+        },
+        "primitiveId": "2be4ef5ead104f23",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": 0.079,
+            "z": 0
+          },
+          "raw": "1181.1,409.448,0,0,0,0,0,0.079,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 1181.1,
+            "y": 409.448,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "J5",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "CONN-SMD_HX-PZ2.54-1X4P-WT",
+          "uuid": "fbbea4c6e510a1fb"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "name": "EA_AGENT__DOT_HANXIA_WT_SMT_RA_4_PIN_C46061677",
+          "raw": "42bb0e5ad9ec410990b9789f54c9f84e|e46f1de9d6fa485bb79ab357d0e37f35",
+          "uuid": "42bb0e5ad9ec410990b9789f54c9f84e"
+        },
+        "primitiveId": "a2843a9ed24f4f8b",
+        "status": "bound",
+        "transform": null,
+        "transformStatus": "missing"
+      },
+      {
+        "designator": "J6",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "HDR-SMD_5P-P2.54-H-M-W12.8-N",
+          "uuid": "9bf5ac1542ed01fd"
+        },
+        "height": null,
+        "layer": 1,
+        "model": null,
+        "primitiveId": "e333c62aaa565431",
+        "status": "unbound",
+        "transform": null,
+        "transformStatus": "missing"
+      },
+      {
+        "designator": "J7",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "HDR-SMD_8P-P2.54-V-F-S4.7",
+          "uuid": "fcff6bb8fc2c17a4"
+        },
+        "height": null,
+        "layer": 2,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-SMD_8P-P2.54-V-F-S4.7",
+          "raw": "f19322a88380418f9361d0ada4331cbf|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "f19322a88380418f9361d0ada4331cbf"
+        },
+        "primitiveId": "4cb7d9d63fd74f3a",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "799.998,185.039,0,0,0,0,0,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 799.998,
+            "y": 185.039,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "J8",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "HDR-SMD_3P-P2.54-H-M_KH-2.54PH-1X3P-L13.5-WT",
+          "uuid": "ce347253e1eba6cc"
+        },
+        "height": null,
+        "layer": 2,
+        "model": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "name": "EA_AGENT__DOT_HANXIA_WT_SMT_RA_3_PIN_C46061676",
+          "raw": "efb3372857784cbf91c990a31a27cb35|e46f1de9d6fa485bb79ab357d0e37f35",
+          "uuid": "efb3372857784cbf91c990a31a27cb35"
+        },
+        "primitiveId": "b485dce109046d0e",
+        "status": "bound",
+        "transform": null,
+        "transformStatus": "missing"
+      },
+      {
+        "designator": "J9",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "HDR-SMD_3P-P2.54-H-M_KH-2.54PH-1X3P-L13.5-WT",
+          "uuid": "ce347253e1eba6cc"
+        },
+        "height": null,
+        "layer": 2,
+        "model": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "name": "EA_AGENT__DOT_HANXIA_WT_SMT_RA_3_PIN_C46061676",
+          "raw": "efb3372857784cbf91c990a31a27cb35|e46f1de9d6fa485bb79ab357d0e37f35",
+          "uuid": "efb3372857784cbf91c990a31a27cb35"
+        },
+        "primitiveId": "08906c915d2e3508",
+        "status": "bound",
+        "transform": null,
+        "transformStatus": "missing"
+      },
+      {
+        "designator": "J10",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "HDR-SMD_8P-P2.54-V-F-R2-C4-S7.2",
+          "uuid": "bc4ceb3c39d8ef48"
+        },
+        "height": null,
+        "layer": 2,
+        "model": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "name": "EA_AGENT__DOT_HX_PM254_2X4P_TP_8_90MM",
+          "raw": "2bb3225130d6457f896e5cf9d4aeb444|e46f1de9d6fa485bb79ab357d0e37f35",
+          "uuid": "2bb3225130d6457f896e5cf9d4aeb444"
+        },
+        "primitiveId": "218121122abddd02",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "419.6853,283.4647,350.3939,0,0,0,0,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 419.6853,
+            "y": 283.4647,
+            "z": 350.3939
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "R1",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "R2010",
+          "uuid": "3b694ca541c70733"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R2010_L5.0-W2.5-H0.6",
+          "raw": "dbc57748ea604fd2b52740a9d4619b5e|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "dbc57748ea604fd2b52740a9d4619b5e"
+        },
+        "primitiveId": "d549262a599a8fb0",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": -0.0005,
+            "z": 0
+          },
+          "raw": "196.85,98.425,0,0,0,0,0,-0.0005,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 196.85,
+            "y": 98.425,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "R2",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "R2010",
+          "uuid": "3b694ca541c70733"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R2010_L5.0-W2.5-H0.6",
+          "raw": "dbc57748ea604fd2b52740a9d4619b5e|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "dbc57748ea604fd2b52740a9d4619b5e"
+        },
+        "primitiveId": "2ed49b9f4f9f3b68",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": -0.0005,
+            "z": 0
+          },
+          "raw": "196.85,98.425,0,0,0,0,0,-0.0005,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 196.85,
+            "y": 98.425,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "R6",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "R2512",
+          "uuid": "7a7485b62bdf8fd9"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R2512_L6.3-W3.2-H0.6",
+          "raw": "954b67263d9e4f3582d8de3f8c846421|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "954b67263d9e4f3582d8de3f8c846421"
+        },
+        "primitiveId": "2e1f0872ecd35ff8",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": -0.0005,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "248.031,125.984,0,0,0,0,-0.0005,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 248.031,
+            "y": 125.984,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "TP1",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "TEST-SMD_L2.7-W1.0",
+          "uuid": "8b2121236ef19926"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TEST-SMD_L2.7-W1.0",
+          "raw": "81281eb29232457a940d4ddaa05136d7|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "81281eb29232457a940d4ddaa05136d7"
+        },
+        "primitiveId": "bc73abad6d05e4d9",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "104.94,40,0,0,0,0,0,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 104.94,
+            "y": 40,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "TP2",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "TEST-SMD_L2.7-W1.0",
+          "uuid": "8b2121236ef19926"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TEST-SMD_L2.7-W1.0",
+          "raw": "81281eb29232457a940d4ddaa05136d7|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "81281eb29232457a940d4ddaa05136d7"
+        },
+        "primitiveId": "902afa8bb4c54777",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "104.94,40,0,0,0,0,0,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 104.94,
+            "y": 40,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "U1",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_R05_SMT40",
+          "uuid": "07be9d71390b082f"
+        },
+        "height": null,
+        "layer": 1,
+        "model": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "name": "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_MECHANICAL_USB_C",
+          "raw": "9b8ae43f801b423bbeeb9eafa4e7af6e|e46f1de9d6fa485bb79ab357d0e37f35",
+          "uuid": "9b8ae43f801b423bbeeb9eafa4e7af6e"
+        },
+        "primitiveId": "560cc8e582cee9b2",
+        "status": "bound",
+        "transform": null,
+        "transformStatus": "missing"
+      },
+      {
+        "designator": "U2",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "SOP-16_L10.0-W3.9-P1.27-LS6.0-BL",
+          "uuid": "6b8d3b9ebdff99c2"
+        },
+        "height": null,
+        "layer": 2,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOP-16_L9.9-W3.9-H1.5-LS6.0-P1.27",
+          "raw": "3361a6792abf4a8f8fbca4f1924a67ee|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "3361a6792abf4a8f8fbca4f1924a67ee"
+        },
+        "primitiveId": "6fb08cc7ee8790e9",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "240.39054,393.7,0,90,0,0,0,0,0",
+          "rotation": {
+            "x": 90,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 240.39054,
+            "y": 393.7,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      },
+      {
+        "designator": "U3",
+        "footprint": {
+          "libraryUuid": "3df030ee7bd54103af250c445e56547c",
+          "name": "SOIC-20_L12.8-W7.5-P1.27-LS10.3-BL",
+          "uuid": "aa266d660d66e9fe"
+        },
+        "height": null,
+        "layer": 2,
+        "model": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOIC-20_L12.8-W7.5-P1.27-LS10.3-BL",
+          "raw": "be83339ec5a249fcbaf5e52530400548|0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "be83339ec5a249fcbaf5e52530400548"
+        },
+        "primitiveId": "4811f352898ecb6b",
+        "status": "bound",
+        "transform": {
+          "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "raw": "503.936,406.2984,0,0,0,0,0,0,0",
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size": {
+            "x": 503.936,
+            "y": 406.2984,
+            "z": 0
+          }
+        },
+        "transformStatus": "ok"
+      }
+    ],
+    "rotationUnit": "deg",
+    "summary": {
+      "bound": 21,
+      "total": 22,
+      "unbound": 1,
+      "unknown": 0
+    },
+    "transformMapping": "inferred",
+    "transformUnit": "mil"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "staleRisk": "PCB was mutated by pcb.import_changes since the last reload — pcb.model3d.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable",
+  "seq": 2178,
+  "seqAbandoned": 0
+}

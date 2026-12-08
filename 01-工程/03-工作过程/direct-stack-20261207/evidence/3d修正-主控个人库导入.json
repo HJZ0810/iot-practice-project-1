@@ -1,0 +1,46 @@
+{
+  "id": "req_7557",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T15:35:41.5498255Z",
+  "ok": true,
+  "result": {
+    "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+    "model": {
+      "classification": [],
+      "description": "C20626143 envelope 51.66 x 20.32 mm plus USB-C, based on official photo/drawing",
+      "libraryType": "5",
+      "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+      "name": "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_MECHANICAL_USB_C",
+      "uuid": "9b8ae43f801b423bbeeb9eafa4e7af6e"
+    },
+    "name": "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_MECHANICAL_USB_C",
+    "namespace": "EA_AGENT",
+    "requestedName": "DOT LCKFB ESP32S3R8N8 mechanical USB-C",
+    "uuid": "9b8ae43f801b423bbeeb9eafa4e7af6e",
+    "uuids": [
+      "9b8ae43f801b423bbeeb9eafa4e7af6e"
+    ],
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 1197,
+  "seqAbandoned": 0
+}

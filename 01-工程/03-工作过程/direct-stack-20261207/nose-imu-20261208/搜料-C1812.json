@@ -1,0 +1,161 @@
+{
+  "id": "req_8448",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:14:51.4869247Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "容值:100nF;精度:±5%;额定电压:100V;温度系数:C0G;",
+        "footprintName": "C1812",
+        "lcsc": "C2173106",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "KEMET(基美)",
+        "manufacturerId": "C1812C104J1GACAUTO",
+        "name": "C1812C104J1GACAUTO",
+        "score": 6,
+        "symbolName": "C1812C104J1GACAUTO",
+        "uuid": "0ca97d1f29a74c05b0ae55805a8a5d9a",
+        "value": "100nF"
+      },
+      {
+        "description": "容值:100nF;精度:±5%;额定电压:200V;温度系数:C0G;",
+        "footprintName": "C1812",
+        "lcsc": "C1883420",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "KEMET(基美)",
+        "manufacturerId": "C1812C104J2GAC7800",
+        "name": "C1812C104J2GAC7800",
+        "score": 6,
+        "symbolName": "C1812C104J2GAC7800",
+        "uuid": "4d63915b0d6b4ef09cce25e639fef2bf",
+        "value": "100nF"
+      },
+      {
+        "description": "容值:100nF;精度:±20%;额定电压:1kV;材质(温度系数):X7R;",
+        "footprintName": "C1812",
+        "lcsc": "C6522847",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "KEMET(基美)",
+        "manufacturerId": "C1812C104MDRAC7800",
+        "name": "C1812C104MDRAC7800",
+        "score": 6,
+        "symbolName": "C1812C104MDRAC7800",
+        "uuid": "3e06d356e5a64ba8aa403cf742bfeb76",
+        "value": "100nF"
+      },
+      {
+        "description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:C0G;",
+        "footprintName": "C1812",
+        "lcsc": "C3856740",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TDK",
+        "manufacturerId": "C4532C0G1H104K200KA",
+        "name": "C4532C0G1H104K200KA",
+        "score": 5,
+        "symbolName": "C4532C0G1H104K200KA",
+        "uuid": "c2bd9797a9464e258a91257393f6a303",
+        "value": "100nF"
+      },
+      {
+        "description": "容值:100nF;精度:±20%;额定电压:630V;温度系数:X7R;",
+        "footprintName": "C1812",
+        "lcsc": "C3863707",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TDK",
+        "manufacturerId": "C4532X7R2J104M230KE",
+        "name": "C4532X7R2J104M230KE",
+        "score": 5,
+        "symbolName": "C4532X7R2J104M230KE",
+        "uuid": "9d48dce0c30f48919a723a87d3556dec",
+        "value": "100nF"
+      },
+      {
+        "description": "容值:100nF;精度:±5%;额定电压:250V;材质(温度系数):-;",
+        "footprintName": "C1812",
+        "lcsc": "C3890459",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TDK",
+        "manufacturerId": "C4532CH2E104J320KN",
+        "name": "C4532CH2E104J320KN",
+        "score": 5,
+        "symbolName": "C4532CH2E104J320KN",
+        "uuid": "2140f21932a4462abeb6ec41ae97d700",
+        "value": "100nF"
+      },
+      {
+        "description": "容值:100nF;精度:±10%;额定电压:100V;温度系数:-;",
+        "footprintName": "C1812",
+        "lcsc": "C7226451",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TDK",
+        "manufacturerId": "C4532CH2A104K320KA",
+        "name": "C4532CH2A104K320KA",
+        "score": 5,
+        "symbolName": "C4532CH2A104K320KA",
+        "uuid": "e26524e9a0dd4d7894d27e87fc99056e",
+        "value": "100nF"
+      },
+      {
+        "description": "容值:100nF;精度:±20%;额定电压:50V;温度系数:-;",
+        "footprintName": "C1812",
+        "lcsc": "C2335954",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "VISHAY(威世)",
+        "manufacturerId": "CDR34BX104AMZMAT",
+        "name": "CDR34BX104AMZMAT",
+        "score": 5,
+        "symbolName": "CDR34BX104AMZMAT",
+        "uuid": "4c27f02588d3456c98fdb052a93998a5",
+        "value": "100nF"
+      },
+      {
+        "description": "",
+        "footprintName": "F1812",
+        "lcsc": "C9900017734",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "1812",
+        "name": "1812",
+        "score": 3,
+        "symbolName": "1812",
+        "uuid": "47e0aceb0a7f4560b63dbcda8fa11fbc"
+      },
+      {
+        "description": "",
+        "footprintName": "CAP-TH_L13.0-W6.0-P10.00-D0.6",
+        "lcsc": "C9900014948",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "MPP104K1000D131206B1015",
+        "name": "MPP104K1000D131206B1015",
+        "score": 0,
+        "symbolName": "MPP104K1000D131206B1015_C9900014948",
+        "uuid": "f4031ec0d8584b6b8c275c860e9e1d81"
+      }
+    ],
+    "count": 10,
+    "query": "100nF 1812"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 1787,
+  "seqAbandoned": 0
+}

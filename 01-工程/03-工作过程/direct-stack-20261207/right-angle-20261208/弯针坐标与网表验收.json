@@ -1,0 +1,225 @@
+{
+  "project": "3df030ee7bd54103af250c445e56547c",
+  "pcb_components": 22,
+  "pcb_pads": 142,
+  "sch_pcb_named_pin_assignments": 126,
+  "native_drc_unrouted_connections": 125,
+  "native_drc_other": 0,
+  "contacts": {
+    "J5": {
+      "layer": 1,
+      "outward_axis": [
+        0.5874373625791596,
+        0.8092696367997757
+      ],
+      "face_center_mm": [
+        79.70845699053439,
+        40.190793814238035
+      ],
+      "plug_swept_clearance_mm": 0.7801,
+      "pad_edge_clearance_mm": 3.5991,
+      "assembled_height_from_board_mm": 3.1902,
+      "smd_pads_no_hole": 4,
+      "pins_evidence": [
+        {
+          "pad": 1,
+          "net": "GND",
+          "tip_extension_from_pad_row_mm": 11.9467,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        },
+        {
+          "pad": 2,
+          "net": "IR_TX",
+          "tip_extension_from_pad_row_mm": 11.9467,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        },
+        {
+          "pad": 3,
+          "net": "IR_TX_RAW",
+          "tip_extension_from_pad_row_mm": 11.9468,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        },
+        {
+          "pad": 4,
+          "net": "V5_LOGIC",
+          "tip_extension_from_pad_row_mm": 11.9468,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        }
+      ]
+    },
+    "J6": {
+      "layer": 1,
+      "outward_axis": [
+        -0.5874374059752671,
+        0.8092696052991546
+      ],
+      "face_center_mm": [
+        20.291549232179644,
+        40.19050917028556
+      ],
+      "plug_swept_clearance_mm": 0.7799,
+      "pad_edge_clearance_mm": 3.599,
+      "assembled_height_from_board_mm": 3.1902,
+      "smd_pads_no_hole": 4,
+      "pins_evidence": [
+        {
+          "pad": 1,
+          "net": "GND",
+          "tip_extension_from_pad_row_mm": 11.9464,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        },
+        {
+          "pad": 2,
+          "net": "BT_TX",
+          "tip_extension_from_pad_row_mm": 11.9464,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        },
+        {
+          "pad": 3,
+          "net": "BT_TX_RAW",
+          "tip_extension_from_pad_row_mm": 11.9464,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        },
+        {
+          "pad": 4,
+          "net": "V5_LOGIC",
+          "tip_extension_from_pad_row_mm": 11.9464,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        }
+      ]
+    },
+    "J7": {
+      "layer": 2,
+      "outward_axis": [
+        0.5874373625791596,
+        0.8092696367997757
+      ],
+      "face_center_mm": [
+        90.96816441243114,
+        32.018823723590884
+      ],
+      "plug_swept_clearance_mm": 0.7813,
+      "pad_edge_clearance_mm": 3.5974,
+      "assembled_height_from_board_mm": 3.1902,
+      "smd_pads_no_hole": 4,
+      "pins_evidence": [
+        {
+          "pad": 1,
+          "net": "V3V3",
+          "tip_extension_from_pad_row_mm": 11.9466,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        },
+        {
+          "pad": 2,
+          "net": "GND",
+          "tip_extension_from_pad_row_mm": 11.9466,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        },
+        {
+          "pad": 3,
+          "net": "I2C_SDA",
+          "tip_extension_from_pad_row_mm": 11.9466,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        },
+        {
+          "pad": 4,
+          "net": "I2C_SCL",
+          "tip_extension_from_pad_row_mm": 11.9466,
+          "axis_depth_from_surface_mm": 1.1902,
+          "evidence_vertices": 2
+        }
+      ]
+    },
+    "J8": {
+      "layer": 2,
+      "outward_axis": [
+        -0.6403951738298872,
+        0.7680455854540073
+      ],
+      "face_center_mm": [
+        30.618991068948333,
+        66.87342836951387
+      ],
+      "plug_swept_clearance_mm": 0.8294,
+      "pad_edge_clearance_mm": 1.9112,
+      "assembled_height_from_board_mm": 3.1757,
+      "smd_pads_no_hole": 3,
+      "pins_evidence": [
+        {
+          "pad": 1,
+          "net": "GND",
+          "tip_extension_from_pad_row_mm": 11.9717,
+          "axis_depth_from_surface_mm": 1.17,
+          "evidence_vertices": 4
+        },
+        {
+          "pad": 2,
+          "net": "V_SERVO",
+          "tip_extension_from_pad_row_mm": 11.9717,
+          "axis_depth_from_surface_mm": 1.1757,
+          "evidence_vertices": 4
+        },
+        {
+          "pad": 3,
+          "net": "STEER_SIG",
+          "tip_extension_from_pad_row_mm": 11.9717,
+          "axis_depth_from_surface_mm": 1.17,
+          "evidence_vertices": 4
+        }
+      ]
+    },
+    "J9": {
+      "layer": 2,
+      "outward_axis": [
+        0.6403950991242079,
+        0.7680456477434762
+      ],
+      "face_center_mm": [
+        69.38227224420851,
+        66.87061341144472
+      ],
+      "plug_swept_clearance_mm": 0.8268,
+      "pad_edge_clearance_mm": 1.9092,
+      "assembled_height_from_board_mm": 3.1757,
+      "smd_pads_no_hole": 3,
+      "pins_evidence": [
+        {
+          "pad": 1,
+          "net": "GND",
+          "tip_extension_from_pad_row_mm": 11.9714,
+          "axis_depth_from_surface_mm": 1.17,
+          "evidence_vertices": 4
+        },
+        {
+          "pad": 2,
+          "net": "V_SERVO",
+          "tip_extension_from_pad_row_mm": 11.9714,
+          "axis_depth_from_surface_mm": 1.1757,
+          "evidence_vertices": 4
+        },
+        {
+          "pad": 3,
+          "net": "PAN_SIG",
+          "tip_extension_from_pad_row_mm": 11.9714,
+          "axis_depth_from_surface_mm": 1.17,
+          "evidence_vertices": 4
+        }
+      ]
+    }
+  },
+  "native_obj_board_face_mm": {
+    "top": 0.0,
+    "floor": -1.647323619738149
+  }
+}

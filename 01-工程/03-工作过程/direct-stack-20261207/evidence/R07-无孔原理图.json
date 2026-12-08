@@ -1,0 +1,3165 @@
+{
+  "schemaVersion": "1.4",
+  "projectId": "3df030ee7bd54103af250c445e56547c",
+  "components": [
+    {
+      "id": "cmp-C1",
+      "uniqueId": "gge4",
+      "ref": "C1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "254c1c1ee9cd4d7abb951126c0b1ed14",
+        "name": "={Value}"
+      },
+      "footprint": "b2d10a0469c8da51",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C1206",
+        "uuid": "b2d10a0469c8da51"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 630,
+          "y": 405
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 670,
+          "y": 405
+        }
+      ],
+      "placement": {
+        "x": 650,
+        "y": 405,
+        "bbox": {
+          "minX": 639.5,
+          "minY": 396.5,
+          "maxX": 660.5,
+          "maxY": 413.5
+        }
+      },
+      "pageId": "1bb11994f2a8b7ed",
+      "pageName": "01 主控与循迹"
+    },
+    {
+      "id": "cmp-C2",
+      "uniqueId": "gge5",
+      "ref": "C2",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "254c1c1ee9cd4d7abb951126c0b1ed14",
+        "name": "={Value}"
+      },
+      "footprint": "b2d10a0469c8da51",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C1206",
+        "uuid": "b2d10a0469c8da51"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 630,
+          "y": 295
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 670,
+          "y": 295
+        }
+      ],
+      "placement": {
+        "x": 650,
+        "y": 295,
+        "bbox": {
+          "minX": 639.5,
+          "minY": 286.5,
+          "maxX": 660.5,
+          "maxY": 303.5
+        }
+      },
+      "pageId": "1bb11994f2a8b7ed",
+      "pageName": "01 主控与循迹"
+    },
+    {
+      "id": "cmp-C3",
+      "uniqueId": "gge35",
+      "ref": "C3",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "e8957b0204874befa3e6fd6a3f447d90",
+        "name": "={Value}"
+      },
+      "footprint": "9f47f03287edad4c",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C1210",
+        "uuid": "9f47f03287edad4c"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 885,
+          "y": 655
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 915,
+          "y": 655
+        }
+      ],
+      "placement": {
+        "x": 900,
+        "y": 655,
+        "bbox": {
+          "minX": 894.5,
+          "minY": 646.5,
+          "maxX": 905.5,
+          "maxY": 663.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-C4",
+      "uniqueId": "gge36",
+      "ref": "C4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "b4fd13d3fe934c37a5adf9cdb0bdb369",
+        "name": "={Value}"
+      },
+      "footprint": "abdd45269ef264b7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CASE-D_7343",
+        "uuid": "abdd45269ef264b7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 445,
+          "y": 325
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 415,
+          "y": 325
+        }
+      ],
+      "placement": {
+        "x": 430,
+        "y": 325,
+        "bbox": {
+          "minX": 424.5,
+          "minY": 316.5,
+          "maxX": 440.5,
+          "maxY": 333.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-C5",
+      "uniqueId": "gge23",
+      "ref": "C5",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "254c1c1ee9cd4d7abb951126c0b1ed14",
+        "name": "={Value}"
+      },
+      "footprint": "b2d10a0469c8da51",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C1206",
+        "uuid": "b2d10a0469c8da51"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 510,
+          "y": 440
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 550,
+          "y": 440
+        }
+      ],
+      "placement": {
+        "x": 530,
+        "y": 440,
+        "bbox": {
+          "minX": 519.5,
+          "minY": 431.5,
+          "maxX": 540.5,
+          "maxY": 448.5
+        }
+      },
+      "pageId": "fdaf987154487a32",
+      "pageName": "03 外设与电平"
+    },
+    {
+      "id": "cmp-F1",
+      "uniqueId": "gge10",
+      "ref": "F1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "03aef31cb65a4731a1609a3f01661179",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "298ef7133f4f051a",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "F1812",
+        "uuid": "298ef7133f4f051a"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 630,
+          "y": 665
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 670,
+          "y": 665
+        }
+      ],
+      "placement": {
+        "x": 650,
+        "y": 665,
+        "bbox": {
+          "minX": 636.5,
+          "minY": 661.5,
+          "maxX": 663.5,
+          "maxY": 668.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-J1",
+      "uniqueId": "gge34",
+      "ref": "J1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "a9fdf513822645ecb458ed1e1237eafc",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "bc4ceb3c39d8ef48",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HDR-SMD_8P-P2.54-V-F-R2-C4-S7.2",
+        "uuid": "bc4ceb3c39d8ef48"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 240,
+          "y": 655
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 280,
+          "y": 655
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "x": 240,
+          "y": 645
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "x": 280,
+          "y": 645
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "x": 240,
+          "y": 635
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "x": 280,
+          "y": 635
+        },
+        {
+          "number": "7",
+          "name": "7",
+          "x": 240,
+          "y": 625
+        },
+        {
+          "number": "8",
+          "name": "8",
+          "x": 280,
+          "y": 625
+        }
+      ],
+      "placement": {
+        "x": 260,
+        "y": 640,
+        "bbox": {
+          "minX": 249.5,
+          "minY": 614.5,
+          "maxX": 270.5,
+          "maxY": 665.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-J10",
+      "uniqueId": "gge37",
+      "ref": "J10",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "a9fdf513822645ecb458ed1e1237eafc",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "bc4ceb3c39d8ef48",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HDR-SMD_8P-P2.54-V-F-R2-C4-S7.2",
+        "uuid": "bc4ceb3c39d8ef48"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 235,
+          "y": 665
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 275,
+          "y": 665
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "x": 235,
+          "y": 655
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "x": 275,
+          "y": 655
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "x": 235,
+          "y": 645
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "x": 275,
+          "y": 645
+        },
+        {
+          "number": "7",
+          "name": "7",
+          "x": 235,
+          "y": 635
+        },
+        {
+          "number": "8",
+          "name": "8",
+          "x": 275,
+          "y": 635
+        }
+      ],
+      "placement": {
+        "x": 255,
+        "y": 650,
+        "bbox": {
+          "minX": 244.5,
+          "minY": 624.5,
+          "maxX": 265.5,
+          "maxY": 675.5
+        }
+      },
+      "pageId": "fdaf987154487a32",
+      "pageName": "03 外设与电平"
+    },
+    {
+      "id": "cmp-J4",
+      "uniqueId": "gge31",
+      "ref": "J4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "774b69609c4f420287085e1adbe90b33",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "ba0886b7d1d68390",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-SMD_10P-P2.50_HANXIA_HX-2.54-10P-WT",
+        "uuid": "ba0886b7d1d68390"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 950,
+          "y": 695
+        },
+        {
+          "number": "10",
+          "name": "10",
+          "x": 950,
+          "y": 605
+        },
+        {
+          "number": "11",
+          "name": "11",
+          "noConnected": true,
+          "x": 980,
+          "y": 585
+        },
+        {
+          "number": "12",
+          "name": "12",
+          "noConnected": true,
+          "x": 980,
+          "y": 715
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 950,
+          "y": 685
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "x": 950,
+          "y": 675
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "x": 950,
+          "y": 665
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "x": 950,
+          "y": 655
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "x": 950,
+          "y": 645
+        },
+        {
+          "number": "7",
+          "name": "7",
+          "x": 950,
+          "y": 635
+        },
+        {
+          "number": "8",
+          "name": "8",
+          "x": 950,
+          "y": 625
+        },
+        {
+          "number": "9",
+          "name": "9",
+          "x": 950,
+          "y": 615
+        }
+      ],
+      "placement": {
+        "x": 965,
+        "y": 650,
+        "bbox": {
+          "minX": 959.5,
+          "minY": 594.5,
+          "maxX": 985.5,
+          "maxY": 705.5
+        }
+      },
+      "pageId": "1bb11994f2a8b7ed",
+      "pageName": "01 主控与循迹"
+    },
+    {
+      "id": "cmp-J5",
+      "uniqueId": "gge19",
+      "ref": "J5",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "ab50bb176fc749c9926a1d83887063a4",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "4d44565686a6aa79",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-SMD_S4B-XH-SM4-TB-LF-SN",
+        "uuid": "4d44565686a6aa79"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 850,
+          "y": 655
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 850,
+          "y": 645
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "x": 850,
+          "y": 635
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "x": 850,
+          "y": 625
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "noConnected": true,
+          "x": 880,
+          "y": 605
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "noConnected": true,
+          "x": 880,
+          "y": 675
+        }
+      ],
+      "placement": {
+        "x": 870,
+        "y": 640,
+        "bbox": {
+          "minX": 859.5,
+          "minY": 614.5,
+          "maxX": 890.5,
+          "maxY": 665.5
+        }
+      },
+      "pageId": "fdaf987154487a32",
+      "pageName": "03 外设与电平"
+    },
+    {
+      "id": "cmp-J6",
+      "uniqueId": "gge20",
+      "ref": "J6",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "ab50bb176fc749c9926a1d83887063a4",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "4d44565686a6aa79",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-SMD_S4B-XH-SM4-TB-LF-SN",
+        "uuid": "4d44565686a6aa79"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 850,
+          "y": 485
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 850,
+          "y": 475
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "x": 850,
+          "y": 465
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "x": 850,
+          "y": 455
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "noConnected": true,
+          "x": 880,
+          "y": 435
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "noConnected": true,
+          "x": 880,
+          "y": 505
+        }
+      ],
+      "placement": {
+        "x": 870,
+        "y": 470,
+        "bbox": {
+          "minX": 859.5,
+          "minY": 444.5,
+          "maxX": 890.5,
+          "maxY": 495.5
+        }
+      },
+      "pageId": "fdaf987154487a32",
+      "pageName": "03 外设与电平"
+    },
+    {
+      "id": "cmp-J7",
+      "uniqueId": "gge41",
+      "ref": "J7",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "ae3e0c55c2924cd3915266de114a8751",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "33050bb1133c4a17",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-SMD_HX-PZ2.54-1X4P-TP-YQ",
+        "uuid": "33050bb1133c4a17"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 310,
+          "y": 395
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 370,
+          "y": 390
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "x": 310,
+          "y": 380
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "x": 370,
+          "y": 375
+        }
+      ],
+      "placement": {
+        "x": 340,
+        "y": 390,
+        "bbox": {
+          "minX": 319.5,
+          "minY": 364.5,
+          "maxX": 360.5,
+          "maxY": 405.5
+        }
+      },
+      "pageId": "fdaf987154487a32",
+      "pageName": "03 外设与电平"
+    },
+    {
+      "id": "cmp-J8",
+      "uniqueId": "gge15",
+      "ref": "J8",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "a449a661d25d4d9ab01a468851182156",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "d908230110a7eb5e",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HDR-SMD_3P-P2.54-V-M-LS5.3",
+        "uuid": "d908230110a7eb5e"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 930,
+          "y": 495
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 930,
+          "y": 485
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "x": 930,
+          "y": 475
+        }
+      ],
+      "placement": {
+        "x": 950,
+        "y": 485,
+        "bbox": {
+          "minX": 939.5,
+          "minY": 464.5,
+          "maxX": 960.5,
+          "maxY": 505.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-J9",
+      "uniqueId": "gge17",
+      "ref": "J9",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "a449a661d25d4d9ab01a468851182156",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "d908230110a7eb5e",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HDR-SMD_3P-P2.54-V-M-LS5.3",
+        "uuid": "d908230110a7eb5e"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 930,
+          "y": 335
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 930,
+          "y": 325
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "x": 930,
+          "y": 315
+        }
+      ],
+      "placement": {
+        "x": 950,
+        "y": 325,
+        "bbox": {
+          "minX": 939.5,
+          "minY": 304.5,
+          "maxX": 960.5,
+          "maxY": 345.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-R1",
+      "uniqueId": "gge14",
+      "ref": "R1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "17270956723647d19fd528a5cd165c01",
+        "name": "={Value}"
+      },
+      "footprint": "ca5b3449753da2fd",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R1206",
+        "uuid": "ca5b3449753da2fd"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 640,
+          "y": 485
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 680,
+          "y": 485
+        }
+      ],
+      "placement": {
+        "x": 660,
+        "y": 485,
+        "bbox": {
+          "minX": 649.5,
+          "minY": 479.5,
+          "maxX": 670.5,
+          "maxY": 490.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-R2",
+      "uniqueId": "gge16",
+      "ref": "R2",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "17270956723647d19fd528a5cd165c01",
+        "name": "={Value}"
+      },
+      "footprint": "ca5b3449753da2fd",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R1206",
+        "uuid": "ca5b3449753da2fd"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 640,
+          "y": 325
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 680,
+          "y": 325
+        }
+      ],
+      "placement": {
+        "x": 660,
+        "y": 325,
+        "bbox": {
+          "minX": 649.5,
+          "minY": 319.5,
+          "maxX": 670.5,
+          "maxY": 330.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-R6",
+      "uniqueId": "gge38",
+      "ref": "R6",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "ba1efbd4a4e84c3c894f99448dc6dbd5",
+        "name": "={Value}"
+      },
+      "footprint": "7a7485b62bdf8fd9",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R2512",
+        "uuid": "7a7485b62bdf8fd9"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 420,
+          "y": 465
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "x": 460,
+          "y": 465
+        }
+      ],
+      "placement": {
+        "x": 440,
+        "y": 465,
+        "bbox": {
+          "minX": 429.5,
+          "minY": 460.5,
+          "maxX": 450.5,
+          "maxY": 469.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-TP1",
+      "uniqueId": "gge39",
+      "ref": "TP1",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "b6abc19c672e43b181f47ded730f7e38",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "8b2121236ef19926",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "TEST-SMD_L2.7-W1.0",
+        "uuid": "8b2121236ef19926"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 185,
+          "y": 305
+        }
+      ],
+      "placement": {
+        "x": 195,
+        "y": 305,
+        "bbox": {
+          "minX": 194.5,
+          "minY": 294.5,
+          "maxX": 215.5,
+          "maxY": 315.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-TP2",
+      "uniqueId": "gge40",
+      "ref": "TP2",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "b6abc19c672e43b181f47ded730f7e38",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "8b2121236ef19926",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "TEST-SMD_L2.7-W1.0",
+        "uuid": "8b2121236ef19926"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "x": 185,
+          "y": 215
+        }
+      ],
+      "placement": {
+        "x": 195,
+        "y": 215,
+        "bbox": {
+          "minX": 194.5,
+          "minY": 204.5,
+          "maxX": 215.5,
+          "maxY": 225.5
+        }
+      },
+      "pageId": "13cc87eed5e2d531",
+      "pageName": "02 电源与舵机"
+    },
+    {
+      "id": "cmp-U1",
+      "uniqueId": "gge1",
+      "ref": "U1",
+      "device": {
+        "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+        "deviceUuid": "a549667bc4ef4f69975b7999e2d446d3"
+      },
+      "footprint": "07be9d71390b082f",
+      "footprintRef": {
+        "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+        "name": "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_R05_SMT40",
+        "uuid": "07be9d71390b082f"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "G01",
+          "x": 170,
+          "y": 710
+        },
+        {
+          "number": "10",
+          "name": "G09",
+          "x": 170,
+          "y": 530
+        },
+        {
+          "number": "11",
+          "name": "G10",
+          "x": 170,
+          "y": 510
+        },
+        {
+          "number": "12",
+          "name": "G11",
+          "x": 170,
+          "y": 490
+        },
+        {
+          "number": "13",
+          "name": "G12",
+          "x": 170,
+          "y": 470
+        },
+        {
+          "number": "14",
+          "name": "G13",
+          "x": 170,
+          "y": 450
+        },
+        {
+          "number": "15",
+          "name": "G14",
+          "x": 170,
+          "y": 430
+        },
+        {
+          "number": "16",
+          "name": "RST",
+          "noConnected": true,
+          "x": 170,
+          "y": 410
+        },
+        {
+          "number": "17",
+          "name": "3V3",
+          "x": 170,
+          "y": 390
+        },
+        {
+          "number": "18",
+          "name": "3V3",
+          "x": 170,
+          "y": 370
+        },
+        {
+          "number": "19",
+          "name": "3V3",
+          "x": 170,
+          "y": 350
+        },
+        {
+          "number": "2",
+          "name": "G02",
+          "x": 170,
+          "y": 690
+        },
+        {
+          "number": "20",
+          "name": "GND",
+          "x": 170,
+          "y": 330
+        },
+        {
+          "number": "21",
+          "name": "GND",
+          "x": 390,
+          "y": 330
+        },
+        {
+          "number": "22",
+          "name": "5V",
+          "x": 390,
+          "y": 350
+        },
+        {
+          "number": "23",
+          "name": "5V",
+          "x": 390,
+          "y": 370
+        },
+        {
+          "number": "24",
+          "name": "5V",
+          "x": 390,
+          "y": 390
+        },
+        {
+          "number": "25",
+          "name": "BOOT",
+          "noConnected": true,
+          "x": 390,
+          "y": 410
+        },
+        {
+          "number": "26",
+          "name": "G48",
+          "noConnected": true,
+          "x": 390,
+          "y": 430
+        },
+        {
+          "number": "27",
+          "name": "G47",
+          "noConnected": true,
+          "x": 390,
+          "y": 450
+        },
+        {
+          "number": "28",
+          "name": "G38",
+          "noConnected": true,
+          "x": 390,
+          "y": 470
+        },
+        {
+          "number": "29",
+          "name": "G39",
+          "noConnected": true,
+          "x": 390,
+          "y": 490
+        },
+        {
+          "number": "3",
+          "name": "G03",
+          "noConnected": true,
+          "x": 170,
+          "y": 670
+        },
+        {
+          "number": "30",
+          "name": "G40",
+          "x": 390,
+          "y": 510
+        },
+        {
+          "number": "31",
+          "name": "G21",
+          "x": 390,
+          "y": 530
+        },
+        {
+          "number": "32",
+          "name": "GND",
+          "x": 390,
+          "y": 550
+        },
+        {
+          "number": "33",
+          "name": "G18",
+          "x": 390,
+          "y": 570
+        },
+        {
+          "number": "34",
+          "name": "G17",
+          "x": 390,
+          "y": 590
+        },
+        {
+          "number": "35",
+          "name": "G16",
+          "x": 390,
+          "y": 610
+        },
+        {
+          "number": "36",
+          "name": "G15",
+          "x": 390,
+          "y": 630
+        },
+        {
+          "number": "37",
+          "name": "G41",
+          "noConnected": true,
+          "x": 390,
+          "y": 650
+        },
+        {
+          "number": "38",
+          "name": "G42",
+          "noConnected": true,
+          "x": 390,
+          "y": 670
+        },
+        {
+          "number": "39",
+          "name": "G45",
+          "noConnected": true,
+          "x": 390,
+          "y": 690
+        },
+        {
+          "number": "4",
+          "name": "G04",
+          "x": 170,
+          "y": 650
+        },
+        {
+          "number": "40",
+          "name": "G46",
+          "noConnected": true,
+          "x": 390,
+          "y": 710
+        },
+        {
+          "number": "5",
+          "name": "G05",
+          "x": 170,
+          "y": 630
+        },
+        {
+          "number": "6",
+          "name": "G06",
+          "x": 170,
+          "y": 610
+        },
+        {
+          "number": "7",
+          "name": "GND",
+          "x": 170,
+          "y": 590
+        },
+        {
+          "number": "8",
+          "name": "G07",
+          "x": 170,
+          "y": 570
+        },
+        {
+          "number": "9",
+          "name": "G08",
+          "x": 170,
+          "y": 550
+        }
+      ],
+      "placement": {
+        "x": 280,
+        "y": 520,
+        "bbox": {
+          "minX": 189.5,
+          "minY": 314.5,
+          "maxX": 370.5,
+          "maxY": 725.5
+        }
+      },
+      "pageId": "1bb11994f2a8b7ed",
+      "pageName": "01 主控与循迹"
+    },
+    {
+      "id": "cmp-U2",
+      "uniqueId": "gge2",
+      "ref": "U2",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "b92d45ed64254179b70854b860a2f1fa",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "6b8d3b9ebdff99c2",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SOP-16_L10.0-W3.9-P1.27-LS6.0-BL",
+        "uuid": "6b8d3b9ebdff99c2"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "SH/LD#",
+          "x": 590,
+          "y": 685
+        },
+        {
+          "number": "10",
+          "name": "SER",
+          "x": 710,
+          "y": 625
+        },
+        {
+          "number": "11",
+          "name": "A",
+          "x": 710,
+          "y": 635
+        },
+        {
+          "number": "12",
+          "name": "B",
+          "x": 710,
+          "y": 645
+        },
+        {
+          "number": "13",
+          "name": "C",
+          "x": 710,
+          "y": 655
+        },
+        {
+          "number": "14",
+          "name": "D",
+          "x": 710,
+          "y": 665
+        },
+        {
+          "number": "15",
+          "name": "CLKINH",
+          "x": 710,
+          "y": 675
+        },
+        {
+          "number": "16",
+          "name": "VCC",
+          "x": 710,
+          "y": 685
+        },
+        {
+          "number": "2",
+          "name": "CLK",
+          "x": 590,
+          "y": 675
+        },
+        {
+          "number": "3",
+          "name": "E",
+          "x": 590,
+          "y": 665
+        },
+        {
+          "number": "4",
+          "name": "F",
+          "x": 590,
+          "y": 655
+        },
+        {
+          "number": "5",
+          "name": "G",
+          "x": 590,
+          "y": 645
+        },
+        {
+          "number": "6",
+          "name": "H",
+          "x": 590,
+          "y": 635
+        },
+        {
+          "number": "7",
+          "name": "QH#",
+          "connectionState": "unconnected",
+          "x": 590,
+          "y": 625
+        },
+        {
+          "number": "8",
+          "name": "GND",
+          "x": 590,
+          "y": 615
+        },
+        {
+          "number": "9",
+          "name": "QH",
+          "x": 710,
+          "y": 615
+        }
+      ],
+      "placement": {
+        "x": 650,
+        "y": 650,
+        "bbox": {
+          "minX": 599.5,
+          "minY": 604.5,
+          "maxX": 700.5,
+          "maxY": 695.5
+        }
+      },
+      "pageId": "1bb11994f2a8b7ed",
+      "pageName": "01 主控与循迹"
+    },
+    {
+      "id": "cmp-U3",
+      "uniqueId": "gge18",
+      "ref": "U3",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "93e056f316d7451688d0fd5118646835",
+        "name": "={Manufacturer Part}"
+      },
+      "footprint": "6c7bd6f38d7258e7",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL",
+        "uuid": "6c7bd6f38d7258e7"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "OE1#",
+          "x": 490,
+          "y": 675
+        },
+        {
+          "number": "10",
+          "name": "GND",
+          "x": 490,
+          "y": 585
+        },
+        {
+          "number": "11",
+          "name": "Y8",
+          "noConnected": true,
+          "x": 570,
+          "y": 585
+        },
+        {
+          "number": "12",
+          "name": "Y7",
+          "noConnected": true,
+          "x": 570,
+          "y": 595
+        },
+        {
+          "number": "13",
+          "name": "Y6",
+          "x": 570,
+          "y": 605
+        },
+        {
+          "number": "14",
+          "name": "Y5",
+          "x": 570,
+          "y": 615
+        },
+        {
+          "number": "15",
+          "name": "Y4",
+          "x": 570,
+          "y": 625
+        },
+        {
+          "number": "16",
+          "name": "Y3",
+          "x": 570,
+          "y": 635
+        },
+        {
+          "number": "17",
+          "name": "Y2",
+          "x": 570,
+          "y": 645
+        },
+        {
+          "number": "18",
+          "name": "Y1",
+          "x": 570,
+          "y": 655
+        },
+        {
+          "number": "19",
+          "name": "OE2#",
+          "x": 570,
+          "y": 665
+        },
+        {
+          "number": "2",
+          "name": "A1",
+          "x": 490,
+          "y": 665
+        },
+        {
+          "number": "20",
+          "name": "VCC",
+          "x": 570,
+          "y": 675
+        },
+        {
+          "number": "3",
+          "name": "A2",
+          "x": 490,
+          "y": 655
+        },
+        {
+          "number": "4",
+          "name": "A3",
+          "x": 490,
+          "y": 645
+        },
+        {
+          "number": "5",
+          "name": "A4",
+          "x": 490,
+          "y": 635
+        },
+        {
+          "number": "6",
+          "name": "A5",
+          "x": 490,
+          "y": 625
+        },
+        {
+          "number": "7",
+          "name": "A6",
+          "x": 490,
+          "y": 615
+        },
+        {
+          "number": "8",
+          "name": "A7",
+          "x": 490,
+          "y": 605
+        },
+        {
+          "number": "9",
+          "name": "A8",
+          "x": 490,
+          "y": 595
+        }
+      ],
+      "placement": {
+        "x": 530,
+        "y": 630,
+        "bbox": {
+          "minX": 499.5,
+          "minY": 572.5,
+          "maxX": 560.5,
+          "maxY": 687.5
+        }
+      },
+      "pageId": "fdaf987154487a32",
+      "pageName": "03 外设与电平"
+    },
+    {
+      "id": "cmp-U4",
+      "uniqueId": "gge32",
+      "ref": "U4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "deviceUuid": "dd7b11e3d6770faa"
+      },
+      "footprint": "e97fddaf60826b9d",
+      "footprintRef": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "DIP-40_L20.32-W51.66-P2.54-LS15.24_OLD",
+        "uuid": "e97fddaf60826b9d"
+      },
+      "pins": [
+        {
+          "number": "1",
+          "name": "G01",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 255
+        },
+        {
+          "number": "10",
+          "name": "G09",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 165
+        },
+        {
+          "number": "11",
+          "name": "G10",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 155
+        },
+        {
+          "number": "12",
+          "name": "G11",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 145
+        },
+        {
+          "number": "13",
+          "name": "G12",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 135
+        },
+        {
+          "number": "14",
+          "name": "G13",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 125
+        },
+        {
+          "number": "15",
+          "name": "G14",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 115
+        },
+        {
+          "number": "16",
+          "name": "RST",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 105
+        },
+        {
+          "number": "17",
+          "name": "3V3",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 95
+        },
+        {
+          "number": "18",
+          "name": "3V3",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 85
+        },
+        {
+          "number": "19",
+          "name": "3V3",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 75
+        },
+        {
+          "number": "2",
+          "name": "G02",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 245
+        },
+        {
+          "number": "20",
+          "name": "GND",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 65
+        },
+        {
+          "number": "21",
+          "name": "GND",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 65
+        },
+        {
+          "number": "22",
+          "name": "3V3",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 75
+        },
+        {
+          "number": "23",
+          "name": "3V3",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 85
+        },
+        {
+          "number": "24",
+          "name": "3V3",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 95
+        },
+        {
+          "number": "25",
+          "name": "RST",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 105
+        },
+        {
+          "number": "26",
+          "name": "G14",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 115
+        },
+        {
+          "number": "27",
+          "name": "G13",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 125
+        },
+        {
+          "number": "28",
+          "name": "G12",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 135
+        },
+        {
+          "number": "29",
+          "name": "G11",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 145
+        },
+        {
+          "number": "3",
+          "name": "G03",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 235
+        },
+        {
+          "number": "30",
+          "name": "G10",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 155
+        },
+        {
+          "number": "31",
+          "name": "G09",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 165
+        },
+        {
+          "number": "32",
+          "name": "G08",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 175
+        },
+        {
+          "number": "33",
+          "name": "G07",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 185
+        },
+        {
+          "number": "34",
+          "name": "GND",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 195
+        },
+        {
+          "number": "35",
+          "name": "G06",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 205
+        },
+        {
+          "number": "36",
+          "name": "G05",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 215
+        },
+        {
+          "number": "37",
+          "name": "G04",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 225
+        },
+        {
+          "number": "38",
+          "name": "G03",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 235
+        },
+        {
+          "number": "39",
+          "name": "G02",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 245
+        },
+        {
+          "number": "4",
+          "name": "G04",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 225
+        },
+        {
+          "number": "40",
+          "name": "G01",
+          "connectionState": "unconnected",
+          "x": 200,
+          "y": 255
+        },
+        {
+          "number": "5",
+          "name": "G05",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 215
+        },
+        {
+          "number": "6",
+          "name": "G06",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 205
+        },
+        {
+          "number": "7",
+          "name": "GND",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 195
+        },
+        {
+          "number": "8",
+          "name": "G07",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 185
+        },
+        {
+          "number": "9",
+          "name": "G08",
+          "connectionState": "unconnected",
+          "x": 80,
+          "y": 175
+        }
+      ],
+      "placement": {
+        "x": 140,
+        "y": 165,
+        "bbox": {
+          "minX": 101,
+          "minY": 53,
+          "maxX": 179,
+          "maxY": 262
+        }
+      },
+      "pageId": "1bb11994f2a8b7ed",
+      "pageName": "01 主控与循迹"
+    }
+  ],
+  "nets": [
+    {
+      "id": "net-03b09227b3dcd4bf0135d6aaabdf9db2b487faae592081af487a2e30b72299f4",
+      "name": "IR_RX",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-04d9432c3b82e0748cb51690e76e18693b73a09fc701d5a05b71914ca037174d",
+      "name": "GL5",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-152b4550d94ffdc67b382cd3c2791ad62f062ae62229e41f8c7223f8700d854d",
+      "name": "STEER_PWM",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-17bdb1c671e49ef2b0e5ebb38219706464aee32a00c9c9d955994411c53f4636",
+      "name": "GL6",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-1b2fc8498d96e7b58559e39567d46787bdae06cf5898b8deb820bb519ce5b5bf",
+      "name": "EC",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-2033015bdd909faf8cd114c9960f937ea8b1aa91b23d7c71b86143a9301b62ee",
+      "name": "GRAY_CLK",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-2904fd7ea9de0b28b599e180040858a70aa6f703a408db26617d0c1b0a31378b",
+      "name": "GL8",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-2b8f0c81dc1a36bb02b1518a65f6583638daa6cf0ab2ec31c902065cb5ab82b6",
+      "name": "IN_B1",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-2c5f3f8f8c3b0e44f56b1aa8870f9886ccc0ee888984ef896079fd10668c1425",
+      "name": "EC_RAW",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-3723be15ccd59a555ceec70362c42e8d98763a3940676abb5351eecbabf9fcdc",
+      "name": "IN_A2",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-3729b98a43a5738cf904b647e09e415bdd7e1d7649cfb00215bc72b324d6331e",
+      "name": "IN_B2",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-39a31616898bea6584bedd319bd4c65c5329283cae97744d144b62e2160a5680",
+      "name": "GL2",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-3a1c32bb549e7a4b82578268efd93f169e4ae6f1cb8c2c170781b8c0f1e76441",
+      "name": "I2C_SDA",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-424ae516e73169deb04bc6d3e2c9b449d29a0ae4067c9c6a5692667801f47d8a",
+      "name": "BT_TX_RAW",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-46ce144db52821d27da8128d17380e25ae21796812b0139857d6e505117f50f9",
+      "name": "IR_TX",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-470d8f559a5f696ed538a5af3dc672f75a7062e813ab4ce794d04f299dbb61d0",
+      "name": "GRAY_DATA",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-4ab3905cf97c9ba9d37d92b2e8f0289d972f12fd05052574453fa9a4437316cb",
+      "name": "BT_RX",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-4cfa884fe35f34b5d5a6a8c2399d9e8b37ebc9f620935d424a18d7e88fac0889",
+      "name": "PAN_SIG",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-4ebd153cde31b8161300f57240eb7d8635412d630046aaf9336e3d3de98b87db",
+      "name": "I2C_SCL",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-4ef203daf77cede7ee8bed0027c39a3edd824d4568ce007df04c4dc33ef02537",
+      "name": "ED",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-5f38c1628947f94e4eac217575ba0b9d15e37c617baaeb763b420341bce84ebf",
+      "name": "GRAY_LD",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-68eb39200a4fcaaea0569fd4af85cba343aa78ea6ed28073e268b736d0eb0b26",
+      "name": "PAN_PWM",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-69966c82fa25f84907e7358411e7fd74147b54d12eb9e62e44dbd08b4b8e81b1",
+      "name": "ED_RAW",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-6d5774d5398bf11be2b3988300f21b2b684ebac9da6dc4246beb8efda9aed173",
+      "name": "STEER_SIG",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-80e3ad4d0fdef0c5b7421790316d79e6adb8cfe01f14f7f1d035c67d24896b8e",
+      "name": "V_SERVO",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-8537db275f73843b529515ac1a01441bfcfbec6f4874b1dbd0b0a7d5e1771761",
+      "name": "GL4",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-8b3f06a76c61612acdbc8c3d0c82fb3b0f90567f021ab068af292f27e18d405d",
+      "name": "GL7",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-8d655de5cc363bdff3c7381015553504fc39a6d071560b27ccc4fe5da5e99327",
+      "name": "GL1",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-976844e993d59071fcf7761035ba7e1e48854b6cc6d5ac734541ce5fbf6c1800",
+      "name": "GL3",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-a3e1a4b65ea92818d0389345478fd3fb305e08c0876784162ee98fb40fa11da3",
+      "name": "IR_TX_RAW",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-ad86383842fba5eec912761be6c21627a9f0141216bff902f62ecd43dc30cc21",
+      "name": "DRV3V3_AUX",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-ad8926701103ffb6ebd80a0c8d3387c677e4bbabbceb1e889caa236797ab3c1c",
+      "name": "IN_A1",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-b18c4c5f6829d2cb9b79f43661badbfaaa34ef4b9bf317185f93057e86dd5574",
+      "name": "DRV5_IN",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-b5d830a3619b39574bc7456413645197cd0314729ddd55e2baa5056e64e36b09",
+      "name": "EB_RAW",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-bf2d22551146c036eb473d40a257de24fbc9b4db7b6d0be1936a7dabcaa14150",
+      "name": "EA_RAW",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-c6a97d71c28793e80ef31539c1c510b4c041e051f7d79a7e07b1f02ae7857552",
+      "name": "V3V3",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "name": "GND",
+      "scope": "global",
+      "role": "ground"
+    },
+    {
+      "id": "net-cfba9de3e226afcf414addeb854657a1f45b4573763a5899701e2c13fa3bc791",
+      "name": "EB",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-d88a041f0f4935d7c89a009c5067cb7fa1cbc33fc5d75c40b401a2b9536bd4e1",
+      "name": "V5_LOGIC",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-e59ce8bf42fe7003ab710fa48675807442c870054059578769be8fbe3423a096",
+      "name": "BT_TX",
+      "scope": "local",
+      "role": "signal"
+    },
+    {
+      "id": "net-fb2a4edd17f56dd07d1c9aef6b98e9094c35846f260bdc765c87bd6f2e8a7921",
+      "name": "EA",
+      "scope": "local",
+      "role": "signal"
+    }
+  ],
+  "connections": [
+    {
+      "componentId": "cmp-C1",
+      "pinNumber": "1",
+      "netId": "net-c6a97d71c28793e80ef31539c1c510b4c041e051f7d79a7e07b1f02ae7857552",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C1",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C2",
+      "pinNumber": "1",
+      "netId": "net-d88a041f0f4935d7c89a009c5067cb7fa1cbc33fc5d75c40b401a2b9536bd4e1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C2",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C3",
+      "pinNumber": "1",
+      "netId": "net-d88a041f0f4935d7c89a009c5067cb7fa1cbc33fc5d75c40b401a2b9536bd4e1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C3",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C4",
+      "pinNumber": "1",
+      "netId": "net-80e3ad4d0fdef0c5b7421790316d79e6adb8cfe01f14f7f1d035c67d24896b8e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C4",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C5",
+      "pinNumber": "1",
+      "netId": "net-c6a97d71c28793e80ef31539c1c510b4c041e051f7d79a7e07b1f02ae7857552",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-C5",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-F1",
+      "pinNumber": "1",
+      "netId": "net-b18c4c5f6829d2cb9b79f43661badbfaaa34ef4b9bf317185f93057e86dd5574",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-F1",
+      "pinNumber": "2",
+      "netId": "net-d88a041f0f4935d7c89a009c5067cb7fa1cbc33fc5d75c40b401a2b9536bd4e1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "1",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "2",
+      "netId": "net-b18c4c5f6829d2cb9b79f43661badbfaaa34ef4b9bf317185f93057e86dd5574",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "3",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "4",
+      "netId": "net-b18c4c5f6829d2cb9b79f43661badbfaaa34ef4b9bf317185f93057e86dd5574",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "5",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "6",
+      "netId": "net-b18c4c5f6829d2cb9b79f43661badbfaaa34ef4b9bf317185f93057e86dd5574",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "7",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J1",
+      "pinNumber": "8",
+      "netId": "net-ad86383842fba5eec912761be6c21627a9f0141216bff902f62ecd43dc30cc21",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J10",
+      "pinNumber": "1",
+      "netId": "net-b5d830a3619b39574bc7456413645197cd0314729ddd55e2baa5056e64e36b09",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J10",
+      "pinNumber": "2",
+      "netId": "net-2c5f3f8f8c3b0e44f56b1aa8870f9886ccc0ee888984ef896079fd10668c1425",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J10",
+      "pinNumber": "3",
+      "netId": "net-bf2d22551146c036eb473d40a257de24fbc9b4db7b6d0be1936a7dabcaa14150",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J10",
+      "pinNumber": "4",
+      "netId": "net-69966c82fa25f84907e7358411e7fd74147b54d12eb9e62e44dbd08b4b8e81b1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J10",
+      "pinNumber": "5",
+      "netId": "net-ad8926701103ffb6ebd80a0c8d3387c677e4bbabbceb1e889caa236797ab3c1c",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J10",
+      "pinNumber": "6",
+      "netId": "net-3729b98a43a5738cf904b647e09e415bdd7e1d7649cfb00215bc72b324d6331e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J10",
+      "pinNumber": "7",
+      "netId": "net-3723be15ccd59a555ceec70362c42e8d98763a3940676abb5351eecbabf9fcdc",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J10",
+      "pinNumber": "8",
+      "netId": "net-2b8f0c81dc1a36bb02b1518a65f6583638daa6cf0ab2ec31c902065cb5ab82b6",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "1",
+      "netId": "net-c6a97d71c28793e80ef31539c1c510b4c041e051f7d79a7e07b1f02ae7857552",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "10",
+      "netId": "net-2904fd7ea9de0b28b599e180040858a70aa6f703a408db26617d0c1b0a31378b",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "3",
+      "netId": "net-8d655de5cc363bdff3c7381015553504fc39a6d071560b27ccc4fe5da5e99327",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "4",
+      "netId": "net-39a31616898bea6584bedd319bd4c65c5329283cae97744d144b62e2160a5680",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "5",
+      "netId": "net-976844e993d59071fcf7761035ba7e1e48854b6cc6d5ac734541ce5fbf6c1800",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "6",
+      "netId": "net-8537db275f73843b529515ac1a01441bfcfbec6f4874b1dbd0b0a7d5e1771761",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "7",
+      "netId": "net-04d9432c3b82e0748cb51690e76e18693b73a09fc701d5a05b71914ca037174d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "8",
+      "netId": "net-17bdb1c671e49ef2b0e5ebb38219706464aee32a00c9c9d955994411c53f4636",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J4",
+      "pinNumber": "9",
+      "netId": "net-8b3f06a76c61612acdbc8c3d0c82fb3b0f90567f021ab068af292f27e18d405d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J5",
+      "pinNumber": "1",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J5",
+      "pinNumber": "2",
+      "netId": "net-46ce144db52821d27da8128d17380e25ae21796812b0139857d6e505117f50f9",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J5",
+      "pinNumber": "3",
+      "netId": "net-a3e1a4b65ea92818d0389345478fd3fb305e08c0876784162ee98fb40fa11da3",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J5",
+      "pinNumber": "4",
+      "netId": "net-d88a041f0f4935d7c89a009c5067cb7fa1cbc33fc5d75c40b401a2b9536bd4e1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J6",
+      "pinNumber": "1",
+      "netId": "net-d88a041f0f4935d7c89a009c5067cb7fa1cbc33fc5d75c40b401a2b9536bd4e1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J6",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J6",
+      "pinNumber": "3",
+      "netId": "net-424ae516e73169deb04bc6d3e2c9b449d29a0ae4067c9c6a5692667801f47d8a",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J6",
+      "pinNumber": "4",
+      "netId": "net-e59ce8bf42fe7003ab710fa48675807442c870054059578769be8fbe3423a096",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J7",
+      "pinNumber": "1",
+      "netId": "net-c6a97d71c28793e80ef31539c1c510b4c041e051f7d79a7e07b1f02ae7857552",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J7",
+      "pinNumber": "2",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J7",
+      "pinNumber": "3",
+      "netId": "net-3a1c32bb549e7a4b82578268efd93f169e4ae6f1cb8c2c170781b8c0f1e76441",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J7",
+      "pinNumber": "4",
+      "netId": "net-4ebd153cde31b8161300f57240eb7d8635412d630046aaf9336e3d3de98b87db",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J8",
+      "pinNumber": "1",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J8",
+      "pinNumber": "2",
+      "netId": "net-80e3ad4d0fdef0c5b7421790316d79e6adb8cfe01f14f7f1d035c67d24896b8e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J8",
+      "pinNumber": "3",
+      "netId": "net-6d5774d5398bf11be2b3988300f21b2b684ebac9da6dc4246beb8efda9aed173",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J9",
+      "pinNumber": "1",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J9",
+      "pinNumber": "2",
+      "netId": "net-80e3ad4d0fdef0c5b7421790316d79e6adb8cfe01f14f7f1d035c67d24896b8e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-J9",
+      "pinNumber": "3",
+      "netId": "net-4cfa884fe35f34b5d5a6a8c2399d9e8b37ebc9f620935d424a18d7e88fac0889",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R1",
+      "pinNumber": "1",
+      "netId": "net-152b4550d94ffdc67b382cd3c2791ad62f062ae62229e41f8c7223f8700d854d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R1",
+      "pinNumber": "2",
+      "netId": "net-6d5774d5398bf11be2b3988300f21b2b684ebac9da6dc4246beb8efda9aed173",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R2",
+      "pinNumber": "1",
+      "netId": "net-68eb39200a4fcaaea0569fd4af85cba343aa78ea6ed28073e268b736d0eb0b26",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R2",
+      "pinNumber": "2",
+      "netId": "net-4cfa884fe35f34b5d5a6a8c2399d9e8b37ebc9f620935d424a18d7e88fac0889",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R6",
+      "pinNumber": "1",
+      "netId": "net-b18c4c5f6829d2cb9b79f43661badbfaaa34ef4b9bf317185f93057e86dd5574",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-R6",
+      "pinNumber": "2",
+      "netId": "net-80e3ad4d0fdef0c5b7421790316d79e6adb8cfe01f14f7f1d035c67d24896b8e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-TP1",
+      "pinNumber": "1",
+      "netId": "net-80e3ad4d0fdef0c5b7421790316d79e6adb8cfe01f14f7f1d035c67d24896b8e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-TP2",
+      "pinNumber": "1",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "1",
+      "netId": "net-5f38c1628947f94e4eac217575ba0b9d15e37c617baaeb763b420341bce84ebf",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "10",
+      "netId": "net-3a1c32bb549e7a4b82578268efd93f169e4ae6f1cb8c2c170781b8c0f1e76441",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "11",
+      "netId": "net-4ebd153cde31b8161300f57240eb7d8635412d630046aaf9336e3d3de98b87db",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "12",
+      "netId": "net-ad8926701103ffb6ebd80a0c8d3387c677e4bbabbceb1e889caa236797ab3c1c",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "13",
+      "netId": "net-3723be15ccd59a555ceec70362c42e8d98763a3940676abb5351eecbabf9fcdc",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "14",
+      "netId": "net-2b8f0c81dc1a36bb02b1518a65f6583638daa6cf0ab2ec31c902065cb5ab82b6",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "15",
+      "netId": "net-3729b98a43a5738cf904b647e09e415bdd7e1d7649cfb00215bc72b324d6331e",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "17",
+      "netId": "net-c6a97d71c28793e80ef31539c1c510b4c041e051f7d79a7e07b1f02ae7857552",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "18",
+      "netId": "net-c6a97d71c28793e80ef31539c1c510b4c041e051f7d79a7e07b1f02ae7857552",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "19",
+      "netId": "net-c6a97d71c28793e80ef31539c1c510b4c041e051f7d79a7e07b1f02ae7857552",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "2",
+      "netId": "net-2033015bdd909faf8cd114c9960f937ea8b1aa91b23d7c71b86143a9301b62ee",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "20",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "21",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "22",
+      "netId": "net-d88a041f0f4935d7c89a009c5067cb7fa1cbc33fc5d75c40b401a2b9536bd4e1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "23",
+      "netId": "net-d88a041f0f4935d7c89a009c5067cb7fa1cbc33fc5d75c40b401a2b9536bd4e1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "24",
+      "netId": "net-d88a041f0f4935d7c89a009c5067cb7fa1cbc33fc5d75c40b401a2b9536bd4e1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "30",
+      "netId": "net-4ab3905cf97c9ba9d37d92b2e8f0289d972f12fd05052574453fa9a4437316cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "31",
+      "netId": "net-e59ce8bf42fe7003ab710fa48675807442c870054059578769be8fbe3423a096",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "32",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "33",
+      "netId": "net-03b09227b3dcd4bf0135d6aaabdf9db2b487faae592081af487a2e30b72299f4",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "34",
+      "netId": "net-46ce144db52821d27da8128d17380e25ae21796812b0139857d6e505117f50f9",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "35",
+      "netId": "net-68eb39200a4fcaaea0569fd4af85cba343aa78ea6ed28073e268b736d0eb0b26",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "36",
+      "netId": "net-152b4550d94ffdc67b382cd3c2791ad62f062ae62229e41f8c7223f8700d854d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "4",
+      "netId": "net-470d8f559a5f696ed538a5af3dc672f75a7062e813ab4ce794d04f299dbb61d0",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "5",
+      "netId": "net-fb2a4edd17f56dd07d1c9aef6b98e9094c35846f260bdc765c87bd6f2e8a7921",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "6",
+      "netId": "net-cfba9de3e226afcf414addeb854657a1f45b4573763a5899701e2c13fa3bc791",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "7",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "8",
+      "netId": "net-1b2fc8498d96e7b58559e39567d46787bdae06cf5898b8deb820bb519ce5b5bf",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U1",
+      "pinNumber": "9",
+      "netId": "net-4ef203daf77cede7ee8bed0027c39a3edd824d4568ce007df04c4dc33ef02537",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "1",
+      "netId": "net-5f38c1628947f94e4eac217575ba0b9d15e37c617baaeb763b420341bce84ebf",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "10",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "11",
+      "netId": "net-8d655de5cc363bdff3c7381015553504fc39a6d071560b27ccc4fe5da5e99327",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "12",
+      "netId": "net-39a31616898bea6584bedd319bd4c65c5329283cae97744d144b62e2160a5680",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "13",
+      "netId": "net-976844e993d59071fcf7761035ba7e1e48854b6cc6d5ac734541ce5fbf6c1800",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "14",
+      "netId": "net-8537db275f73843b529515ac1a01441bfcfbec6f4874b1dbd0b0a7d5e1771761",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "15",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "16",
+      "netId": "net-c6a97d71c28793e80ef31539c1c510b4c041e051f7d79a7e07b1f02ae7857552",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "2",
+      "netId": "net-2033015bdd909faf8cd114c9960f937ea8b1aa91b23d7c71b86143a9301b62ee",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "3",
+      "netId": "net-04d9432c3b82e0748cb51690e76e18693b73a09fc701d5a05b71914ca037174d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "4",
+      "netId": "net-17bdb1c671e49ef2b0e5ebb38219706464aee32a00c9c9d955994411c53f4636",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "5",
+      "netId": "net-8b3f06a76c61612acdbc8c3d0c82fb3b0f90567f021ab068af292f27e18d405d",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "6",
+      "netId": "net-2904fd7ea9de0b28b599e180040858a70aa6f703a408db26617d0c1b0a31378b",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "8",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U2",
+      "pinNumber": "9",
+      "netId": "net-470d8f559a5f696ed538a5af3dc672f75a7062e813ab4ce794d04f299dbb61d0",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "1",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "10",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "13",
+      "netId": "net-4ab3905cf97c9ba9d37d92b2e8f0289d972f12fd05052574453fa9a4437316cb",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "14",
+      "netId": "net-03b09227b3dcd4bf0135d6aaabdf9db2b487faae592081af487a2e30b72299f4",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "15",
+      "netId": "net-4ef203daf77cede7ee8bed0027c39a3edd824d4568ce007df04c4dc33ef02537",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "16",
+      "netId": "net-1b2fc8498d96e7b58559e39567d46787bdae06cf5898b8deb820bb519ce5b5bf",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "17",
+      "netId": "net-cfba9de3e226afcf414addeb854657a1f45b4573763a5899701e2c13fa3bc791",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "18",
+      "netId": "net-fb2a4edd17f56dd07d1c9aef6b98e9094c35846f260bdc765c87bd6f2e8a7921",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "19",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "2",
+      "netId": "net-bf2d22551146c036eb473d40a257de24fbc9b4db7b6d0be1936a7dabcaa14150",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "20",
+      "netId": "net-c6a97d71c28793e80ef31539c1c510b4c041e051f7d79a7e07b1f02ae7857552",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "3",
+      "netId": "net-b5d830a3619b39574bc7456413645197cd0314729ddd55e2baa5056e64e36b09",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "4",
+      "netId": "net-2c5f3f8f8c3b0e44f56b1aa8870f9886ccc0ee888984ef896079fd10668c1425",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "5",
+      "netId": "net-69966c82fa25f84907e7358411e7fd74147b54d12eb9e62e44dbd08b4b8e81b1",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "6",
+      "netId": "net-a3e1a4b65ea92818d0389345478fd3fb305e08c0876784162ee98fb40fa11da3",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "7",
+      "netId": "net-424ae516e73169deb04bc6d3e2c9b449d29a0ae4067c9c6a5692667801f47d8a",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "8",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    },
+    {
+      "componentId": "cmp-U3",
+      "pinNumber": "9",
+      "netId": "net-ccdd8d41edbac58e6d53310d1fccffd0f92fee7ae510446f885743c5226f1b30",
+      "kind": "netlist"
+    }
+  ],
+  "issues": [
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U2",
+      "pinNumber": "7",
+      "message": "U2 pin 7 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "1",
+      "message": "U4 pin 1 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "10",
+      "message": "U4 pin 10 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "11",
+      "message": "U4 pin 11 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "12",
+      "message": "U4 pin 12 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "13",
+      "message": "U4 pin 13 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "14",
+      "message": "U4 pin 14 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "15",
+      "message": "U4 pin 15 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "16",
+      "message": "U4 pin 16 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "17",
+      "message": "U4 pin 17 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "18",
+      "message": "U4 pin 18 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "19",
+      "message": "U4 pin 19 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "2",
+      "message": "U4 pin 2 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "20",
+      "message": "U4 pin 20 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "21",
+      "message": "U4 pin 21 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "22",
+      "message": "U4 pin 22 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "23",
+      "message": "U4 pin 23 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "24",
+      "message": "U4 pin 24 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "25",
+      "message": "U4 pin 25 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "26",
+      "message": "U4 pin 26 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "27",
+      "message": "U4 pin 27 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "28",
+      "message": "U4 pin 28 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "29",
+      "message": "U4 pin 29 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "3",
+      "message": "U4 pin 3 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "30",
+      "message": "U4 pin 30 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "31",
+      "message": "U4 pin 31 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "32",
+      "message": "U4 pin 32 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "33",
+      "message": "U4 pin 33 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "34",
+      "message": "U4 pin 34 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "35",
+      "message": "U4 pin 35 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "36",
+      "message": "U4 pin 36 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "37",
+      "message": "U4 pin 37 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "38",
+      "message": "U4 pin 38 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "39",
+      "message": "U4 pin 39 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "4",
+      "message": "U4 pin 4 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "40",
+      "message": "U4 pin 40 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "5",
+      "message": "U4 pin 5 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "6",
+      "message": "U4 pin 6 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "7",
+      "message": "U4 pin 7 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "8",
+      "message": "U4 pin 8 has no net and no NC marker"
+    },
+    {
+      "code": "unconnected-pin",
+      "severity": "warning",
+      "componentId": "cmp-U4",
+      "pinNumber": "9",
+      "message": "U4 pin 9 has no net and no NC marker"
+    }
+  ]
+}

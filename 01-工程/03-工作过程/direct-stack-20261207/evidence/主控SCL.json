@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "succeeded": [
+    "U1:11"
+  ],
+  "connections": [
+    {
+      "pin": "U1:11",
+      "net": "I2C_SCL",
+      "kind": "net_port_bi",
+      "pinX": 170,
+      "pinY": 510,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 150,
+          "y": 510
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 196,
+          "score": 1000001509.6,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 3000001151.8,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 3000002151.8,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "10e8aa1e8180bd92",
+      "flagPrimitiveId": "85065780ce1796f6",
+      "state": "new"
+    }
+  ]
+}

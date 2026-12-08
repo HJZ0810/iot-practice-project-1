@@ -1,0 +1,49 @@
+{
+  "context": {
+    "documentType": "schematic",
+    "documentUuid": "13cc87eed5e2d531",
+    "pageVisibility": "visible",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c"
+  },
+  "createdAt": "2026-12-07T14:35:59.1669187Z",
+  "id": "req_6286",
+  "mutationContext": {
+    "documentType": "schematic",
+    "documentUuid": "13cc87eed5e2d531",
+    "pageVisibility": "visible",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c"
+  },
+  "mutationContextAvailable": true,
+  "ok": true,
+  "result": {
+    "cascaded": {
+      "flags": [],
+      "wires": [
+        "2a3bd738a7898e77",
+        "b435d8fb9456e5c4",
+        "1b05512e4cf918a3",
+        "0d7ced4a85a67457"
+      ]
+    },
+    "deleted": {
+      "components": 2
+    },
+    "deletedIds": {
+      "components": [
+        "c08e890e823eb580",
+        "691abcfae431c35f"
+      ]
+    },
+    "requested": 2,
+    "total": 2
+  },
+  "seq": 348,
+  "seqAbandoned": 0,
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880"
+}

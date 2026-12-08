@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "succeeded": [
+    "C3:1",
+    "C3:2"
+  ],
+  "connections": [
+    {
+      "pin": "C3:1",
+      "net": "V5_LOGIC",
+      "kind": "net_label",
+      "pinX": 880,
+      "pinY": 654.9999999999999,
+      "selected": {
+        "direction": "left",
+        "offset": 50,
+        "endPoint": {
+          "x": 830,
+          "y": 655
+        },
+        "score": -15,
+        "reasons": [
+          {
+            "cost": 5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 50,
+          "score": 999999995,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 50,
+          "score": 1000000005,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 50,
+          "score": 2000001505,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "dryRun": true,
+      "state": "new"
+    },
+    {
+      "pin": "C3:2",
+      "net": "GND",
+      "kind": "net_label",
+      "pinX": 920,
+      "pinY": 654.9999999999999,
+      "selected": {
+        "direction": "right",
+        "offset": 40,
+        "endPoint": {
+          "x": 960,
+          "y": 655
+        },
+        "score": -16,
+        "reasons": [
+          {
+            "cost": 4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 40,
+          "score": 999999994,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 40,
+          "score": 1000000004,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 40,
+          "score": 3000010504,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "dryRun": true,
+      "state": "new"
+    }
+  ]
+}

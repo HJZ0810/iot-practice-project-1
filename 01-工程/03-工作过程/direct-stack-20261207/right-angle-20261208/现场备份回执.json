@@ -1,0 +1,15 @@
+{
+  "id": "req_8000",
+  "ok": true,
+  "result": {
+    "bytes": 1032482,
+    "format": "epro2",
+    "path": "C:\\Users\\Administrator\\iot-practice-dot\\direct-stack-20261207\\right-angle-20261208\\R07-弯针前现场备份.epro2",
+    "restoreVerified": false,
+    "sha256": "c90fb924a68fb265ece3a05e3e83a3a6f203899b1bfaa973ea7dcf8427f0c944",
+    "uuid": "3df030ee7bd54103af250c445e56547c",
+    "zipIntegrityVerified": true
+  },
+  "type": "response",
+  "version": "v1"
+}

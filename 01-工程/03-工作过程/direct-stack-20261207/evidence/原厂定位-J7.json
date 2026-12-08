@@ -1,0 +1,50 @@
+{
+  "id": "req_6640",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T14:50:47.8415538Z",
+  "ok": true,
+  "result": {
+    "applied": [
+      "layer",
+      "rotation",
+      "x",
+      "y"
+    ],
+    "component": {
+      "addIntoBom": true,
+      "designator": "J7",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "TSM-104-01-L-SV",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "9582c4cf147e61f1",
+      "rotation": 0,
+      "supplierId": "C5967237",
+      "uniqueId": "gge33",
+      "x": 3314.96062992126,
+      "y": 1082.6771653543308
+    },
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 598,
+  "seqAbandoned": 0
+}

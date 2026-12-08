@@ -1,0 +1,162 @@
+{
+  "id": "req_8447",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:14:50.9346563Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "阻值:100Ω;精度:±1%;功率:750mW;",
+        "footprintName": "R2010",
+        "lcsc": "C351872",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "RESI(开步睿思)",
+        "manufacturerId": "AECR2010F100RK9",
+        "name": "AECR2010F100RK9",
+        "score": 6,
+        "symbolName": "AECR2010F100RK9",
+        "uuid": "34f1668d3aee4e9ca8b18a73239420d7",
+        "value": "100Ω"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:100Ω;精度:±5%;功率:500mW;工作电压:200V;温度系数:±100ppm/℃;",
+        "footprintName": "R2010",
+        "lcsc": "C54728",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "2010W2J0101T4E",
+        "name": "2010W2J0101T4E",
+        "score": 6,
+        "symbolName": "2010W2J0101T4E",
+        "uuid": "8aa16f170f414353aef4c44e1135cf07",
+        "value": "100Ω"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:100Ω;精度:±5%;功率:750mW;工作电压:200V;温度系数:±200ppm/℃;",
+        "footprintName": "R2010",
+        "lcsc": "C3037070",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "LIZ(丽智电子)",
+        "manufacturerId": "CR2010J20101G",
+        "name": "CR2010J20101G",
+        "score": 6,
+        "symbolName": "CR2010J20101G",
+        "uuid": "d162d08ead4e4341b0c59882660a1e22",
+        "value": "100Ω"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:100Ω;精度:±1%;功率:750mW;温度系数:±100ppm/℃;",
+        "footprintName": "R2010",
+        "lcsc": "C844247",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "VISHAY(威世)",
+        "manufacturerId": "CRCW2010100RFKEF",
+        "name": "CRCW2010100RFKEF",
+        "score": 6,
+        "symbolName": "CRCW2010100RFKEF",
+        "uuid": "ff21e6da73154804bd812bd32e29dc85",
+        "value": "100Ω"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:100Ω;精度:±5%;功率:750mW;工作电压:200V;温度系数:±100ppm/℃;",
+        "footprintName": "R2010",
+        "lcsc": "C2907558",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "FOJAN(富捷)",
+        "manufacturerId": "FRC2010J101 TS",
+        "name": "FRC2010J101 TS",
+        "score": 6,
+        "symbolName": "FRC2010J101 TS",
+        "uuid": "6745248ea7b74ce9bf26cc7966d42c20",
+        "value": "100Ω"
+      },
+      {
+        "description": "阻值:100Ω;精度:±5%;功率:750mW;工作电压:200V;温度系数:±100ppm/℃;",
+        "footprintName": "R2010",
+        "lcsc": "C49330198",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "HKR(香港电阻)",
+        "manufacturerId": "AST20100RJ",
+        "name": "AST20100RJ",
+        "score": 6,
+        "symbolName": "AST20100RJ",
+        "uuid": "184c489d14d842309a4aecb94d118990",
+        "value": "100Ω"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:100Ω;精度:±5%;功率:750mW;最大工作电压:200V;温度系数:±100ppm/℃;",
+        "footprintName": "R2010",
+        "lcsc": "C230830",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "AC2010JK-07100RL",
+        "name": "AC2010JK-07100RL",
+        "score": 6,
+        "symbolName": "AC2010JK-07100RL",
+        "uuid": "e2e152f2a8b14c1b85b4b8d9aba25613",
+        "value": "100Ω"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:100Ω;精度:±1%;功率:750mW;工作电压:200V;温度系数:±100ppm/℃;",
+        "footprintName": "R2010",
+        "lcsc": "C335020",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Walsin(华新科)",
+        "manufacturerId": "WR20X1000FTL",
+        "name": "WR20X1000FTL",
+        "score": 5,
+        "symbolName": "WR20X1000FTL",
+        "uuid": "8b24f3ff9f2f495791381034ed7d6026",
+        "value": "100Ω"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:100Ω;精度:±1%;功率:2W;工作电压:200V;温度系数:±100ppm/℃;",
+        "footprintName": "R2010",
+        "lcsc": "C2084286",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TE Connectivity(泰科电子)",
+        "manufacturerId": "3502100RFT",
+        "name": "3502100RFT",
+        "score": 5,
+        "symbolName": "3502100RFT",
+        "uuid": "aa01203a35ba404aa5ab3fd7770e9ebb",
+        "value": "100Ω"
+      },
+      {
+        "description": "",
+        "footprintName": "RES-TH_BD5.0-L15.0-P19.00-D0.7",
+        "lcsc": "C9900011358",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "RES-VC-3.8",
+        "name": "RES-VC-3.8",
+        "score": 0,
+        "symbolName": "RES-VC-3.8",
+        "uuid": "a1bab153c95142f2a8d1fe1d40de1fce"
+      }
+    ],
+    "count": 10,
+    "query": "100Ω 2010"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 1786,
+  "seqAbandoned": 0
+}

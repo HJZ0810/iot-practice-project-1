@@ -1,0 +1,15 @@
+{
+  "id": "req_9256",
+  "ok": true,
+  "result": {
+    "bytes": 1054283,
+    "format": "epro2",
+    "path": "C:\\Users\\Administrator\\iot-practice-dot\\direct-stack-20261207\\bottom-gold-20261208\\R07-底置与金边前现场.epro2",
+    "restoreVerified": false,
+    "sha256": "4733b803dac0afea5819034f808b150d1c73044eb03f19768c2fffa11a46256c",
+    "uuid": "3df030ee7bd54103af250c445e56547c",
+    "zipIntegrityVerified": true
+  },
+  "type": "response",
+  "version": "v1"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "req_5858",
+  "ok": true,
+  "result": {
+    "bytes": 991513,
+    "contentVerified": false,
+    "created": true,
+    "friendlyName": "物联网实训-dot-R0.7-驱动错位直插",
+    "importOption": "ImportDocument",
+    "sourcePath": ".\\R06G-用户手调现场备份.epro2",
+    "sourceSha256": "e7220c8f9e7a40633a31388b91d539df6cf83f4576ecabec964164b921ae10f3",
+    "teamUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+    "uuid": "3df030ee7bd54103af250c445e56547c",
+    "verified": true
+  },
+  "type": "response",
+  "version": "v1"
+}

@@ -1,0 +1,44 @@
+{
+  "connections": [
+    {
+      "kind": "net_port_bi",
+      "pin": "J10:1",
+      "net": "EB_RAW"
+    },
+    {
+      "kind": "net_port_bi",
+      "pin": "J10:2",
+      "net": "EC_RAW"
+    },
+    {
+      "kind": "net_port_bi",
+      "pin": "J10:3",
+      "net": "EA_RAW"
+    },
+    {
+      "kind": "net_port_bi",
+      "pin": "J10:4",
+      "net": "ED_RAW"
+    },
+    {
+      "kind": "net_port_bi",
+      "pin": "J10:5",
+      "net": "IN_A1"
+    },
+    {
+      "kind": "net_port_bi",
+      "pin": "J10:6",
+      "net": "IN_B2"
+    },
+    {
+      "kind": "net_port_bi",
+      "pin": "J10:7",
+      "net": "IN_A2"
+    },
+    {
+      "kind": "net_port_bi",
+      "pin": "J10:8",
+      "net": "IN_B1"
+    }
+  ]
+}

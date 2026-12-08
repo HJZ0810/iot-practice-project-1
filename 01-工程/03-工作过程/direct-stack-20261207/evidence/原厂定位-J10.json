@@ -1,0 +1,50 @@
+{
+  "id": "req_6626",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T14:50:47.4111954Z",
+  "ok": true,
+  "result": {
+    "applied": [
+      "layer",
+      "rotation",
+      "x",
+      "y"
+    ],
+    "component": {
+      "addIntoBom": true,
+      "designator": "J10",
+      "layer": 2,
+      "locked": false,
+      "manufacturerId": "HX PM2.54-2x4P TP",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "218121122abddd02",
+      "rotation": 270,
+      "supplierId": "C41397153",
+      "uniqueId": "gge37",
+      "x": 985.6084842519685,
+      "y": 622.0472440944883
+    },
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 594,
+  "seqAbandoned": 0
+}

@@ -1,0 +1,1108 @@
+{
+  "id": "req_5934",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T14:27:10.4112843Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4",
+          "uuid": "cce20c6348cf615c"
+        },
+        "componentType": "sheet",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "电源与舵机",
+          "uuid": "cce20c6348cf615c"
+        },
+        "mirror": false,
+        "name": "电源与舵机",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "@Assembly Variant": "Basic",
+          "@Board Name": "Board1",
+          "@Create Date": "2026-12-07",
+          "@Create Time": "15:02:08",
+          "@Page Count": "3",
+          "@Page Name": "02 电源与舵机",
+          "@Page No": "2",
+          "@Project Name": "物联网实训-dot-R0.7-驱动错位直插",
+          "@Schematic Name": "Schematic1",
+          "@Update Date": "2026-12-07",
+          "@Update Time": "15:02:08",
+          "Blade Width": "10",
+          "Border": "1",
+          "Color": "",
+          "Company": "嘉立创EDA",
+          "Description": "智能小车底板 工程样稿",
+          "Drawed": "dot",
+          "Height": "825",
+          "Page Size": "A4",
+          "Part Number": "",
+          "Region Start": "1",
+          "Reviewed": "",
+          "Size": "A4",
+          "Title Block": "1",
+          "Title Block Position": "3",
+          "Version": "V1.0",
+          "Width": "1170",
+          "X Region Count": "6",
+          "Y Region Count": "4"
+        },
+        "pins": [],
+        "pinsAvailable": true,
+        "primitiveId": "1d215d522c5c38f0",
+        "rotation": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4",
+          "uuid": "0233cc0f4528ea7e"
+        },
+        "x": 0,
+        "y": 0
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1812L150/24MR",
+          "uuid": "a89b1e8932ba7390"
+        },
+        "componentType": "part",
+        "designator": "F1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "a89b1e8932ba7390"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "F1812",
+          "uuid": "298ef7133f4f051a"
+        },
+        "manufacturer": "Littelfuse(美国力特)",
+        "manufacturerId": "1812L150/24MR",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Current - Max": "20A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/1812L150%252F24MR/154136.html",
+          "Description": "耐压(Vmax):24V;最大电流(Imax):20A;保持电流(Ihold):1.5A;跳闸电流(Itrip):3A;",
+          "Height": "1.8mm",
+          "Hold Current": "1.5A",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "24V 1.5A 1812自恢复",
+          "Length": "4.73mm",
+          "Operating Temperature": "-40℃~+85℃",
+          "PCB Layer": "Default",
+          "Pitch": "-",
+          "Power Dissipation": "800mW",
+          "Resistance - Initial (Ri) (Min)": "40mΩ",
+          "Resistance - Post Trip (R1) (Max)": "120mΩ",
+          "Supplier Footprint": "1812",
+          "Time to Trip(Max)": "1.5s",
+          "Trip Current": "3A",
+          "Voltage - Max": "24V",
+          "Width": "3.41mm"
+        },
+        "pins": [
+          {
+            "net": "V5_LOGIC",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "6f77271e12119e84-e4",
+            "rotation": 0,
+            "x": 670,
+            "y": 665
+          },
+          {
+            "net": "V5_SEL",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "6f77271e12119e84-e8",
+            "rotation": 180,
+            "x": 630,
+            "y": 665
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "6f77271e12119e84",
+        "rotation": 0,
+        "subPartName": "1812L150/24MR.1",
+        "supplier": "LCSC",
+        "supplierId": "C142805",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1812L150/24MR",
+          "uuid": "34f07ae1708d6bae"
+        },
+        "uniqueId": "gge10",
+        "x": 650,
+        "y": 665
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "16V470UF",
+          "uuid": "a31cf13e12ce35b5"
+        },
+        "componentType": "part",
+        "designator": "C3",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "a31cf13e12ce35b5"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CAP-SMD_BD8.0-L8.3-W8.3-LS9.3-FD",
+          "uuid": "f917e85e9e4e6844"
+        },
+        "manufacturer": "",
+        "manufacturerId": "16V470UF",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "",
+          "Description": "",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "16V470UF",
+          "PCB Layer": "Default",
+          "Supplier Footprint": "16V470UF-SMD"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "c08e890e823eb580-e8",
+            "rotation": 0,
+            "x": 910,
+            "y": 665
+          },
+          {
+            "net": "V5_LOGIC",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "c08e890e823eb580-e12",
+            "rotation": 180,
+            "x": 870,
+            "y": 665
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "c08e890e823eb580",
+        "rotation": 0,
+        "subPartName": "16V470UF.1",
+        "supplier": "LCSC",
+        "supplierId": "C9900014916",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "16V470UF",
+          "uuid": "6e009d7fe343c8c9"
+        },
+        "uniqueId": "gge11",
+        "x": 890,
+        "y": 665
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1206 ±1% 100Ω",
+          "uuid": "7712259d9be61ee9"
+        },
+        "componentType": "part",
+        "designator": "R1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "7712259d9be61ee9"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R1206",
+          "uuid": "ca5b3449753da2fd"
+        },
+        "manufacturer": "VO(翔胜)",
+        "manufacturerId": "1206 ±1% 100Ω",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/1206%2520%25C2%25B11%2525%2520100%25CE%25A9/3112403.html",
+          "Description": "电阻类型:厚膜电阻;阻值:100Ω;精度:±1%;功率:250mW;工作电压:200V;温度系数:±100ppm/℃;",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "厚膜电阻 100Ω ±1% 250mW",
+          "Operating Temperature": "-55℃~+155℃",
+          "PCB Layer": "Default",
+          "Power(Watts)": "250mW",
+          "Supplier Footprint": "1206",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Tolerance": "±1%",
+          "Type": "厚膜电阻",
+          "Value": "100Ω",
+          "Voltage-Supply(Max)": "200V"
+        },
+        "pins": [
+          {
+            "net": "STEER_SIG",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "34d35c8238992a92-e4",
+            "rotation": 0,
+            "x": 680,
+            "y": 485
+          },
+          {
+            "net": "STEER_PWM",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "34d35c8238992a92-e8",
+            "rotation": 180,
+            "x": 640,
+            "y": 485
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "34d35c8238992a92",
+        "rotation": 0,
+        "subPartName": "1206 ±1% 100Ω.1",
+        "supplier": "LCSC",
+        "supplierId": "C2889652",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1206 ±1% 100Ω",
+          "uuid": "e4ff26f770904342"
+        },
+        "uniqueId": "gge14",
+        "x": 660,
+        "y": 485
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1206 ±1% 100Ω",
+          "uuid": "7712259d9be61ee9"
+        },
+        "componentType": "part",
+        "designator": "R2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "7712259d9be61ee9"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R1206",
+          "uuid": "ca5b3449753da2fd"
+        },
+        "manufacturer": "VO(翔胜)",
+        "manufacturerId": "1206 ±1% 100Ω",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/1206%2520%25C2%25B11%2525%2520100%25CE%25A9/3112403.html",
+          "Description": "电阻类型:厚膜电阻;阻值:100Ω;精度:±1%;功率:250mW;工作电压:200V;温度系数:±100ppm/℃;",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "厚膜电阻 100Ω ±1% 250mW",
+          "Operating Temperature": "-55℃~+155℃",
+          "PCB Layer": "Default",
+          "Power(Watts)": "250mW",
+          "Supplier Footprint": "1206",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Tolerance": "±1%",
+          "Type": "厚膜电阻",
+          "Value": "100Ω",
+          "Voltage-Supply(Max)": "200V"
+        },
+        "pins": [
+          {
+            "net": "PAN_SIG",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "55309e88669fc590-e4",
+            "rotation": 0,
+            "x": 680,
+            "y": 325
+          },
+          {
+            "net": "PAN_PWM",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "55309e88669fc590-e8",
+            "rotation": 180,
+            "x": 640,
+            "y": 325
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "55309e88669fc590",
+        "rotation": 0,
+        "subPartName": "1206 ±1% 100Ω.1",
+        "supplier": "LCSC",
+        "supplierId": "C2889652",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "1206 ±1% 100Ω",
+          "uuid": "e4ff26f770904342"
+        },
+        "uniqueId": "gge16",
+        "x": 660,
+        "y": 325
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "ZX-XH2.54-2PWT",
+          "uuid": "785debdd5efeb400"
+        },
+        "componentType": "part",
+        "designator": "J1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "785debdd5efeb400"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-SMD_2P-P2.54_MEGASTAR_ZX-XH2.54-2PWT",
+          "uuid": "ff64d6c58681a102"
+        },
+        "manufacturer": "Megastar(兆星)",
+        "manufacturerId": "ZX-XH2.54-2PWT",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Color": "米色",
+          "Contact Material": "黄铜",
+          "Contact Plating": "锡",
+          "Current Rating": "3A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/ZX-XH2.54-2PWT/8427588.html",
+          "Description": "插针结构:1x2P;间距:2.5mm;安装方式:卧贴;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;",
+          "Flame Retardant Rating": "-",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "1x2P 间距:2.5mm 卧贴 系列:XH",
+          "Mounting Type": "卧贴",
+          "Number of PINs Per Row": "2",
+          "Number of Pins": "2P",
+          "Number of Rows": "1",
+          "Operating Temperature": "-25℃~+85℃",
+          "PCB Layer": "Default",
+          "Pins Structure": "1x2P",
+          "Pitch": "2.5mm",
+          "Plastic Material": "LCP",
+          "Reference Series": "XH",
+          "Row Spacing": "-",
+          "Supplementary Features": "辅助焊脚",
+          "Supplier Footprint": "SMD,P=2.5mm,卧贴",
+          "Voltage Rating": "250V",
+          "X-Length of Bottom Edge on Board (Spacing Line)": "10mm",
+          "Y-Width of Bottom Edge on Board": "7.8mm",
+          "Z-Height of the Board": "6.2mm"
+        },
+        "pins": [
+          {
+            "net": "DRV5_IN",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "4bfac22654b60296-e5",
+            "rotation": 180,
+            "x": 180,
+            "y": 685
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "4bfac22654b60296-e9",
+            "rotation": 180,
+            "x": 180,
+            "y": 675
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "3",
+            "pinNumber": "3",
+            "primitiveId": "4bfac22654b60296-e13",
+            "rotation": 270,
+            "x": 205,
+            "y": 655
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "4",
+            "pinNumber": "4",
+            "primitiveId": "4bfac22654b60296-e17",
+            "rotation": 90,
+            "x": 205,
+            "y": 705
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "4bfac22654b60296",
+        "rotation": 0,
+        "subPartName": "ZX-XH2.54-2PWT.1",
+        "supplier": "LCSC",
+        "supplierId": "C7429671",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "ZX-XH2.54-2PWT",
+          "uuid": "b20933f3cad86f71"
+        },
+        "uniqueId": "gge7",
+        "x": 195,
+        "y": 680
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "2060-452-HDGC",
+          "uuid": "6151a535aa3f57c6"
+        },
+        "componentType": "part",
+        "designator": "J3",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "6151a535aa3f57c6"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-SMD_2060-452-HDGC",
+          "uuid": "ecf4cf10fc6c52a1"
+        },
+        "manufacturer": "HDGC(华德共创)",
+        "manufacturerId": "2060-452-HDGC",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Current Rating": "9A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/2060-452-HDGC/59137403.html",
+          "Description": "结构:1x2P;间距:4mm;安装方式:立贴;总PIN数:2P;每排PIN数:2;排数:1;额定电流:9A;额定电压:320V;工作温度:-25℃~+85℃;",
+          "Height Above Board": "4.5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "1x2P 4mm 每排P数:2 排数:1",
+          "Mounting Type": "立贴",
+          "Number of PINs Per Row": "2",
+          "Number of Pins": "2P",
+          "Number of Positions or Pins": "1x2P",
+          "Number of Rows": "1",
+          "Operating Temperature": "-25℃~+85℃",
+          "PCB Layer": "Default",
+          "Pitch": "4mm",
+          "Supplier Footprint": "SMD,P=4mm,卧贴",
+          "Voltage Rating (Max)": "320V"
+        },
+        "pins": [
+          {
+            "net": "V_SERVO",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "ad7a2bd814c1b10e-e2",
+            "rotation": 180,
+            "x": 200,
+            "y": 330
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "ad7a2bd814c1b10e-e6",
+            "rotation": 180,
+            "x": 200,
+            "y": 320
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ad7a2bd814c1b10e",
+        "rotation": 0,
+        "subPartName": "2060-452-HDGC.1",
+        "supplier": "LCSC",
+        "supplierId": "C55251566",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "2060-452-HDGC",
+          "uuid": "4035a99f30086774"
+        },
+        "uniqueId": "gge12",
+        "x": 220,
+        "y": 325
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TSM-103-01-L-SV-TR",
+          "uuid": "245704a909088e65"
+        },
+        "componentType": "part",
+        "designator": "JP1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "245704a909088e65"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-SMD_3P-P2.54-V-M-LS5.3",
+          "uuid": "d908230110a7eb5e"
+        },
+        "manufacturer": "SAMTEC",
+        "manufacturerId": "TSM-103-01-L-SV-TR",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Circluar Pins/Square Pins": "方针",
+          "Color": "黑色",
+          "Contact Material": "磷青铜",
+          "Contact Plating": "锡",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TSM-103-01-L-SV-TR/8041108.html",
+          "Description": "插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:立贴;排数:单排;总PIN位数:3P;配合针长度:5.84mm;塑高:2.54mm;端接针长度:-;触头材质:磷青铜;触头镀层:锡;工作温度:-55℃~+125℃;颜色:黑色;",
+          "Insulation Height": "2.54mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "1x3P 间距:2.54mm 方针 立贴",
+          "Length of End Connection Pin": "-",
+          "Length of Mating Pin": "5.84mm",
+          "Mounting Type": "立贴",
+          "Number of Pins": "3P",
+          "Number of Rows": "单排",
+          "Operating Temperature": "-55℃~+125℃",
+          "PCB Layer": "Default",
+          "Pin Structure": "1x3P",
+          "Pitch": "2.54mm",
+          "Row Spacing": "-",
+          "Supplier Footprint": "SMD,P=2.54mm"
+        },
+        "pins": [
+          {
+            "net": "DRV5_IN",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "8d0e8c1ff93d8c22-e2",
+            "rotation": 180,
+            "x": 390,
+            "y": 635
+          },
+          {
+            "net": "V5_SEL",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "8d0e8c1ff93d8c22-e6",
+            "rotation": 180,
+            "x": 390,
+            "y": 625
+          },
+          {
+            "net": "EXT5_IN",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "3",
+            "pinNumber": "3",
+            "primitiveId": "8d0e8c1ff93d8c22-e10",
+            "rotation": 180,
+            "x": 390,
+            "y": 615
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "8d0e8c1ff93d8c22",
+        "rotation": 0,
+        "subPartName": "TSM-103-01-L-SV-TR.1",
+        "supplier": "LCSC",
+        "supplierId": "C7074494",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TSM-103-01-L-SV-TR",
+          "uuid": "9a7452a6abf5644e"
+        },
+        "uniqueId": "gge9",
+        "x": 410,
+        "y": 625
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TSM-103-01-L-SV-TR",
+          "uuid": "245704a909088e65"
+        },
+        "componentType": "part",
+        "designator": "J8",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "245704a909088e65"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-SMD_3P-P2.54-V-M-LS5.3",
+          "uuid": "d908230110a7eb5e"
+        },
+        "manufacturer": "SAMTEC",
+        "manufacturerId": "TSM-103-01-L-SV-TR",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Circluar Pins/Square Pins": "方针",
+          "Color": "黑色",
+          "Contact Material": "磷青铜",
+          "Contact Plating": "锡",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TSM-103-01-L-SV-TR/8041108.html",
+          "Description": "插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:立贴;排数:单排;总PIN位数:3P;配合针长度:5.84mm;塑高:2.54mm;端接针长度:-;触头材质:磷青铜;触头镀层:锡;工作温度:-55℃~+125℃;颜色:黑色;",
+          "Insulation Height": "2.54mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "1x3P 间距:2.54mm 方针 立贴",
+          "Length of End Connection Pin": "-",
+          "Length of Mating Pin": "5.84mm",
+          "Mounting Type": "立贴",
+          "Number of Pins": "3P",
+          "Number of Rows": "单排",
+          "Operating Temperature": "-55℃~+125℃",
+          "PCB Layer": "Default",
+          "Pin Structure": "1x3P",
+          "Pitch": "2.54mm",
+          "Row Spacing": "-",
+          "Supplier Footprint": "SMD,P=2.54mm"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "8736e547f0f0008b-e2",
+            "rotation": 180,
+            "x": 930,
+            "y": 495
+          },
+          {
+            "net": "V_SERVO",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "8736e547f0f0008b-e6",
+            "rotation": 180,
+            "x": 930,
+            "y": 485
+          },
+          {
+            "net": "STEER_SIG",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "3",
+            "pinNumber": "3",
+            "primitiveId": "8736e547f0f0008b-e10",
+            "rotation": 180,
+            "x": 930,
+            "y": 475
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "8736e547f0f0008b",
+        "rotation": 0,
+        "subPartName": "TSM-103-01-L-SV-TR.1",
+        "supplier": "LCSC",
+        "supplierId": "C7074494",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TSM-103-01-L-SV-TR",
+          "uuid": "9a7452a6abf5644e"
+        },
+        "uniqueId": "gge15",
+        "x": 950,
+        "y": 485
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TSM-103-01-L-SV-TR",
+          "uuid": "245704a909088e65"
+        },
+        "componentType": "part",
+        "designator": "J9",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "245704a909088e65"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-SMD_3P-P2.54-V-M-LS5.3",
+          "uuid": "d908230110a7eb5e"
+        },
+        "manufacturer": "SAMTEC",
+        "manufacturerId": "TSM-103-01-L-SV-TR",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Circluar Pins/Square Pins": "方针",
+          "Color": "黑色",
+          "Contact Material": "磷青铜",
+          "Contact Plating": "锡",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TSM-103-01-L-SV-TR/8041108.html",
+          "Description": "插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:立贴;排数:单排;总PIN位数:3P;配合针长度:5.84mm;塑高:2.54mm;端接针长度:-;触头材质:磷青铜;触头镀层:锡;工作温度:-55℃~+125℃;颜色:黑色;",
+          "Insulation Height": "2.54mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "1x3P 间距:2.54mm 方针 立贴",
+          "Length of End Connection Pin": "-",
+          "Length of Mating Pin": "5.84mm",
+          "Mounting Type": "立贴",
+          "Number of Pins": "3P",
+          "Number of Rows": "单排",
+          "Operating Temperature": "-55℃~+125℃",
+          "PCB Layer": "Default",
+          "Pin Structure": "1x3P",
+          "Pitch": "2.54mm",
+          "Row Spacing": "-",
+          "Supplier Footprint": "SMD,P=2.54mm"
+        },
+        "pins": [
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "6a52c02527fa6a3e-e2",
+            "rotation": 180,
+            "x": 930,
+            "y": 335
+          },
+          {
+            "net": "V_SERVO",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "6a52c02527fa6a3e-e6",
+            "rotation": 180,
+            "x": 930,
+            "y": 325
+          },
+          {
+            "net": "PAN_SIG",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "3",
+            "pinNumber": "3",
+            "primitiveId": "6a52c02527fa6a3e-e10",
+            "rotation": 180,
+            "x": 930,
+            "y": 315
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "6a52c02527fa6a3e",
+        "rotation": 0,
+        "subPartName": "TSM-103-01-L-SV-TR.1",
+        "supplier": "LCSC",
+        "supplierId": "C7074494",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TSM-103-01-L-SV-TR",
+          "uuid": "9a7452a6abf5644e"
+        },
+        "uniqueId": "gge17",
+        "x": 950,
+        "y": 325
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SS222M160G12R7R1Z00ZZ",
+          "uuid": "6154d64fcb54f433"
+        },
+        "componentType": "part",
+        "designator": "C4",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "6154d64fcb54f433"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CAP-SMD_BD10.0-L10.3-W10.3-FD-1",
+          "uuid": "67da40308b5ef9f9"
+        },
+        "manufacturer": "CH(创慧电子)",
+        "manufacturerId": "SS222M160G12R7R1Z00ZZ",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/SS222M160G12R7R1Z00ZZ/50804207.html",
+          "Description": "容值:2200uF;精度:±20%;额定电压:16V;纹波电流:-;等效串联电阻(ESR):-;类型:聚合物;",
+          "Diameter": "10mm",
+          "Equivalent Series Resistance(ESR)": "-",
+          "Height - Seated (Max)": "12.7mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "2200uF ±20% 16V",
+          "Lifetime": "2000hrs@105℃",
+          "Mounting Type": "SMD",
+          "Operating Temperature": "-55℃~+105℃",
+          "PCB Layer": "Default",
+          "Pin Spacing": "-",
+          "Polarity type": "有极性",
+          "Ripple Current": "-",
+          "Supplier Footprint": "SMD,D10xL12.7mm",
+          "Tolerance": "±20%",
+          "Type": "聚合物",
+          "Value": "2200uF",
+          "Voltage Rating": "16V"
+        },
+        "pins": [
+          {
+            "net": "V_SERVO",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "691abcfae431c35f-e1",
+            "rotation": 180,
+            "x": 380,
+            "y": 330
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "691abcfae431c35f-e5",
+            "rotation": 0,
+            "x": 420,
+            "y": 330
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "691abcfae431c35f",
+        "rotation": 0,
+        "subPartName": "SS222M160G12R7R1Z00ZZ.1",
+        "supplier": "LCSC",
+        "supplierId": "C48542923",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SS222M160G12R7R1Z00ZZ",
+          "uuid": "cf538c5b0b0c2ddd"
+        },
+        "uniqueId": "gge13",
+        "x": 400,
+        "y": 330
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "XH-2P立贴",
+          "uuid": "03ad6edc0cf09159"
+        },
+        "componentType": "part",
+        "designator": "J2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "03ad6edc0cf09159"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-SMD_2P-P2.54_XH2.54-2AB",
+          "uuid": "95f19ccbdbe030c3"
+        },
+        "manufacturer": "BOOMELE(博穆精密)",
+        "manufacturerId": "XH-2P立贴",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Color": "米色",
+          "Contact Material": "磷青铜",
+          "Contact Plating": "锡",
+          "Current Rating": "3A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/XH-2P%25E7%25AB%258B%25E8%25B4%25B4/157457.html",
+          "Description": "插针结构:1x2P;间距:2.5mm;安装方式:立贴;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:3A;触头材质:磷青铜;触头镀层:锡;工作温度:-25℃~+85℃;",
+          "Flame Retardant Rating": "UL94V-0",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "1x2P 间距:2.5mm 立贴 系列:XH",
+          "Mounting Type": "立贴",
+          "Number of PINs Per Row": "2",
+          "Number of Pins": "2P",
+          "Number of Rows": "1",
+          "Operating Temperature": "-25℃~+85℃",
+          "PCB Layer": "Default",
+          "Pins Structure": "1x2P",
+          "Pitch": "2.5mm",
+          "Plastic Material": "LCP",
+          "Reference Series": "XH",
+          "Row Spacing": "-",
+          "Supplementary Features": "-",
+          "Supplier Footprint": "SMD,P=2.5mm",
+          "Voltage Rating": "250V",
+          "X-Length of Bottom Edge on Board (Spacing Line)": "12mm",
+          "Y-Width of Bottom Edge on Board": "6mm",
+          "Z-Height of the Board": "7.8mm"
+        },
+        "pins": [
+          {
+            "net": "EXT5_IN",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "ca0bfb698559a138-e5",
+            "rotation": 180,
+            "x": 165,
+            "y": 505
+          },
+          {
+            "net": "GND",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "ca0bfb698559a138-e9",
+            "rotation": 180,
+            "x": 165,
+            "y": 485
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "3",
+            "pinNumber": "3",
+            "primitiveId": "ca0bfb698559a138-e13",
+            "rotation": 270,
+            "x": 205,
+            "y": 465
+          },
+          {
+            "net": "",
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "4",
+            "pinNumber": "4",
+            "primitiveId": "ca0bfb698559a138-e17",
+            "rotation": 90,
+            "x": 205,
+            "y": 525
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ca0bfb698559a138",
+        "rotation": 0,
+        "subPartName": "XH2.54-2AB.1",
+        "supplier": "LCSC",
+        "supplierId": "C146125",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "XH2.54-2AB",
+          "uuid": "2cc42c977b8679a9"
+        },
+        "uniqueId": "gge8",
+        "x": 195,
+        "y": 495
+      }
+    ],
+    "count": 12,
+    "pinNetsAvailable": true,
+    "wires": []
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "13cc87eed5e2d531",
+    "documentType": "schematic",
+    "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "13cc87eed5e2d531",
+    "documentType": "schematic",
+    "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 127,
+  "seqAbandoned": 0
+}

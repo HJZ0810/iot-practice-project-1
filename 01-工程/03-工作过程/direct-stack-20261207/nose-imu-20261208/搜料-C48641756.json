@@ -1,0 +1,45 @@
+{
+  "id": "req_8452",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:15:50.5780732Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "插孔结构:1x8P;间距:2.54mm;行距:-;圆孔/方孔:方孔;安装方式:立贴;排数:单排;总孔位数:8P;额定电流:3A;额定电压:1kV;插孔方向:顶部;塑高:8.5mm;触头材质:磷青铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+        "footprintName": "HDR-SMD_8P-P2.54-V-F-LS4.7",
+        "lcsc": "C48641756",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "hanxia(韩下)",
+        "manufacturerId": "HX PM2.54-1x8P TP H8.5-ZQ",
+        "name": "HX PM2.54-1x8P TP H8.5-ZQ",
+        "symbolName": "HX PM2.54-1X8P TP H8.5-ZQ",
+        "uuid": "63efc9f992b742bb9c879ba3ad2c07c8"
+      }
+    ],
+    "count": 1,
+    "exactMatch": true,
+    "query": "C48641756"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 1791,
+  "seqAbandoned": 0
+}

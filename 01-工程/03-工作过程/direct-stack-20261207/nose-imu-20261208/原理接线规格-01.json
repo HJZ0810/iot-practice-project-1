@@ -1,0 +1,34 @@
+{
+  "connections": [
+    {
+      "pin": "C1:1",
+      "net": "V3V3",
+      "kind": "net_label"
+    },
+    {
+      "pin": "C1:2",
+      "net": "GND",
+      "kind": "net_label"
+    },
+    {
+      "pin": "C2:1",
+      "net": "V5_LOGIC",
+      "kind": "net_label"
+    },
+    {
+      "pin": "C2:2",
+      "net": "GND",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U1:31",
+      "net": "UART_AUX_TX",
+      "kind": "net_label"
+    },
+    {
+      "pin": "U1:30",
+      "net": "UART_AUX_RX",
+      "kind": "net_label"
+    }
+  ]
+}

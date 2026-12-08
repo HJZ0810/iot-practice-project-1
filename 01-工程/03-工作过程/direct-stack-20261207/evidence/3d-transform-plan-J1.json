@@ -1,0 +1,54 @@
+{
+  "id": "req_7596",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T15:36:14.7961156Z",
+  "ok": true,
+  "result": {
+    "after": "419.6853,283.4647,350.3939,0,0,0,0,0,0",
+    "before": "399.999,282.6766,0,0,0,0,0,0,0",
+    "designator": "J1",
+    "dryRun": true,
+    "primitiveId": "ef42eab537f424e5",
+    "rotationUnit": "deg",
+    "transform": {
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "size": {
+        "x": 419.685266,
+        "y": 283.46472,
+        "z": 350.39389
+      }
+    },
+    "unit": "mil"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "staleRisk": "PCB was mutated by pcb.model3d.set_transform since the last reload — pcb.model3d.set_transform (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable",
+  "seq": 1212,
+  "seqAbandoned": 0
+}

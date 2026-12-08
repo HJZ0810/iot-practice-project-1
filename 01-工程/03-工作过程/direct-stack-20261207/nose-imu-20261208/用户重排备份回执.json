@@ -1,0 +1,15 @@
+{
+  "id": "req_8444",
+  "ok": true,
+  "result": {
+    "bytes": 1036194,
+    "format": "epro2",
+    "path": "C:\\Users\\Administrator\\iot-practice-dot\\direct-stack-20261207\\nose-imu-20261208\\R07-用户重排现场备份.epro2",
+    "restoreVerified": false,
+    "sha256": "b2ebbd439322a40fb001015e5f12f2c4ab0be2ea50dd98a7971d532c88e4e049",
+    "uuid": "3df030ee7bd54103af250c445e56547c",
+    "zipIntegrityVerified": true
+  },
+  "type": "response",
+  "version": "v1"
+}

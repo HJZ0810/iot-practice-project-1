@@ -1,0 +1,66 @@
+{
+  "id": "req_9454",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T02:03:30.6251372Z",
+  "ok": true,
+  "result": {
+    "apertureVerifiedPads": 20,
+    "created": {
+      "lines": [
+        "590c01a35cda1819",
+        "587aa7f7742d185b",
+        "fe0f1aa7696aaa46",
+        "b6ad8bb3095be5bf",
+        "f8c18824c594c833"
+      ],
+      "pads": [
+        "3ef00bc4d10d89eb",
+        "1b5a4770be36b9d6",
+        "ce5f08d58cedf608",
+        "eaa6bf8c80b3f5a5",
+        "182c0d1aecbf2188",
+        "190cf9aac6bf215c",
+        "d65c81575e8c7ab6",
+        "d19fb3011f575a74",
+        "cbcc7c0fb5153287",
+        "d46e6fcdb90dfde4",
+        "57f8ac490cff405b",
+        "9673b9754403d3cb",
+        "a8714a88d3f96540",
+        "5525cd95d43bb953",
+        "cf273994350eb7ad",
+        "22cd0d163b6274f2",
+        "d2ffb4bebf2f1382",
+        "d090d1104f5b6d80",
+        "ee1293f5e458d676",
+        "e601da5de1a5d64e"
+      ]
+    },
+    "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+    "tabId": "b7e293baa53b4d3ea08a79164ed34cf7@e46f1de9d6fa485bb79ab357d0e37f35",
+    "uuid": "b7e293baa53b4d3ea08a79164ed34cf7",
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "b7e293baa53b4d3ea08a79164ed34cf7",
+    "documentType": "footprint",
+    "tabId": "b7e293baa53b4d3ea08a79164ed34cf7@e46f1de9d6fa485bb79ab357d0e37f35",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "1be9c163ff9b4ff6a5a27ee0b81a149c",
+    "documentType": "footprint",
+    "tabId": "1be9c163ff9b4ff6a5a27ee0b81a149c@e46f1de9d6fa485bb79ab357d0e37f35",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": false,
+  "mutationContextError": "handler-boundary documentUuid changed",
+  "seq": 2472,
+  "seqAbandoned": 0
+}

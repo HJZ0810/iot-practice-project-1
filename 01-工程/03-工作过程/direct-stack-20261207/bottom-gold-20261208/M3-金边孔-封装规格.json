@@ -1,0 +1,25 @@
+{
+  "pads": [
+    {
+      "solderMaskAndPasteMaskExpansion": {
+        "bottomSolderMask": 2,
+        "topSolderMask": 2
+      },
+      "layer": 12,
+      "rotation": 0,
+      "x": 0,
+      "shape": [
+        "ELLIPSE",
+        236.22047244,
+        236.22047244
+      ],
+      "y": 0,
+      "number": "1",
+      "hole": [
+        "ROUND",
+        125.98425197
+      ],
+      "metallization": true
+    }
+  ]
+}

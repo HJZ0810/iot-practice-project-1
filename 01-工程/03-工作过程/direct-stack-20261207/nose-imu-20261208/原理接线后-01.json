@@ -1,0 +1,1072 @@
+{
+  "id": "req_8738",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:21:39.4516272Z",
+  "ok": true,
+  "result": {
+    "check": null,
+    "componentCount": 9,
+    "components": [
+      {
+        "componentType": "sheet",
+        "designator": "",
+        "footprint": "",
+        "name": "主控与循迹",
+        "pins": [],
+        "primitiveId": "a77675d7263a36db",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "componentType": "part",
+        "designator": "U1",
+        "footprint": {
+          "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+          "name": "EA_AGENT__DOT_LCKFB_ESP32S3R8N8_R05_SMT40",
+          "uuid": "07be9d71390b082f"
+        },
+        "name": "",
+        "pins": [
+          {
+            "name": "G01",
+            "net": "GRAY_LD",
+            "number": "1"
+          },
+          {
+            "name": "G02",
+            "net": "GRAY_CLK",
+            "number": "2"
+          },
+          {
+            "name": "G03",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "G04",
+            "net": "GRAY_DATA",
+            "number": "4"
+          },
+          {
+            "name": "G05",
+            "net": "EA",
+            "number": "5"
+          },
+          {
+            "name": "G06",
+            "net": "EB",
+            "number": "6"
+          },
+          {
+            "name": "GND",
+            "net": "GND",
+            "number": "7"
+          },
+          {
+            "name": "G07",
+            "net": "EC",
+            "number": "8"
+          },
+          {
+            "name": "G08",
+            "net": "ED",
+            "number": "9"
+          },
+          {
+            "name": "G09",
+            "net": "I2C_SDA",
+            "number": "10"
+          },
+          {
+            "name": "G10",
+            "net": "I2C_SCL",
+            "number": "11"
+          },
+          {
+            "name": "G11",
+            "net": "IN_A1",
+            "number": "12"
+          },
+          {
+            "name": "G12",
+            "net": "IN_A2",
+            "number": "13"
+          },
+          {
+            "name": "G13",
+            "net": "IN_B1",
+            "number": "14"
+          },
+          {
+            "name": "G14",
+            "net": "IN_B2",
+            "number": "15"
+          },
+          {
+            "name": "RST",
+            "net": null,
+            "number": "16"
+          },
+          {
+            "name": "3V3",
+            "net": "V3V3",
+            "number": "17"
+          },
+          {
+            "name": "3V3",
+            "net": "V3V3",
+            "number": "18"
+          },
+          {
+            "name": "3V3",
+            "net": "V3V3",
+            "number": "19"
+          },
+          {
+            "name": "GND",
+            "net": "GND",
+            "number": "20"
+          },
+          {
+            "name": "G46",
+            "net": null,
+            "number": "40"
+          },
+          {
+            "name": "G45",
+            "net": null,
+            "number": "39"
+          },
+          {
+            "name": "G42",
+            "net": null,
+            "number": "38"
+          },
+          {
+            "name": "G41",
+            "net": null,
+            "number": "37"
+          },
+          {
+            "name": "G15",
+            "net": "STEER_PWM",
+            "number": "36"
+          },
+          {
+            "name": "G16",
+            "net": "PAN_PWM",
+            "number": "35"
+          },
+          {
+            "name": "G17",
+            "net": "IR_TX",
+            "number": "34"
+          },
+          {
+            "name": "G18",
+            "net": "IR_RX",
+            "number": "33"
+          },
+          {
+            "name": "GND",
+            "net": "GND",
+            "number": "32"
+          },
+          {
+            "name": "G21",
+            "net": "UART_AUX_TX",
+            "number": "31"
+          },
+          {
+            "name": "G40",
+            "net": "UART_AUX_RX",
+            "number": "30"
+          },
+          {
+            "name": "G39",
+            "net": null,
+            "number": "29"
+          },
+          {
+            "name": "G38",
+            "net": null,
+            "number": "28"
+          },
+          {
+            "name": "G47",
+            "net": null,
+            "number": "27"
+          },
+          {
+            "name": "G48",
+            "net": null,
+            "number": "26"
+          },
+          {
+            "name": "BOOT",
+            "net": null,
+            "number": "25"
+          },
+          {
+            "name": "5V",
+            "net": "V5_LOGIC",
+            "number": "24"
+          },
+          {
+            "name": "5V",
+            "net": "V5_LOGIC",
+            "number": "23"
+          },
+          {
+            "name": "5V",
+            "net": "V5_LOGIC",
+            "number": "22"
+          },
+          {
+            "name": "GND",
+            "net": "GND",
+            "number": "21"
+          }
+        ],
+        "primitiveId": "fe15857c59e0e002",
+        "supplierId": "",
+        "uniqueId": "gge1",
+        "x": 280,
+        "y": 520
+      },
+      {
+        "componentType": "part",
+        "designator": "J4",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-SMD_10P-P2.50_HANXIA_HX-2.54-10P-WT",
+          "uuid": "ba0886b7d1d68390"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": "V3V3",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "GND",
+            "number": "2"
+          },
+          {
+            "name": "3",
+            "net": "GL1",
+            "number": "3"
+          },
+          {
+            "name": "4",
+            "net": "GL2",
+            "number": "4"
+          },
+          {
+            "name": "5",
+            "net": "GL3",
+            "number": "5"
+          },
+          {
+            "name": "6",
+            "net": "GL4",
+            "number": "6"
+          },
+          {
+            "name": "7",
+            "net": "GL5",
+            "number": "7"
+          },
+          {
+            "name": "8",
+            "net": "GL6",
+            "number": "8"
+          },
+          {
+            "name": "9",
+            "net": "GL7",
+            "number": "9"
+          },
+          {
+            "name": "10",
+            "net": "GL8",
+            "number": "10"
+          },
+          {
+            "name": "11",
+            "net": null,
+            "number": "11"
+          },
+          {
+            "name": "12",
+            "net": null,
+            "number": "12"
+          }
+        ],
+        "primitiveId": "99e2237acf54b19d",
+        "supplierId": "C5343095",
+        "uniqueId": "gge31",
+        "x": 965,
+        "y": 650
+      },
+      {
+        "componentType": "part",
+        "designator": "U2",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOP-16_L10.0-W3.9-P1.27-LS6.0-BL",
+          "uuid": "6b8d3b9ebdff99c2"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "SH/LD#",
+            "net": "GRAY_LD",
+            "number": "1"
+          },
+          {
+            "name": "CLK",
+            "net": "GRAY_CLK",
+            "number": "2"
+          },
+          {
+            "name": "E",
+            "net": "GL5",
+            "number": "3"
+          },
+          {
+            "name": "F",
+            "net": "GL6",
+            "number": "4"
+          },
+          {
+            "name": "G",
+            "net": "GL7",
+            "number": "5"
+          },
+          {
+            "name": "H",
+            "net": "GL8",
+            "number": "6"
+          },
+          {
+            "name": "QH#",
+            "net": null,
+            "number": "7"
+          },
+          {
+            "name": "GND",
+            "net": "GND",
+            "number": "8"
+          },
+          {
+            "name": "QH",
+            "net": "GRAY_DATA",
+            "number": "9"
+          },
+          {
+            "name": "SER",
+            "net": "GND",
+            "number": "10"
+          },
+          {
+            "name": "A",
+            "net": "GL1",
+            "number": "11"
+          },
+          {
+            "name": "B",
+            "net": "GL2",
+            "number": "12"
+          },
+          {
+            "name": "C",
+            "net": "GL3",
+            "number": "13"
+          },
+          {
+            "name": "D",
+            "net": "GL4",
+            "number": "14"
+          },
+          {
+            "name": "CLKINH",
+            "net": "GND",
+            "number": "15"
+          },
+          {
+            "name": "VCC",
+            "net": "V3V3",
+            "number": "16"
+          }
+        ],
+        "primitiveId": "61089e1f1b5af31c",
+        "supplierId": "C61060",
+        "uniqueId": "gge2",
+        "x": 650,
+        "y": 650
+      },
+      {
+        "componentType": "part",
+        "designator": "U4",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "DIP-40_L20.32-W51.66-P2.54-LS15.24_OLD",
+          "uuid": "e97fddaf60826b9d"
+        },
+        "name": "",
+        "pins": [
+          {
+            "name": "G01",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "G02",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "G03",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "G04",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "G05",
+            "net": null,
+            "number": "5"
+          },
+          {
+            "name": "G06",
+            "net": null,
+            "number": "6"
+          },
+          {
+            "name": "GND",
+            "net": null,
+            "number": "7"
+          },
+          {
+            "name": "G07",
+            "net": null,
+            "number": "8"
+          },
+          {
+            "name": "G08",
+            "net": null,
+            "number": "9"
+          },
+          {
+            "name": "G09",
+            "net": null,
+            "number": "10"
+          },
+          {
+            "name": "G10",
+            "net": null,
+            "number": "11"
+          },
+          {
+            "name": "G11",
+            "net": null,
+            "number": "12"
+          },
+          {
+            "name": "G12",
+            "net": null,
+            "number": "13"
+          },
+          {
+            "name": "G13",
+            "net": null,
+            "number": "14"
+          },
+          {
+            "name": "G14",
+            "net": null,
+            "number": "15"
+          },
+          {
+            "name": "RST",
+            "net": null,
+            "number": "16"
+          },
+          {
+            "name": "3V3",
+            "net": null,
+            "number": "17"
+          },
+          {
+            "name": "3V3",
+            "net": null,
+            "number": "18"
+          },
+          {
+            "name": "3V3",
+            "net": null,
+            "number": "19"
+          },
+          {
+            "name": "GND",
+            "net": null,
+            "number": "20"
+          },
+          {
+            "name": "G01",
+            "net": null,
+            "number": "40"
+          },
+          {
+            "name": "G02",
+            "net": null,
+            "number": "39"
+          },
+          {
+            "name": "G03",
+            "net": null,
+            "number": "38"
+          },
+          {
+            "name": "G04",
+            "net": null,
+            "number": "37"
+          },
+          {
+            "name": "G05",
+            "net": null,
+            "number": "36"
+          },
+          {
+            "name": "G06",
+            "net": null,
+            "number": "35"
+          },
+          {
+            "name": "GND",
+            "net": null,
+            "number": "34"
+          },
+          {
+            "name": "G07",
+            "net": null,
+            "number": "33"
+          },
+          {
+            "name": "G08",
+            "net": null,
+            "number": "32"
+          },
+          {
+            "name": "G09",
+            "net": null,
+            "number": "31"
+          },
+          {
+            "name": "G10",
+            "net": null,
+            "number": "30"
+          },
+          {
+            "name": "G11",
+            "net": null,
+            "number": "29"
+          },
+          {
+            "name": "G12",
+            "net": null,
+            "number": "28"
+          },
+          {
+            "name": "G13",
+            "net": null,
+            "number": "27"
+          },
+          {
+            "name": "G14",
+            "net": null,
+            "number": "26"
+          },
+          {
+            "name": "RST",
+            "net": null,
+            "number": "25"
+          },
+          {
+            "name": "3V3",
+            "net": null,
+            "number": "24"
+          },
+          {
+            "name": "3V3",
+            "net": null,
+            "number": "23"
+          },
+          {
+            "name": "3V3",
+            "net": null,
+            "number": "22"
+          },
+          {
+            "name": "GND",
+            "net": null,
+            "number": "21"
+          }
+        ],
+        "primitiveId": "4f280a5b950be12f",
+        "supplierId": "",
+        "uniqueId": "gge32",
+        "x": 140,
+        "y": 165
+      },
+      {
+        "componentType": "netport",
+        "designator": "",
+        "footprint": "",
+        "name": "I2C_SDA",
+        "pins": [
+          {
+            "name": "BI",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "d9431712944758c4",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 150,
+        "y": 530
+      },
+      {
+        "componentType": "netport",
+        "designator": "",
+        "footprint": "",
+        "name": "I2C_SCL",
+        "pins": [
+          {
+            "name": "BI",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "85065780ce1796f6",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 150,
+        "y": 510
+      },
+      {
+        "componentType": "part",
+        "designator": "C1",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C1812",
+          "uuid": "63346a6963c2cbe5"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": "V3V3",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "GND",
+            "number": "2"
+          }
+        ],
+        "primitiveId": "413195e64f9d1fe2",
+        "supplierId": "C2173106",
+        "uniqueId": "gge4",
+        "x": 650,
+        "y": 405
+      },
+      {
+        "componentType": "part",
+        "designator": "C2",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C1812",
+          "uuid": "63346a6963c2cbe5"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": "V5_LOGIC",
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": "GND",
+            "number": "2"
+          }
+        ],
+        "primitiveId": "459fa41bbcf1d77a",
+        "supplierId": "C2173106",
+        "uniqueId": "gge5",
+        "x": 650,
+        "y": 295
+      }
+    ],
+    "floatingPinCount": 54,
+    "floatingPins": [
+      "U1.3",
+      "U1.16",
+      "U1.40",
+      "U1.39",
+      "U1.38",
+      "U1.37",
+      "U1.29",
+      "U1.28",
+      "U1.27",
+      "U1.26",
+      "U1.25",
+      "J4.11",
+      "J4.12",
+      "U2.7",
+      "U4.1",
+      "U4.2",
+      "U4.3",
+      "U4.4",
+      "U4.5",
+      "U4.6",
+      "U4.7",
+      "U4.8",
+      "U4.9",
+      "U4.10",
+      "U4.11",
+      "U4.12",
+      "U4.13",
+      "U4.14",
+      "U4.15",
+      "U4.16",
+      "U4.17",
+      "U4.18",
+      "U4.19",
+      "U4.20",
+      "U4.40",
+      "U4.39",
+      "U4.38",
+      "U4.37",
+      "U4.36",
+      "U4.35",
+      "U4.34",
+      "U4.33",
+      "U4.32",
+      "U4.31",
+      "U4.30",
+      "U4.29",
+      "U4.28",
+      "U4.27",
+      "U4.26",
+      "U4.25",
+      "U4.24",
+      "U4.23",
+      "U4.22",
+      "U4.21"
+    ],
+    "netCount": 30,
+    "netlistAvailable": true,
+    "nets": [
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "EA",
+        "pins": [
+          "U1.5"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "EB",
+        "pins": [
+          "U1.6"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "EC",
+        "pins": [
+          "U1.8"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "ED",
+        "pins": [
+          "U1.9"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GL1",
+        "pins": [
+          "J4.3",
+          "U2.11"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GL2",
+        "pins": [
+          "J4.4",
+          "U2.12"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GL3",
+        "pins": [
+          "J4.5",
+          "U2.13"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GL4",
+        "pins": [
+          "J4.6",
+          "U2.14"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GL5",
+        "pins": [
+          "J4.7",
+          "U2.3"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GL6",
+        "pins": [
+          "J4.8",
+          "U2.4"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GL7",
+        "pins": [
+          "J4.9",
+          "U2.5"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GL8",
+        "pins": [
+          "J4.10",
+          "U2.6"
+        ]
+      },
+      {
+        "degree": 10,
+        "isGlobal": true,
+        "net": "GND",
+        "pins": [
+          "U1.7",
+          "U1.20",
+          "U1.32",
+          "U1.21",
+          "J4.2",
+          "U2.8",
+          "U2.10",
+          "U2.15",
+          "C1.2",
+          "C2.2"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GRAY_CLK",
+        "pins": [
+          "U1.2",
+          "U2.2"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GRAY_DATA",
+        "pins": [
+          "U1.4",
+          "U2.9"
+        ]
+      },
+      {
+        "degree": 2,
+        "isGlobal": false,
+        "net": "GRAY_LD",
+        "pins": [
+          "U1.1",
+          "U2.1"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "I2C_SCL",
+        "pins": [
+          "U1.11"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "I2C_SDA",
+        "pins": [
+          "U1.10"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "IN_A1",
+        "pins": [
+          "U1.12"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "IN_A2",
+        "pins": [
+          "U1.13"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "IN_B1",
+        "pins": [
+          "U1.14"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "IN_B2",
+        "pins": [
+          "U1.15"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "IR_RX",
+        "pins": [
+          "U1.33"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "IR_TX",
+        "pins": [
+          "U1.34"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "PAN_PWM",
+        "pins": [
+          "U1.35"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "STEER_PWM",
+        "pins": [
+          "U1.36"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "UART_AUX_RX",
+        "pins": [
+          "U1.30"
+        ]
+      },
+      {
+        "degree": 1,
+        "isGlobal": false,
+        "net": "UART_AUX_TX",
+        "pins": [
+          "U1.31"
+        ]
+      },
+      {
+        "degree": 6,
+        "isGlobal": false,
+        "net": "V3V3",
+        "pins": [
+          "U1.17",
+          "U1.18",
+          "U1.19",
+          "J4.1",
+          "U2.16",
+          "C1.1"
+        ]
+      },
+      {
+        "degree": 4,
+        "isGlobal": false,
+        "net": "V5_LOGIC",
+        "pins": [
+          "U1.24",
+          "U1.23",
+          "U1.22",
+          "C2.1"
+        ]
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "1bb11994f2a8b7ed",
+    "documentType": "schematic",
+    "tabId": "1bb11994f2a8b7ed@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "1bb11994f2a8b7ed",
+    "documentType": "schematic",
+    "tabId": "1bb11994f2a8b7ed@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 2102,
+  "seqAbandoned": 0
+}

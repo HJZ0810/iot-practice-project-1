@@ -1,0 +1,228 @@
+{
+  "availability": {
+    "components.json": "available",
+    "drc.json": "available",
+    "nets.json": "available",
+    "pours.json": "available",
+    "snapshot.png": "available",
+    "tracks.json": "available",
+    "vias.json": "available"
+  },
+  "blank": false,
+  "capture": {
+    "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+    "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+    "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328",
+    "startedAt": "2026-12-07T14:23:02.421083Z",
+    "completedAt": "2026-12-07T14:23:06.4609543Z",
+    "consistency": "sequential-response-boundaries",
+    "identityVerified": true,
+    "requests": [
+      {
+        "action": "pcb.snapshot",
+        "requestId": "req_5836",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:23:02.421083Z",
+        "completedAt": "2026-12-07T14:23:02.5644506Z",
+        "responseCreatedAt": "2026-12-07T14:23:02.560042Z",
+        "resultSha256": "9ab13bfaa7c055123e398a099e09bd862fcf981858cc238611301b9ab62a9c9a",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 60,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.components.list",
+        "requestId": "req_5837",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:23:02.5880231Z",
+        "completedAt": "2026-12-07T14:23:02.6308892Z",
+        "responseCreatedAt": "2026-12-07T14:23:02.6158243Z",
+        "resultSha256": "b105ecce6953609d856db64f8d09bde4560278c8c407a108eed19811dca90a25",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 61,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_5838",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:23:02.6453985Z",
+        "completedAt": "2026-12-07T14:23:02.6541148Z",
+        "responseCreatedAt": "2026-12-07T14:23:02.6523619Z",
+        "resultSha256": "3e1cbb7e2283b7c0baef63908866616c731413c4f78e606b35342f216a671364",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 62,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.via.list",
+        "requestId": "req_5839",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:23:02.6556815Z",
+        "completedAt": "2026-12-07T14:23:02.662656Z",
+        "responseCreatedAt": "2026-12-07T14:23:02.6616248Z",
+        "resultSha256": "3ebdd5ba8869fde231f904ec153c60513572e2fa13fe0b2f9349ca0b8ae8aece",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 63,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.pour.list",
+        "requestId": "req_5840",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:23:02.6647892Z",
+        "completedAt": "2026-12-07T14:23:02.6734768Z",
+        "responseCreatedAt": "2026-12-07T14:23:02.6724482Z",
+        "resultSha256": "450c1cb71382370ba8aaffcab65e3f244b157175ee7fdae5ee286b048694be4d",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 64,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.nets.list",
+        "requestId": "req_5841",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:23:02.6756254Z",
+        "completedAt": "2026-12-07T14:23:02.686793Z",
+        "responseCreatedAt": "2026-12-07T14:23:02.6847057Z",
+        "resultSha256": "b4f0266e6170955fbda0f2c1619c8c27c6b59c3c2e3180b3011a48afee407ed8",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 65,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.drc.check",
+        "requestId": "req_5842",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:23:02.6888882Z",
+        "completedAt": "2026-12-07T14:23:06.4609543Z",
+        "responseCreatedAt": "2026-12-07T14:23:06.4476256Z",
+        "resultSha256": "e4f7860543304fea1fbd993c13a6f5e18144067e5fe60ef49f7ddfd5d71ab000",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 66,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      }
+    ]
+  },
+  "captureKind": "board-fitted-viewport-png",
+  "dataFiles": [
+    "components.json",
+    "tracks.json",
+    "vias.json",
+    "pours.json",
+    "nets.json",
+    "drc.json"
+  ],
+  "dir": "C:\\Users\\Administrator\\Pictures\\Agent截图\\20261207-智能小车直插\\01",
+  "drcPassKnown": true,
+  "drcPassed": false,
+  "fileHashes": {
+    "components.json": "7b44b261bbbe94236670bf738491accbb4c066698588170d26559e30ed0d3b7b",
+    "drc.json": "1afa45447fbe5eec64351673fabc364c20122c072749a14b5a656b76f553d0e4",
+    "nets.json": "f85a94ac7d66f746cb37c0e739bdce5ef365acbd63ce078ce4b23b686dcb3e36",
+    "pours.json": "a83d614fa38eae9421abdddb355a6e01d76b7f98a16578d245b8283e476200dc",
+    "snapshot.png": "17d37508626ceb5a9c6d9efd1573aaae649d24710a59419fcc5b13a9a192d020",
+    "tracks.json": "e91ffe188d8665a6318c3cdf3608813e8b35d17ce2ea438b908f972fb39e5adb",
+    "vias.json": "5980bdf09bfbb007516b642d70d5a500013989248b3a5a1c8131182d45e54846"
+  },
+  "fitApi": "eda.pcb_Document.zoomToBoardOutline",
+  "fitMode": "board",
+  "frameColors": 68,
+  "frameContent": 0.9682967810399717,
+  "imageValid": true,
+  "objectLevelExport": false,
+  "partial": [],
+  "sameImageAsPrevious": false,
+  "sha256": "17d37508626ceb5a9c6d9efd1573aaae649d24710a59419fcc5b13a9a192d020",
+  "sha256Source": "cli-artifact",
+  "snapshot": "C:\\Users\\Administrator\\Pictures\\Agent截图\\20261207-智能小车直插\\01\\snapshot.png",
+  "stage": "01-原版正面",
+  "stale": false
+}

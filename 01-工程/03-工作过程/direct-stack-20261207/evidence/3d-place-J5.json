@@ -1,0 +1,49 @@
+{
+  "id": "req_7500",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T15:31:51.2826606Z",
+  "ok": true,
+  "result": {
+    "applied": [
+      "rotation",
+      "x",
+      "y"
+    ],
+    "component": {
+      "addIntoBom": true,
+      "designator": "J5",
+      "layer": 1,
+      "locked": false,
+      "manufacturerId": "S4B-XH-SM4-TB(LF)(SN)",
+      "name": "={Manufacturer Part}",
+      "primitiveId": "eab578e2e15494f9",
+      "rotation": 144.02460000000002,
+      "supplierId": "C161861",
+      "uniqueId": "gge19",
+      "x": 2843.6760587517206,
+      "y": 1422.8528922952414
+    },
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 1175,
+  "seqAbandoned": 0
+}

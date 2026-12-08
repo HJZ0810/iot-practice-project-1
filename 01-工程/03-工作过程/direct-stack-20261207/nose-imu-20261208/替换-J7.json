@@ -1,0 +1,202 @@
+{
+  "id": "req_8632",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:21:12.3853952Z",
+  "ok": true,
+  "result": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HX PM2.54-1x8P TP H8.5-YQ",
+        "uuid": "df82de6fa055d0ae"
+      },
+      "componentType": "part",
+      "designator": "J7",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Manufacturer Part}",
+        "uuid": "df82de6fa055d0ae"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HDR-SMD_8P-P2.54-V-F-S4.7",
+        "uuid": "fcff6bb8fc2c17a4"
+      },
+      "manufacturer": "hanxia(韩下)",
+      "manufacturerId": "HX PM2.54-1x8P TP H8.5-YQ",
+      "mirror": false,
+      "name": "={Manufacturer Part}",
+      "net": "",
+      "otherProperty": {
+        "Circular Hole / Square Hole": "方孔",
+        "Contact Material": "黄铜",
+        "Contact Plating": "金",
+        "Current Rating": "3A",
+        "Datasheet": "https://item.szlcsc.com/datasheet/HX%2520PM2.54-1x8P%2520TP%2520H8.5-YQ/48791561.html",
+        "Description": "插孔结构:1x8P;间距:2.54mm;行距:-;圆孔/方孔:方孔;安装方式:立贴;排数:单排;总孔位数:8P;额定电流:3A;额定电压:1kV;插孔方向:顶部;塑高:8.5mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+        "Holes Direction": "顶部",
+        "Holes Structure": "1x8P",
+        "Insulation Height": "8.5mm",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "1x8P 间距:2.54mm 立贴",
+        "Mounting Type": "立贴",
+        "Number of Positions": "8P",
+        "Number of Rows": "单排",
+        "Operating Temperature": "-40℃~+105℃",
+        "PCB Layer": "Default",
+        "PIN Length": "-",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Supplementary Features": "-",
+        "Supplier Footprint": "SMD,P=2.54mm(交错脚)",
+        "Voltage Rating (Max)": "1kV"
+      },
+      "primitiveId": "92cd7b051d4c6c5d",
+      "rotation": 0,
+      "subPartName": "HX PM2.54-1X8P TP H8.5-YQ.1",
+      "supplier": "LCSC",
+      "supplierId": "C46635844",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "HX PM2.54-1X8P TP H8.5-YQ",
+        "uuid": "89eca3ff23a9f775"
+      },
+      "uniqueId": "gge41",
+      "x": 340,
+      "y": 390
+    },
+    "device": {
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "HX PM2.54-1x8P TP H8.5-YQ",
+      "uuid": "4815c3718fe74f4cb98b196e1e7ac664"
+    },
+    "geometryGuard": {
+      "baselineFindings": null,
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "pinDiff": {
+      "added": [
+        {
+          "pinName": "5",
+          "pinNumber": "5",
+          "x": 320,
+          "y": 385
+        },
+        {
+          "pinName": "6",
+          "pinNumber": "6",
+          "x": 320,
+          "y": 375
+        },
+        {
+          "pinName": "7",
+          "pinNumber": "7",
+          "x": 320,
+          "y": 365
+        },
+        {
+          "pinName": "8",
+          "pinNumber": "8",
+          "x": 320,
+          "y": 355
+        }
+      ],
+      "addedCount": 4,
+      "available": true,
+      "moved": [
+        {
+          "from": {
+            "x": 320,
+            "y": 405
+          },
+          "pinName": "1",
+          "pinNumber": "1",
+          "to": {
+            "x": 320,
+            "y": 425
+          }
+        },
+        {
+          "from": {
+            "x": 320,
+            "y": 395
+          },
+          "pinName": "2",
+          "pinNumber": "2",
+          "to": {
+            "x": 320,
+            "y": 415
+          }
+        },
+        {
+          "from": {
+            "x": 320,
+            "y": 385
+          },
+          "pinName": "3",
+          "pinNumber": "3",
+          "to": {
+            "x": 320,
+            "y": 405
+          }
+        },
+        {
+          "from": {
+            "x": 320,
+            "y": 375
+          },
+          "pinName": "4",
+          "pinNumber": "4",
+          "to": {
+            "x": 320,
+            "y": 395
+          }
+        }
+      ],
+      "movedCount": 4,
+      "newCount": 8,
+      "oldCount": 4,
+      "removed": [],
+      "removedCount": 0
+    },
+    "previousDevice": {
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "={Manufacturer Part}",
+      "resolvedVia": "native-device-source",
+      "uuid": "2aca0ba3c5bd43a6bd74b62b1c629bb3"
+    },
+    "previousPrimitiveId": "fbf4fdf2f8a0c19f",
+    "primitiveId": "92cd7b051d4c6c5d"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "fdaf987154487a32",
+    "documentType": "schematic",
+    "tabId": "fdaf987154487a32@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "fdaf987154487a32",
+    "documentType": "schematic",
+    "tabId": "fdaf987154487a32@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "warnings": [
+    "Re-placing minted a new primitiveId; wires on the old pins may need re-drawing — run `sch drc` / `sch check` to confirm connectivity.",
+    "Pin geometry differs from the old device (removed=0, added=4, moved=4) — existing wires will NOT line up; re-wire the affected pins."
+  ],
+  "seq": 1948,
+  "seqAbandoned": 0
+}

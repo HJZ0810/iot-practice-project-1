@@ -1,0 +1,15 @@
+{
+  "id": "req_8384",
+  "ok": true,
+  "result": {
+    "bytes": 1036177,
+    "format": "epro2",
+    "path": "C:\\Users\\Administrator\\iot-practice-dot\\direct-stack-20261207\\right-angle-20261208\\物联网实训-R0.7-弯针与串口修正版.epro2",
+    "restoreVerified": false,
+    "sha256": "e85ca797a4f2c844d9945d472e5a5321b242bd05b4f2a72b4fd6061d910c5ea4",
+    "uuid": "3df030ee7bd54103af250c445e56547c",
+    "zipIntegrityVerified": true
+  },
+  "type": "response",
+  "version": "v1"
+}

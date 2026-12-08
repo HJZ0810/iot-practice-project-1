@@ -1,0 +1,90 @@
+{
+  "id": "req_6310",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T14:36:06.3912075Z",
+  "ok": true,
+  "result": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "T520D227M010ATE025",
+        "uuid": "33bc75d5a08b1cad"
+      },
+      "componentType": "part",
+      "designator": "C4",
+      "device": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "={Value}",
+        "uuid": "33bc75d5a08b1cad"
+      },
+      "footprint": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CASE-D_7343",
+        "uuid": "abdd45269ef264b7"
+      },
+      "manufacturer": "KEMET(基美)",
+      "manufacturerId": "T520D227M010ATE025",
+      "mirror": false,
+      "name": "={Value}",
+      "net": "",
+      "otherProperty": {
+        "Datasheet": "https://item.szlcsc.com/datasheet/T520D227M010ATE025/117998.html",
+        "Description": "容值:220uF;精度:±20%;额定电压:10V;等效串联电阻(ESR):25mΩ@100kHz;",
+        "Equivalent Series Resistance(ESR)": "25mΩ@100kHz",
+        "JLCPCB Part Class": "Extended Part",
+        "LCSC Part Name": "220uF ±20% 10V",
+        "Operating Temperature": "-55℃~+105℃",
+        "PCB Layer": "Default",
+        "Supplier Footprint": "CASE-D-7343",
+        "Tolerance": "±20%",
+        "Value": "220uF",
+        "Voltage Rating": "10V"
+      },
+      "primitiveId": "1e94817f794181c4",
+      "rotation": 0,
+      "subPartName": "T520D227M010ATE025.1",
+      "supplier": "LCSC",
+      "supplierId": "C116743",
+      "symbol": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "T520D227M010ATE025",
+        "uuid": "86888f8295efc580"
+      },
+      "uniqueId": "",
+      "x": 430,
+      "y": 325
+    },
+    "geometryGuard": {
+      "baselineFindings": null,
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "primitiveId": "1e94817f794181c4"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "13cc87eed5e2d531",
+    "documentType": "schematic",
+    "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "13cc87eed5e2d531",
+    "documentType": "schematic",
+    "tabId": "13cc87eed5e2d531@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 370,
+  "seqAbandoned": 0
+}

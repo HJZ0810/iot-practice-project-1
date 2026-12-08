@@ -1,0 +1,95 @@
+{
+  "02": {
+    "components": [
+      {
+        "ref": "J8",
+        "primitiveId": "ee4b7e7f9101cb2a",
+        "uniqueId": "gge15",
+        "part": "C46061676",
+        "pins": {
+          "1": "GND",
+          "2": "V_SERVO",
+          "3": "STEER_SIG"
+        }
+      },
+      {
+        "ref": "J9",
+        "primitiveId": "901c07a7ea7834a9",
+        "uniqueId": "gge17",
+        "part": "C46061676",
+        "pins": {
+          "1": "GND",
+          "2": "V_SERVO",
+          "3": "PAN_SIG"
+        }
+      }
+    ],
+    "detach": [
+      "00124e416d7df7ea",
+      "0fdb0ba6ac2b3683",
+      "196d00f43ce25866",
+      "95bf91d451687c97",
+      "99a3f8a9d94b237c",
+      "b81cbef5c859f55c"
+    ]
+  },
+  "03": {
+    "components": [
+      {
+        "ref": "J5",
+        "primitiveId": "118f21a461a40637",
+        "uniqueId": "gge19",
+        "part": "C46061677",
+        "pins": {
+          "1": "GND",
+          "2": "IR_TX",
+          "3": "IR_TX_RAW",
+          "4": "V5_LOGIC"
+        }
+      },
+      {
+        "ref": "J6",
+        "primitiveId": "f5e8ef7bf1ed017c",
+        "uniqueId": "gge20",
+        "part": "C46061677",
+        "pins": {
+          "1": "GND",
+          "2": "BT_TX",
+          "3": "BT_TX_RAW",
+          "4": "V5_LOGIC"
+        }
+      },
+      {
+        "ref": "J7",
+        "primitiveId": "8b290be8ed3cf290",
+        "uniqueId": "gge41",
+        "part": "C46061677",
+        "pins": {
+          "1": "V3V3",
+          "2": "GND",
+          "3": "I2C_SDA",
+          "4": "I2C_SCL"
+        }
+      }
+    ],
+    "detach": [
+      "020ad9530911b582",
+      "082ae6d69abca2e8",
+      "09f79495570d99af",
+      "1af277799d2b5b46",
+      "28b78775e6830e6d",
+      "389c4274b037855a",
+      "63b00229206596ec",
+      "68521e00f74607c8",
+      "71c8e1f836b3dd45",
+      "7616ba2fe78e56a3",
+      "81b7cf44a6992f66",
+      "900b224717dfb89a",
+      "a242079eedeeea72",
+      "aa497c2afef9d5b0",
+      "bd9f58a3be9f70b0",
+      "da8dd8ef95e82ce8",
+      "e14c43305969972f"
+    ]
+  }
+}

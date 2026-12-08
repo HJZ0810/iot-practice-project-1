@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "succeeded": [
+    "C3:2"
+  ],
+  "connections": [
+    {
+      "pin": "C3:2",
+      "net": "GND",
+      "kind": "ground",
+      "pinX": 915,
+      "pinY": 655,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 935,
+          "y": 655
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 999999991.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000001.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 1000011601.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "wirePrimitiveId": "892461243db42699",
+      "flagPrimitiveId": "5720761033a366a0",
+      "state": "new"
+    }
+  ]
+}

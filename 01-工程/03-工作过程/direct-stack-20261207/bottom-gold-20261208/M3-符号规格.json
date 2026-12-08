@@ -1,0 +1,26 @@
+{
+  "pins": [
+    {
+      "x": -30,
+      "shape": "None",
+      "length": 15,
+      "pinType": "Passive",
+      "number": "1",
+      "y": 0,
+      "name": "M3",
+      "rotation": 0
+    }
+  ],
+  "outline": [
+    -15,
+    -15,
+    15,
+    -15,
+    15,
+    15,
+    -15,
+    15,
+    -15,
+    -15
+  ]
+}

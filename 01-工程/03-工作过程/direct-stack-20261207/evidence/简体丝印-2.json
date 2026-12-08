@@ -1,0 +1,43 @@
+{
+  "id": "req_6666",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T14:51:24.1152523Z",
+  "ok": true,
+  "result": {
+    "bbox": {
+      "maxX": 3006.69291338583,
+      "maxY": 1007.8740157480299,
+      "minX": 2896.69291338583,
+      "minY": 935.2073490813633
+    },
+    "fontFamily": "Microsoft YaHei",
+    "fontSize": 55,
+    "layer": 4,
+    "lineWidth": 6,
+    "primitiveId": "6e532b5b7b12de1d",
+    "rotation": 0,
+    "x": 3006.69291338583,
+    "y": 1007.87401574803
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 607,
+  "seqAbandoned": 0
+}

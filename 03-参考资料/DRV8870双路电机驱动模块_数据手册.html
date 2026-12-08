@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DRV8870 双路电机驱动模块 — 数据手册</title>
+<style>
+  @media print { body { margin: 0; } .page-break { page-break-before: always; } }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Microsoft YaHei", "SimSun", sans-serif;
+    font-size: 11pt;
+    line-height: 1.8;
+    color: #222;
+    max-width: 960px;
+    margin: 40px auto;
+    padding: 20px 40px;
+    background: #fff;
+  }
+  .cover {
+    text-align: center;
+    padding: 40px 0;
+    border: 3px solid #003399;
+    margin-bottom: 40px;
+  }
+  .cover h1 { font-size: 24pt; color: #003399; margin: 0 0 8px; border: none; }
+  .cover h2 { font-size: 16pt; color: #555; margin: 0 0 20px; border: none; font-weight: normal; }
+  .cover .rev { font-size: 10pt; color: #888; }
+  h1 {
+    font-size: 18pt;
+    border-bottom: 2px solid #003399;
+    padding-bottom: 6px;
+    margin: 36px 0 16px;
+    color: #003399;
+  }
+  h2 {
+    font-size: 14pt;
+    color: #0055cc;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 4px;
+    margin: 28px 0 12px;
+  }
+  h3 {
+    font-size: 12pt;
+    color: #333;
+    margin: 20px 0 8px;
+  }
+  h4 { font-size: 11pt; color: #555; margin: 16px 0 6px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 20px;
+    font-size: 9.5pt;
+  }
+  th {
+    background: #003399;
+    color: white;
+    padding: 7px 10px;
+    text-align: center;
+    font-weight: bold;
+  }
+  td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td { background: #f5f7fa; }
+  .note {
+    background: #fffbe6;
+    border-left: 4px solid #ffc107;
+    padding: 10px 16px;
+    margin: 10px 0 18px;
+    font-size: 9.5pt;
+    color: #666;
+  }
+  .warn {
+    background: #fff0f0;
+    border-left: 4px solid #e74c3c;
+    padding: 10px 16px;
+    margin: 10px 0 18px;
+    font-size: 9.5pt;
+  }
+  .info {
+    background: #e8f4fd;
+    border-left: 4px solid #2196F3;
+    padding: 10px 16px;
+    margin: 10px 0 18px;
+    font-size: 9.5pt;
+  }
+  ul, ol { padding-left: 24px; }
+  li { margin: 3px 0; }
+  .spec-table td:first-child { font-weight: bold; width: 35%; }
+  .pin-table td:first-child { font-weight: bold; text-align: center; width: 8%; }
+  .footer {
+    text-align: center;
+    font-size: 9pt;
+    color: #999;
+    margin-top: 40px;
+    border-top: 1px solid #ddd;
+    padding-top: 16px;
+  }
+  .figure {
+    background: #fafafa;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 16px 0;
+    text-align: center;
+    font-size: 9pt;
+    color: #888;
+  }
+</style>
+</head>
+<body>
+
+<!-- ====== 封面 ====== -->
+<div class="cover">
+  <h1>DRV8870 双路电机驱动模块</h1>
+  <h2>数据手册</h2>
+  <p style="font-size:13pt;color:#333;">基于 TI DRV8870 — 3.6A 刷式直流电机驱动</p>
+  <p style="font-size:10pt;color:#666;">双通道独立控制 | 编码器接口 | 板载电源 | 完善保护</p>
+  <p class="rev">版本：V1.1 | 2025年7月</p>
+</div>
+
+<!-- ====== 1 产品概述 ====== -->
+<h1>1 产品概述</h1>
+
+<h2>1.1 产品简介</h2>
+<p>DRV8870 双路电机驱动模块是一款基于 TI DRV8870 芯片设计的高性能直流有刷电机驱动板。模块集成两路完全独立的 DRV8870 电机驱动通道，每路均可提供最高 3.6A 峰值电流，支持 PWM 调速控制、集成电流调节以及完善的故障保护功能。</p>
+<p>模块特别内置了双路编码器接口（每通道 AB 相），可方便连接带编码器的直流减速电机，实现闭环速度或位置控制。板载高效 DC-DC 降压电路，支持宽电压输入，同时为控制器提供稳定的 5V 和 3.3V 电源输出。</p>
+<p>适用于机器人、自动化设备、智能小车、打印机等需要双电机独立驱动和速度反馈的应用场景。</p>
+
+<h2>1.2 产品特性</h2>
+<ul>
+  <li><b>双通道独立驱动</b> — 两路完全独立的 DRV8870 电机驱动通道</li>
+  <li><b>宽电压输入</b> — 支持 6.5V ~ 40V 直流输入</li>
+  <li><b>大电流输出</b> — 每通道峰值电流 3.6A，持续电流约 2A</li>
+  <li><b>低导通电阻</b> — 典型 R<sub>DS(on)</sub> 565mΩ（HS + LS），发热低</li>
+  <li><b>PWM 调速</b> — 支持 0 ~ 100kHz PWM 频率，正反转及制动控制</li>
+  <li><b>双编码器接口</b> — 每通道独立 AB 相编码器输入，支持速度/位置闭环</li>
+  <li><b>板载双路电源</b> — 内置 5V/2A 和 3.3V/1A 稳压输出，可为控制器供电</li>
+  <li><b>电流检测</b> — 每通道 100mΩ 检流电阻，支持电流实时监测与限流</li>
+  <li><b>完善保护</b> — 欠压锁定 (UVLO)、过流保护 (OCP)、过热关断 (TSD)</li>
+  <li><b>续流保护</b> — 降压电路内置 SS34 肖特基续流二极管，为 XL1509 降压转换器提供续流回路（注：电机电源为直连，反接会损坏芯片）</li>
+  <li><b>状态指示</b> — 板载 5V 和 3.3V 电源指示灯</li>
+  <li><b>紧凑尺寸</b> — 适合嵌入各种小型设备</li>
+</ul>
+
+<h2>1.3 应用场景</h2>
+<ul>
+  <li>智能小车 / 机器人底盘双轮驱动</li>
+  <li>AGV 自动导引车</li>
+  <li>CNC 雕刻机 / 3D 打印机</li>
+  <li>自动化设备双轴控制</li>
+  <li>服务机器人关节电机驱动</li>
+  <li>科教实验平台</li>
+</ul>
+
+<!-- ====== 2 硬件规格 ====== -->
+<h1>2 硬件规格</h1>
+
+<h2>2.1 绝对最大额定值</h2>
+<table class="spec-table">
+  <tr><th>参数</th><th>最小值</th><th>最大值</th><th>单位</th></tr>
+  <tr><td>输入电源电压 (VIN)</td><td>-0.3</td><td>40</td><td>V</td></tr>
+  <tr><td>逻辑输入电压 (AIN1/2, BIN1/2)</td><td>-0.3</td><td>5.5</td><td>V</td></tr>
+  <tr><td>编码器输入电压 (EA1/2, EB1/2)</td><td>-0.3</td><td>5.5</td><td>V</td></tr>
+  <tr><td>单通道峰值输出电流</td><td>—</td><td>3.6</td><td>A</td></tr>
+  <tr><td>工作环境温度</td><td>-20</td><td>85</td><td>°C</td></tr>
+  <tr><td>存储温度</td><td>-40</td><td>125</td><td>°C</td></tr>
+</table>
+
+<h2>2.2 推荐工作条件</h2>
+<table class="spec-table">
+  <tr><th>参数</th><th>最小值</th><th>典型值</th><th>最大值</th><th>单位</th></tr>
+  <tr><td>输入电源电压 (VIN)</td><td>6.5</td><td>12 / 24</td><td>36</td><td>V</td></tr>
+  <tr><td>逻辑输入高电平 (IN1/IN2)</td><td>1.5</td><td>3.3</td><td>5.5</td><td>V</td></tr>
+  <tr><td>逻辑输入低电平 (IN1/IN2)</td><td>0</td><td>—</td><td>0.5</td><td>V</td></tr>
+  <tr><td>PWM 频率</td><td>0</td><td>5 ~ 20</td><td>100</td><td>kHz</td></tr>
+  <tr><td>单通道持续输出电流</td><td>—</td><td>—</td><td>2.0</td><td>A</td></tr>
+  <tr><td>5V 输出最大电流</td><td>—</td><td>—</td><td>2.0</td><td>A</td></tr>
+  <tr><td>3.3V 输出最大电流</td><td>—</td><td>—</td><td>1.0</td><td>A</td></tr>
+  <tr><td>工作环境温度</td><td>-20</td><td>25</td><td>85</td><td>°C</td></tr>
+</table>
+
+<div class="note"><b>注意：</b>当 VIN 低于 7V 时，5V 降压电路可能无法稳定输出 5V，但仍可为 3.3V LDO 供电。建议使用 7V 以上电源以获得最佳性能。持续电流受 PCB 散热条件限制，建议在持续大电流 (>1.5A) 应用时增加散热措施。</div>
+
+<h2>2.3 电气特性</h2>
+<p style="font-size:9pt;color:#666;">（以下参数为单通道典型值，TA = 25°C，VM = 12V，除非另有说明）</p>
+
+<table class="spec-table">
+  <tr><th>参数</th><th>条件</th><th>典型值</th><th>单位</th></tr>
+  <tr><td>电机驱动芯片</td><td>—</td><td>TI DRV8870DDAR</td><td>—</td></tr>
+  <tr><td>H 桥导通电阻 R<sub>DS(on)</sub></td><td>HS + LS, I = 1A</td><td>565</td><td>mΩ</td></tr>
+  <tr><td>检流电阻 R<sub>SENSE</sub></td><td>每通道</td><td>100</td><td>mΩ</td></tr>
+  <tr><td>电流检测增益 A<sub>V</sub></td><td>VREF = 3.3V 时</td><td>10</td><td>V/V</td></tr>
+  <tr><td>默认电流限值 I<sub>TRIP</sub></td><td>VREF = 3.3V, R<sub>SENSE</sub> = 100mΩ</td><td>3.3</td><td>A</td></tr>
+  <tr><td>PWM 关断时间 t<sub>OFF</sub></td><td>—</td><td>25</td><td>µs</td></tr>
+  <tr><td>死区时间 t<sub>DEAD</sub></td><td>—</td><td>220</td><td>ns</td></tr>
+  <tr><td>休眠电流</td><td>IN1 = IN2 = 0</td><td>&lt; 10</td><td>µA</td></tr>
+  <tr><td>5V 电源纹波</td><td>满载 2A</td><td>&lt; 100</td><td>mV</td></tr>
+  <tr><td>3.3V 电源纹波</td><td>满载 1A</td><td>&lt; 50</td><td>mV</td></tr>
+</table>
+
+<h2>2.4 保护功能</h2>
+<table class="spec-table">
+  <tr><th>保护类型</th><th>触发条件</th><th>响应方式</th><th>恢复方式</th></tr>
+  <tr><td>续流二极管</td><td>XL1509 内部开关关断</td><td>SS34 为电感电流提供续流回路</td><td>自动工作（Buck 拓扑必需）</td></tr>
+  <tr><td>欠压锁定 (UVLO)</td><td>VM &lt; 6.4V</td><td>H 桥禁用</td><td>VM 恢复后自动恢复</td></tr>
+  <tr><td>过流保护 (OCP)</td><td>I<sub>OUT</sub> &gt; 4.5A</td><td>H 桥禁用 3ms</td><td>3ms 后自动重试</td></tr>
+  <tr><td>热关断 (TSD)</td><td>T<sub>J</sub> &gt; 175°C</td><td>H 桥禁用</td><td>降温至 ~135°C 后自动恢复</td></tr>
+</table>
+
+<!-- ====== 3 硬件架构 ====== -->
+<h1>3 硬件架构</h1>
+
+<h2>3.1 系统框图</h2>
+<div class="figure">
+  <pre style="text-align:left;display:inline-block;font-size:9pt;line-height:1.6;">
+                        ┌─────────────────────────────────────────────────────────┐
+                        │                 DRV8870 双路电机驱动模块                      │
+                        │                                                         │
+  VIN (6.5~40V)  ──────┤→ [SW4 总开关] → ┬→ VM 电机电源 (直连 DRV8870) ───────┤
+  DC005 (5521)         │                  │                                      │
+                        │                  ├→ [XL1509-5.0 + SS34 续流] → +5V/2A ─┬→ [AMS1117] → 3.3V/1A
+                        │                  │      降压转换器 (仅逻辑电源)     │     LDO        │
+                        │                  │                                 │               │
+                        │                  ▼                                 ▼               │
+                        │            ┌──────────┐ ┌──────────┐                               │
+                        │            │ DRV8870  │ │ DRV8870  │                               │
+  AIN1, AIN2  ─────────┤→ 逻辑控制 →│  U2 (A)  │ │  U1 (B)  │← 逻辑控制 ←── BIN1, BIN2       │
+                        │            │ 通道 A   │ │ 通道 B   │                               │
+                        │            │ 100mΩ Rs │ │ 100mΩ Rs │                               │
+                        │            └────┬─────┘ └────┬─────┘                               │
+                        │                 │            │                                     │
+  AOUT1, AOUT2 ←───────┤─────────────────┤            ├──────────────────→ BOUT1, BOUT2       │
+                        │                 │            │                                     │
+  EA1, EB1    ←────────┤── 编码器接口 A ─┘            └── 编码器接口 B ──→ EA2, EB2          │
+                        │                                                                 │
+                        │  电源指示: LED1 (3.3V)  LED2 (5V)   4× M3 定位孔 (3mm)
+                        └─────────────────────────────────────────────────────────┘
+  </pre>
+  <p>图 1. 模块系统框图</p>
+</div>
+
+<h2>3.2 电源架构</h2>
+<p>模块采用双路供电架构，电机电源与逻辑电源独立分配：</p>
+<ol>
+  <li><b>电机电源（VM）：</b>VIN 经 SW4 总开关后<b>直接</b>供给两片 DRV8870 的 VM 引脚（不经续流二极管所在的降压支路），每路均有 47µF 大容量电容和 100nF 高频旁路电容。这样的直连设计确保电机驱动部分获得最低阻抗的供电通路，减少大电流下的压降损耗。</li>
+  <li><b>逻辑电源 — 第一级（5V 降压）：</b>VIN 经 SW4 总开关后，由 XL1509-5.0E1 降压转换器（150kHz 开关频率）配合 SS34 肖特基续流二极管转换为稳定的 5V 输出，最大输出电流 2A。该 5V 电源同时为编码器接口、外部控制器以及第二级 LDO 供电。SS34 续流二极管为 Buck 电路中电感提供续流回路，不影响电机供电。</li>
+  <li><b>逻辑电源 — 第二级（3.3V LDO）：</b>采用 AMS1117-3.3 低压差线性稳压器，将 5V 转换为低噪声的 3.3V 输出，最大输出电流 1A。3.3V 电源用于 DRV8870 的 VREF 引脚（设置电流限值）以及为外部 MCU 提供逻辑电源。</li>
+</ol>
+
+<h2>3.3 电机驱动电路</h2>
+<p>每个通道由一片 TI DRV8870DDAR 芯片独立驱动，配置如下：</p>
+<ul>
+  <li><b>控制方式：</b>IN1/IN2 双线控制，支持正转 / 反转 / 制动 / 滑行四种模式</li>
+  <li><b>电流检测：</b>ISEN 引脚通过 100mΩ (R1/R2) 检流电阻接地</li>
+  <li><b>电流限值：</b>默认 VREF = 3.3V，I<sub>TRIP</sub> = 3.3V / (10 × 0.1Ω) = 3.3A</li>
+  <li><b>旁路电容：</b>每通道 VM 引脚配有 47µF 电解电容 + 100nF 陶瓷电容</li>
+</ul>
+
+<h4>H 桥控制真值表</h4>
+<table>
+  <tr><th>IN1</th><th>IN2</th><th>OUT1</th><th>OUT2</th><th>工作模式</th><th>说明</th></tr>
+  <tr><td>0</td><td>0</td><td>高阻</td><td>高阻</td><td>滑行 / 休眠</td><td>电机惯性滑行，1ms 后进入低功耗休眠</td></tr>
+  <tr><td>0</td><td>1</td><td>L</td><td>H</td><td>反转</td><td>电流 OUT2 → OUT1</td></tr>
+  <tr><td>1</td><td>0</td><td>H</td><td>L</td><td>正转</td><td>电流 OUT1 → OUT2</td></tr>
+  <tr><td>1</td><td>1</td><td>L</td><td>L</td><td>制动</td><td>低侧慢衰减制动</td></tr>
+</table>
+
+<div class="info"><b>推荐 PWM 策略：</b>使用"驱动 + 制动"方式（如 IN1=1, IN2=PWM 或 IN1=PWM, IN2=0 用于调速，占空比 = 转速百分比）。避免使用"驱动 + 滑行"方式，因为频繁唤醒会增加电流消耗。</div>
+
+<!-- ====== 4 接口定义 ====== -->
+<h1>4 接口定义</h1>
+
+  <h2>4.1 电源输出接口 (H1)</h2>
+  <p>H1 为 2×6P 双排排针，将板载稳压电源（5V、3.3V）及 GND 引出（共 6×GND + 3×5V + 3×3.3V），方便为外部 MCU 或编码器供电。引脚定义如下：</p>
+
+  <table class="pin-table">
+    <tr><th>引脚</th><th>名称</th><th>类型</th><th>功能描述</th></tr>
+    <tr><td>1</td><td>GND</td><td>电源</td><td>公共地</td></tr>
+    <tr><td>2</td><td>GND</td><td>电源</td><td>公共地</td></tr>
+    <tr><td>3</td><td>3V3</td><td>输出</td><td>3.3V 稳压输出（最大 1A，可供 MCU 使用）</td></tr>
+    <tr><td>4</td><td>3V3</td><td>输出</td><td>3.3V 稳压输出（最大 1A，可供 MCU 使用）</td></tr>
+    <tr><td>5</td><td>+5V</td><td>输出</td><td>5V 稳压输出（最大 2A，可供编码器/舵机等使用）</td></tr>
+    <tr><td>6</td><td>+5V</td><td>输出</td><td>5V 稳压输出（最大 2A，可供编码器/舵机等使用）</td></tr>
+    <tr><td>7</td><td>GND</td><td>电源</td><td>公共地</td></tr>
+    <tr><td>8</td><td>GND</td><td>电源</td><td>公共地</td></tr>
+    <tr><td>9</td><td>3V3</td><td>输出</td><td>3.3V 稳压输出（最大 1A，可供 MCU 使用）</td></tr>
+    <tr><td>10</td><td>+5V</td><td>输出</td><td>5V 稳压输出（最大 2A，可供编码器/舵机等使用）</td></tr>
+    <tr><td>11</td><td>GND</td><td>电源</td><td>公共地</td></tr>
+    <tr><td>12</td><td>GND</td><td>电源</td><td>公共地</td></tr>
+  </table>
+
+  <h2>4.2 控制信号接口 (H3)</h2>
+  <p>H3 为 2×4P 双排排针，包含双通道电机控制信号和编码器输入信号。引脚定义如下：</p>
+
+  <table class="pin-table">
+    <tr><th>引脚</th><th>名称</th><th>类型</th><th>功能描述</th></tr>
+    <tr><td>1</td><td>AIN1</td><td>输入</td><td>通道 A — 电机控制输入 1（3.3V/5V 逻辑兼容）</td></tr>
+    <tr><td>2</td><td>AIN2</td><td>输入</td><td>通道 A — 电机控制输入 2（3.3V/5V 逻辑兼容）</td></tr>
+    <tr><td>3</td><td>EA1</td><td>输入</td><td>通道 A — 编码器 A 相信号</td></tr>
+    <tr><td>4</td><td>EB1</td><td>输入</td><td>通道 A — 编码器 B 相信号</td></tr>
+    <tr><td>5</td><td>BIN1</td><td>输入</td><td>通道 B — 电机控制输入 1（3.3V/5V 逻辑兼容）</td></tr>
+    <tr><td>6</td><td>BIN2</td><td>输入</td><td>通道 B — 电机控制输入 2（3.3V/5V 逻辑兼容）</td></tr>
+    <tr><td>7</td><td>EB2</td><td>输入</td><td>通道 B — 编码器 B 相信号</td></tr>
+    <tr><td>8</td><td>EA2</td><td>输入</td><td>通道 B — 编码器 A 相信号</td></tr>
+  </table>
+
+  <div class="note"><b>接口提示：</b>编码器输入引脚（EA1/EB1/EA2/EB2）通过上拉电阻连接至 3.3V，适配标准 5V 或 3.3V 编码器信号。逻辑输入（AIN1/2, BIN1/2）兼容 3.3V 和 5V 电平，内部具有 100kΩ 下拉电阻，悬空时默认为低电平。</div>
+<h2>4.3 电机与编码器接口</h2>
+
+<h3>通道 A 接口 (6Pin XH2.54)</h3>
+<table class="pin-table">
+  <tr><th>引脚</th><th>名称</th><th>类型</th><th>功能描述</th></tr>
+  <tr><td>1</td><td>3V3</td><td>输出</td><td>编码器供电 3.3V</td></tr>
+  <tr><td>2</td><td>GND</td><td>电源</td><td>编码器地</td></tr>
+  <tr><td>3</td><td>AOUT1</td><td>输出</td><td>电机 A 接线端 1</td></tr>
+  <tr><td>4</td><td>AOUT2</td><td>输出</td><td>电机 A 接线端 2</td></tr>
+  <tr><td>5</td><td>EA1</td><td>输入</td><td>编码器 A 相信号</td></tr>
+  <tr><td>6</td><td>EB1</td><td>输入</td><td>编码器 B 相信号</td></tr>
+</table>
+
+<h3>通道 B 接口 (6Pin XH2.54)</h3>
+<table class="pin-table">
+  <tr><th>引脚</th><th>名称</th><th>类型</th><th>功能描述</th></tr>
+  <tr><td>1</td><td>3V3</td><td>输出</td><td>编码器供电 3.3V</td></tr>
+  <tr><td>2</td><td>GND</td><td>电源</td><td>编码器地</td></tr>
+  <tr><td>3</td><td>BOUT1</td><td>输出</td><td>电机 B 接线端 1</td></tr>
+  <tr><td>4</td><td>BOUT2</td><td>输出</td><td>电机 B 接线端 2</td></tr>
+  <tr><td>5</td><td>EA2</td><td>输入</td><td>编码器 A 相信号</td></tr>
+  <tr><td>6</td><td>EB2</td><td>输入</td><td>编码器 B 相信号</td></tr>
+</table>
+
+<div class="info"><b>编码器使用：</b>模块支持标准增量式编码器（AB 相）。编码器电源取自 3.3V，信号引脚通过上拉电阻偏置。编码器信号通过 H3 控制信号接口引出，方便连接 MCU 进行脉冲计数和速度计算。建议在 MCU 端使用外部中断或定时器捕获编码器脉冲。</div>
+
+<h2>4.4 电源输入接口 (U26 — DC005 母座)</h2>
+<p>模块通过 DC005 直流电源母座（适配 5.5×2.1mm 插头，即 5521 规格）连接主电源：</p>
+<table class="pin-table">
+  <tr><th>端子</th><th>名称</th><th>功能</th></tr>
+  <tr><td>中心针</td><td>VIN (+)</td><td>电源正极输入 (6.5V ~ 40V DC)，中心为正</td></tr>
+  <tr><td>外圈</td><td>GND (-)</td><td>电源负极 / 地</td></tr>
+</table>
+
+<div class="warn"><b>警告：</b>电源适配器插头规格必须为 5.5×2.1mm（外径 5.5mm，内径 2.1mm），中心正极。请务必确认电源极性正确后再接通电源！降压电路内置 SS34 肖特基续流二极管（用于 Buck 续流），但 DRV8870 电机电源为直连供电，反接可能导致芯片永久损坏。建议输入电压不超过 36V 以确保长期稳定工作。</div>
+
+<h2>4.5 总电源开关 (SW4)</h2>
+<p>模块配备滑动式电源总开关 (SS-12F44-G5)，用于控制整个模块的通断电：</p>
+<table class="pin-table">
+  <tr><th>开关位置</th><th>状态</th><th>说明</th></tr>
+  <tr><td>拨至 ON（丝印侧）</td><td><b>开机</b></td><td>VIN 接通，模块正常工作，电机驱动和逻辑电源均上电</td></tr>
+  <tr><td>拨至 OFF</td><td><b>关机</b></td><td>VIN 断开，模块完全断电，无电流消耗</td></tr>
+</table>
+
+<div class="note"><b>使用提示：</b>SW4 为模块总开关，关闭后电机驱动和逻辑电源全部断电。在不使用模块时，建议将开关拨至 OFF 位置以彻底切断电源，避免静态功耗。</div>
+
+<h2>4.6 定位安装孔</h2>
+<p>模块四角各有一个定位安装孔，用于将模块固定到机壳或底板：</p>
+<table class="pin-table">
+  <tr><th>参数</th><th>规格</th></tr>
+  <tr><td>安装孔数量</td><td>4 个（四角分布）</td></tr>
+  <tr><td>安装孔径</td><td>3.0mm</td></tr>
+  <tr><td>适配螺丝</td><td>M3 螺丝</td></tr>
+</table>
+
+<!-- ====== 5 使用方法 ====== -->
+<h1>5 使用方法</h1>
+
+<h2>5.1 典型接线图</h2>
+<div class="figure">
+  <pre style="text-align:left;display:inline-block;font-size:9pt;line-height:1.6;">
+                    电源
+                 6.5~40V DC
+                    +  -
+                    │  │
+                    │  │
+          ┌─────────┼──┼───────────────────────┐
+          │    VIN (+)  GND (-)                  │
+          │                                     │
+          │    ┌─────────────────────────┐       │
+          │    │  DRV8870 双路驱动模块     │       │
+          │    │                         │       │
+          │    │  3V3 ─────→ MCU 供电     │       │
+          │    │  +5V ─────→ 编码器供电   │       │
+          │    │                         │       │
+          │    │ AIN1 ←─── MCU GPIO      │       │
+          │    │ AIN2 ←─── MCU PWM       │       │
+          │    │ BIN1 ←─── MCU GPIO      │       │
+          │    │ BIN2 ←─── MCU PWM       │       │
+          │    │                         │       │
+          │    │ EA1 ────→ MCU INT       │       │
+          │    │ EB1 ────→ MCU INT       │       │
+          │    │ EA2 ────→ MCU INT       │       │
+          │    │ EB2 ────→ MCU INT       │       │
+          │    │                         │       │
+          │    │ AOUT1 ──→ 电机 A+       │       │
+          │    │ AOUT2 ──→ 电机 A-       │       │
+          │    │ BOUT1 ──→ 电机 B+       │       │
+          │    │ BOUT2 ──→ 电机 B-       │       │
+          │    │                         │       │
+          │    │ 3V3  GND  EA1  EB1 ──→ 编码器 A  │
+          │    │ 3V3  GND  EA2  EB2 ──→ 编码器 B  │
+          │    └─────────────────────────┘       │
+          └──────────────────────────────────────┘
+  </pre>
+  <p>图 2. 典型接线示意图</p>
+</div>
+
+<h2>5.2 基本控制示例</h2>
+
+<h3>5.2.1 Arduino 平台示例代码</h3>
+<div style="background:#f8f8f8;border:1px solid #ddd;padding:12px;margin:10px 0;font-family:Consolas,monospace;font-size:9pt;overflow-x:auto;">
+<pre>// DRV8870 双路电机驱动模块 — Arduino 示例
+// 通道 A 引脚定义
+#define AIN1  5    // PWM 引脚
+#define AIN2  6    // PWM 引脚
+#define EA1   2    // 中断引脚
+#define EB1   3    // 中断引脚
+
+// 通道 B 引脚定义
+#define BIN1  9    // PWM 引脚
+#define BIN2  10   // PWM 引脚
+#define EA2   18   // 中断引脚
+#define EB2   19   // 中断引脚
+
+volatile long encoderA_count = 0;
+volatile long encoderB_count = 0;
+
+// 编码器 A 中断服务函数
+void encoderA_ISR() {
+  if (digitalRead(EA1) == digitalRead(EB1))
+    encoderA_count++;
+  else
+    encoderA_count--;
+}
+
+// 编码器 B 中断服务函数
+void encoderB_ISR() {
+  if (digitalRead(EA2) == digitalRead(EB2))
+    encoderB_count++;
+  else
+    encoderB_count--;
+}
+
+void setup() {
+  // 初始化电机控制引脚
+  pinMode(AIN1, OUTPUT);
+  pinMode(AIN2, OUTPUT);
+  pinMode(BIN1, OUTPUT);
+  pinMode(BIN2, OUTPUT);
+
+  // 初始化编码器中断
+  attachInterrupt(digitalPinToInterrupt(EA1), encoderA_ISR, CHANGE);
+  attachInterrupt(digitalPinToInterrupt(EB1), encoderA_ISR, CHANGE);
+  attachInterrupt(digitalPinToInterrupt(EA2), encoderB_ISR, CHANGE);
+  attachInterrupt(digitalPinToInterrupt(EB2), encoderB_ISR, CHANGE);
+
+  Serial.begin(115200);
+}
+
+// 电机 A 正转，占空比 0-255
+void motorA_forward(int speed) {
+  analogWrite(AIN1, speed);
+  digitalWrite(AIN2, LOW);
+}
+
+// 电机 A 反转，占空比 0-255
+void motorA_reverse(int speed) {
+  digitalWrite(AIN1, LOW);
+  analogWrite(AIN2, speed);
+}
+
+// 电机 A 制动
+void motorA_brake() {
+  digitalWrite(AIN1, HIGH);
+  digitalWrite(AIN2, HIGH);
+}
+
+// 电机 A 滑行
+void motorA_coast() {
+  digitalWrite(AIN1, LOW);
+  digitalWrite(AIN2, LOW);
+}
+
+// 电机 B 正转
+void motorB_forward(int speed) {
+  analogWrite(BIN1, speed);
+  digitalWrite(BIN2, LOW);
+}
+
+// 电机 B 反转
+void motorB_reverse(int speed) {
+  digitalWrite(BIN1, LOW);
+  analogWrite(BIN2, speed);
+}
+
+// 电机 B 制动
+void motorB_brake() {
+  digitalWrite(BIN1, HIGH);
+  digitalWrite(BIN2, HIGH);
+}
+
+void loop() {
+  motorA_forward(180);   // A 正转 ~70%
+  motorB_forward(180);   // B 正转 ~70%
+  delay(2000);
+
+  motorA_brake();        // A 制动
+  motorB_brake();        // B 制动
+  delay(500);
+
+  motorA_reverse(150);   // A 反转 ~60%
+  motorB_reverse(150);   // B 反转 ~60%
+  delay(2000);
+
+  motorA_coast();        // A 滑行
+  motorB_coast();        // B 滑行
+  delay(1000);
+
+  Serial.print("Encoder A: ");
+  Serial.print(encoderA_count);
+  Serial.print("  Encoder B: ");
+  Serial.println(encoderB_count);
+}
+</pre>
+</div>
+
+<h3>5.2.2 STM32 HAL 库示例代码</h3>
+<div style="background:#f8f8f8;border:1px solid #ddd;padding:12px;margin:10px 0;font-family:Consolas,monospace;font-size:9pt;overflow-x:auto;">
+<pre>// DRV8870 双路电机驱动模块 — STM32 HAL 示例
+// 使用定时器 PWM 输出 + 编码器模式
+
+// 初始化电机 PWM 通道 (定时器 TIM1 CH1/CH2/CH3/CH4)
+void Motor_Init(void) {
+  HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_1);  // AIN1
+  HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_2);  // AIN2
+  HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_3);  // BIN1
+  HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_4);  // BIN2
+}
+
+// 初始化编码器 (定时器 TIM2/TIM3 编码器模式)
+void Encoder_Init(void) {
+  HAL_TIM_Encoder_Start(&htim2, TIM_CHANNEL_ALL);  // 编码器 A
+  HAL_TIM_Encoder_Start(&htim3, TIM_CHANNEL_ALL);  // 编码器 B
+}
+
+// 设置电机 A 速度和方向
+// speed: -1000 ~ +1000 (负值反转, 正值正转)
+void MotorA_SetSpeed(int16_t speed) {
+  if (speed > 0) {
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_1, speed);  // AIN1 PWM
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_2, 0);      // AIN2 LOW
+  } else if (speed < 0) {
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_1, 0);      // AIN1 LOW
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_2, -speed); // AIN2 PWM
+  } else {
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_1, 0);      // 滑行
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_2, 0);
+  }
+}
+
+// 设置电机 B 速度和方向
+void MotorB_SetSpeed(int16_t speed) {
+  if (speed > 0) {
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_3, speed);
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_4, 0);
+  } else if (speed < 0) {
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_3, 0);
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_4, -speed);
+  } else {
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_3, 0);
+    __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_4, 0);
+  }
+}
+
+// 读取编码器 A 计数值
+int32_t EncoderA_GetCount(void) {
+  return (int32_t)__HAL_TIM_GET_COUNTER(&htim2);
+}
+
+// 读取编码器 B 计数值
+int32_t EncoderB_GetCount(void) {
+  return (int32_t)__HAL_TIM_GET_COUNTER(&htim3);
+}
+
+// 计算电机 A 转速 (RPM)
+// 假设编码器 11 脉冲/圈，减速比 30:1
+float MotorA_GetRPM(void) {
+  static int32_t last_count = 0;
+  int32_t count = EncoderA_GetCount();
+  int32_t delta = count - last_count;
+  last_count = count;
+  // 编码器 4 倍频 × 11 PPR × 30 减速比 = 1320 计数/圈
+  return (float)delta * 60000.0f / 1320.0f;  // 假设 1ms 调用周期
+}
+</pre>
+</div>
+
+<h2>5.3 电流调节说明</h2>
+<p>模块默认将 VREF 连接至 3.3V，配合 100mΩ 检流电阻，电流限值计算如下：</p>
+<p style="text-align:center;font-size:12pt;background:#f0f4ff;padding:10px;margin:10px 0;">
+  I<sub>TRIP</sub> = VREF / (A<sub>V</sub> × R<sub>ISEN</sub>) = 3.3V / (10 × 0.1Ω) = <b>3.3A</b>
+</p>
+
+<p>如需调整限流值，有以下方式：</p>
+<ul>
+  <li><b>方法一（外接 VREF）：</b>模块 VREF 默认接至 3.3V，如需动态调整限流，可断开板载 VREF 连接（预留的跳线或焊盘），从外部通过预留焊盘施加 VREF 电压 (0.3V ~ 5V)。</li>
+  <li><b>方法二（更换检流电阻）：</b>更换检流电阻 R1/R2（默认 100mΩ），增大阻值降低限流，减小阻值提高限流。注意电阻额定功率需满足 I<sub>RMS</sub>² × R。</li>
+</ul>
+
+<h2>5.4 散热建议</h2>
+<ul>
+  <li>当单通道持续电流超过 1A 时，建议在模块底部粘贴散热片</li>
+  <li>长时间大电流运行时，确保模块周围有足够的空气流通</li>
+  <li>DRV8870 芯片的 PowerPAD 散热焊盘通过 PCB 过孔连接至底层大面积铜箔，请勿遮挡模块底部</li>
+  <li>如果芯片温度超过 175°C，热关断保护会自动触发并禁用输出</li>
+</ul>
+
+<h2>5.5 休眠模式</h2>
+<p>当某通道的 IN1 和 IN2 同时置为低电平超过 1ms 时，该通道自动进入低功耗休眠模式（电流 &lt;10µA）。这是通过固件实现低功耗待机的推荐方式。重新施加控制信号后，通道将在 50µs 内恢复正常工作。</p>
+
+<!-- ====== 6 模块尺寸与布局 ====== -->
+<h1>6 模块尺寸与布局</h1>
+
+<h2>6.1 机械尺寸</h2>
+<table class="spec-table">
+  <tr><th>参数</th><th>数值</th><th>单位</th></tr>
+  <tr><td>PCB 长度</td><td>55.5</td><td>mm</td></tr>
+  <tr><td>PCB 宽度</td><td>50.5</td><td>mm</td></tr>
+  <tr><td>PCB 厚度</td><td>1.6</td><td>mm</td></tr>
+  <tr><td>最大元件高度</td><td>约 15</td><td>mm</td></tr>
+  <tr><td>安装孔数量</td><td>4</td><td>个</td></tr>
+  <tr><td>安装孔径</td><td>3.0</td><td>mm</td></tr>
+  <tr><td>适配螺丝</td><td>M3</td><td>—</td></tr>
+</table>
+
+<h2>6.2 接口布局</h2>
+<div class="figure">
+  <p>（正面视图 — 请参考模块 3D 效果图）</p>
+  <p>顶部: H1 电源输出排针 (2×6P) + H3 控制信号排针 (2×4P)</p>
+  <p>左侧: 通道 A — 6Pin 电机+编码器接口 (XH2.54)</p>
+  <p>右侧: 通道 B — 6Pin 电机+编码器接口 (XH2.54)</p>
+  <p>底部: DC005 电源母座 (5521 规格) + 总电源开关 SW4</p>
+  <p>中央: 两片 DRV8870 芯片 + 电源电路</p>
+  <p>四角: 4× M3 定位安装孔 (3.0mm 直径)</p>
+</div>
+
+<h2>6.3 模块 3D 效果图</h2>
+<p>模块 3D 效果图参见附件文件：<b>模块3D图.png</b></p>
+
+<!-- ====== 7 BOM 清单 ====== -->
+<h1>7 主要元器件清单</h1>
+
+<table>
+  <tr><th>位号</th><th>型号/参数</th><th>封装</th><th>数量</th><th>功能</th></tr>
+  <tr><td>U1, U2</td><td>TI DRV8870DDAR</td><td>HSOP-8 (PowerPAD)</td><td>2</td><td>电机驱动芯片</td></tr>
+  <tr><td>U3</td><td>AMS1117-3.3</td><td>SOT-223</td><td>1</td><td>3.3V LDO 稳压</td></tr>
+  <tr><td>U4</td><td>XL1509-5.0E1</td><td>SOP-8</td><td>1</td><td>5V DC-DC 降压转换器</td></tr>
+  <tr><td>D1</td><td>SS34</td><td>SMA/DO-214AC</td><td>1</td><td>肖特基续流二极管（XL1509 Buck 续流）</td></tr>
+  <tr><td>L1</td><td>68µH 功率电感</td><td>CD54/CD75</td><td>1</td><td>DC-DC 储能电感</td></tr>
+  <tr><td>R1, R2</td><td>100mΩ / 1W</td><td>2512</td><td>2</td><td>电机电流检测电阻</td></tr>
+  <tr><td>R5, R6</td><td>1kΩ / 0603</td><td>0603</td><td>2</td><td>LED 限流电阻</td></tr>
+  <tr><td>C1, C3</td><td>100nF / 50V</td><td>0603</td><td>2</td><td>DRV8870 VM 高频旁路</td></tr>
+  <tr><td>C2, C4</td><td>47µF / 50V</td><td>Φ6.3 电解</td><td>2</td><td>DRV8870 VM 大容量电容</td></tr>
+  <tr><td>C5, C6, C7, C9, C11</td><td>47µF / 16~50V</td><td>Φ6.3 电解 / 1210</td><td>5</td><td>电源滤波电容</td></tr>
+  <tr><td>C8, C10, C12</td><td>100nF / 50V</td><td>0603</td><td>3</td><td>电源高频旁路电容</td></tr>
+  <tr><td>LED1</td><td>红色 LED</td><td>0805</td><td>1</td><td>3.3V 电源指示</td></tr>
+  <tr><td>LED2</td><td>绿色 LED</td><td>0805</td><td>1</td><td>5V 电源指示</td></tr>
+  <tr><td>SW4</td><td>SS-12F44-G5</td><td>直插</td><td>1</td><td>总电源开关 (ON/OFF)</td></tr>
+  <tr><td>U26</td><td>DC005 母座</td><td>直插</td><td>1</td><td>直流电源输入接口 (5521, 5.5×2.1mm)</td></tr>
+  <tr><td>H1</td><td>12Pin (2×6P) 排针 2.54mm</td><td>直插</td><td>1</td><td>电源输出接口 (6×GND + 3×5V + 3×3.3V)</td></tr>
+  <tr><td>H3</td><td>8Pin (2×4P) 排针 2.54mm</td><td>直插</td><td>1</td><td>控制信号接口 (AIN1/2, BIN1/2, EA1/EB1, EA2/EB2)</td></tr>
+</table>
+
+<!-- ====== 8 注意事项 ====== -->
+<h1>8 注意事项</h1>
+
+<ol>
+  <li><b>电源接入：</b>使用 DC005 母座（5.5×2.1mm）接入电源，中心为正极。请严格确认极性正确后再接通电源！DRV8870 电机电源为直连供电（不经降压支路），电源反接将直接损坏电机驱动芯片。建议使用 7~24V DC 电源，电源应能提供足够的瞬时电流（建议至少 3A 以上）。上电前请确保 SW4 开关处于 OFF 位置，接线完成后再拨至 ON。</li>
+  <li><b>散热管理：</b>双通道同时大电流工作时，芯片温度会明显升高。建议在持续电流超过 1A/通道的应用中增加散热片或风扇。</li>
+  <li><b>电机选择：</b>推荐使用工作电压与模块输入电压匹配的直流有刷电机。电机堵转电流不应超过 DRV8870 的 OCP 保护阈值 (4.5A)。</li>
+  <li><b>编码器电平：</b>编码器信号建议使用 3.3V 电平。如需连接 5V 编码器，请确认模块上拉电压配置。</li>
+  <li><b>PWM 频率：</b>建议 PWM 频率使用 5~20kHz，可避免人耳可闻的电机啸叫声，同时保证良好的调速线性度。</li>
+  <li><b>静电防护：</b>模块包含 CMOS 器件，操作时应采取适当的 ESD 防护措施。</li>
+  <li><b>短路保护：</b>虽然模块具有过流和过热保护，但不建议长时间在短路或严重过载状态下运行。</li>
+  <li><b>并联使用：</b>不建议将两个通道并联驱动同一个电机，因为两通道的开关时序无法同步。</li>
+</ol>
+
+<!-- ====== 9 版本信息 ====== -->
+<h1>9 版本信息</h1>
+
+<table>
+  <tr><th>版本</th><th>日期</th><th>修订内容</th></tr>
+  <tr><td>V1.0</td><td>2025年6月</td><td>初始版本</td></tr>
+  <tr><td>V1.1</td><td>2025年7月</td><td>修正：VM直连供电架构、DC005电源接口、SW4总开关功能、PCB尺寸</td></tr>
+</table>
+
+<div class="footer">
+  <p>DRV8870 双路电机驱动模块 数据手册 V1.1</p>
+  <p>基于 TI DRV8870 芯片 | TI 原版数据手册编号：SLVSCY8 / ZHCSE25</p>
+  <p>本数据手册中的技术参数基于芯片厂商提供的规格和模块设计参数，实际性能可能因使用条件而异。</p>
+  <p>DRV8870 和 PowerPAD 是 Texas Instruments 的商标。</p>
+</div>
+
+</body>
+</html>

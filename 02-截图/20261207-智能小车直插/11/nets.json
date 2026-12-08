@@ -1,0 +1,415 @@
+{
+  "count": 41,
+  "nets": [
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GND"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "V3V3"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "V5_LOGIC"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "STEER_SIG"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "STEER_PWM"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PAN_SIG"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PAN_PWM"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "EA_RAW"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "EB_RAW"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "EC_RAW"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "ED_RAW"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "IR_TX_RAW"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "BT_TX_RAW"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "EA"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "EB"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "EC"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "ED"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "IR_RX"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "BT_RX"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "V_SERVO"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GL8"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GL4"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GL5"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GL6"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GL7"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GL3"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GL2"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GL1"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "IR_TX"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GRAY_LD"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GRAY_CLK"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GRAY_DATA"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "I2C_SDA"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "I2C_SCL"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "IN_A1"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "IN_A2"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "IN_B1"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "IN_B2"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "BT_TX"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "DRV5_IN"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "DRV3V3_AUX"
+    }
+  ]
+}

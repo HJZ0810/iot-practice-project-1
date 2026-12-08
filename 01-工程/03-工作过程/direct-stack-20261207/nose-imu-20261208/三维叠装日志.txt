@@ -1,0 +1,304 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _aligned_free
+Blender 4.5.9 LTS (hash 8bf95cbd38d1 built 2026-04-21 01:33:45)
+Fra:1 Mem:45.23M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | DC 5.5x2.1 mm male shell
+Fra:1 Mem:45.23M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | DC grip ring.001
+Fra:1 Mem:45.23M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | DC strain relief
+Fra:1 Mem:45.24M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | M3 copper-column envelope
+Fra:1 Mem:45.29M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | M3 screw shank
+Fra:1 Mem:45.35M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | M3 screw shank.001
+Fra:1 Mem:45.36M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Low M3 screw head envelope.001
+Fra:1 Mem:45.38M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 1 shoulder
+Fra:1 Mem:45.40M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 1 solder land
+Fra:1 Mem:45.40M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 1 solder stud
+Fra:1 Mem:45.42M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 2 shoulder
+Fra:1 Mem:45.44M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 2 solder stud
+Fra:1 Mem:45.45M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 3 shoulder
+Fra:1 Mem:45.46M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 3 solder stud
+Fra:1 Mem:45.46M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 4 shoulder
+Fra:1 Mem:45.48M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 4 solder land
+Fra:1 Mem:45.49M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 4 solder stud
+Fra:1 Mem:45.51M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 5 shoulder
+Fra:1 Mem:45.54M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 5 solder land
+Fra:1 Mem:45.55M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 5 solder stud
+Fra:1 Mem:45.57M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 6 solder land
+Fra:1 Mem:45.61M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 7 shoulder
+Fra:1 Mem:45.63M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 7 solder stud
+Fra:1 Mem:45.64M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 8 shoulder
+Fra:1 Mem:45.68M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 8 solder land
+Fra:1 Mem:45.70M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 8 solder stud
+Fra:1 Mem:45.72M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | MPU-6050 4x4 chip
+Fra:1 Mem:45.73M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 visible passives.002
+Fra:1 Mem:45.76M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 visible passives.003
+Fra:1 Mem:45.79M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 visible passives.004
+Fra:1 Mem:45.79M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 visible passives.006
+Fra:1 Mem:45.81M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 visible passives.007
+Fra:1 Mem:45.84M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Carrier · native EasyEDA OBJ
+Fra:1 Mem:45.85M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 01
+Fra:1 Mem:45.92M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 02
+Fra:1 Mem:46.07M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 03
+Fra:1 Mem:46.26M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 04
+Fra:1 Mem:46.26M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 05
+Fra:1 Mem:47.20M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 06
+Fra:1 Mem:48.17M (Peak 48.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 07
+Fra:1 Mem:49.11M (Peak 49.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 08
+Fra:1 Mem:49.11M (Peak 49.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | DC battery lead
+Fra:1 Mem:49.54M (Peak 49.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 09
+Fra:1 Mem:49.77M (Peak 49.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 10
+Fra:1 Mem:50.01M (Peak 50.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 11
+Fra:1 Mem:52.17M (Peak 52.17M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 12
+Fra:1 Mem:52.18M (Peak 52.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 13
+Fra:1 Mem:52.24M (Peak 52.24M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 14
+Fra:1 Mem:52.25M (Peak 52.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 15
+Fra:1 Mem:52.25M (Peak 52.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Soft fill
+Fra:1 Mem:52.32M (Peak 52.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing rim
+Fra:1 Mem:52.35M (Peak 52.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Below key
+Fra:1 Mem:52.35M (Peak 52.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | North softbox
+Fra:1 Mem:52.44M (Peak 52.44M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 16
+Fra:1 Mem:52.60M (Peak 52.60M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 facade and PCB envelope
+Fra:1 Mem:52.65M (Peak 52.65M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 82
+Fra:1 Mem:52.94M (Peak 52.94M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 17
+Fra:1 Mem:52.97M (Peak 52.97M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 18
+Fra:1 Mem:52.98M (Peak 52.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 81
+Fra:1 Mem:52.96M (Peak 52.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 80
+Fra:1 Mem:53.15M (Peak 53.15M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 19
+Fra:1 Mem:53.06M (Peak 53.15M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 79
+Fra:1 Mem:53.17M (Peak 53.17M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 20
+Fra:1 Mem:53.26M (Peak 53.26M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 78
+Fra:1 Mem:53.25M (Peak 53.26M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 77
+Fra:1 Mem:53.28M (Peak 53.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 21
+Fra:1 Mem:53.33M (Peak 53.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 22
+Fra:1 Mem:53.33M (Peak 53.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 25
+Fra:1 Mem:53.51M (Peak 53.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 26
+Fra:1 Mem:53.51M (Peak 53.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 27
+Fra:1 Mem:53.72M (Peak 53.72M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 28
+Fra:1 Mem:54.62M (Peak 54.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 29
+Fra:1 Mem:54.62M (Peak 54.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 30
+Fra:1 Mem:55.75M (Peak 55.75M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 31
+Fra:1 Mem:55.90M (Peak 55.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 32
+Fra:1 Mem:56.02M (Peak 56.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 33
+Fra:1 Mem:56.84M (Peak 56.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 76
+Fra:1 Mem:56.84M (Peak 56.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 34
+Fra:1 Mem:56.90M (Peak 56.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 35
+Fra:1 Mem:57.25M (Peak 57.25M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 36
+Fra:1 Mem:57.40M (Peak 57.40M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 37
+Fra:1 Mem:57.53M (Peak 57.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 38
+Fra:1 Mem:57.83M (Peak 57.83M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 75
+Fra:1 Mem:58.13M (Peak 58.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 74
+Fra:1 Mem:58.18M (Peak 58.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 73
+Fra:1 Mem:58.16M (Peak 58.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 39
+Fra:1 Mem:58.21M (Peak 58.21M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 40
+Fra:1 Mem:58.35M (Peak 58.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 41
+Fra:1 Mem:58.66M (Peak 58.66M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 42
+Fra:1 Mem:58.72M (Peak 58.72M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 43
+Fra:1 Mem:58.71M (Peak 58.72M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 44
+Fra:1 Mem:58.71M (Peak 58.72M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 46
+Fra:1 Mem:58.80M (Peak 58.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 71
+Fra:1 Mem:58.82M (Peak 58.82M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 47
+Fra:1 Mem:58.82M (Peak 58.82M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 48
+Fra:1 Mem:58.93M (Peak 58.93M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 49
+Fra:1 Mem:58.94M (Peak 58.94M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 50
+Fra:1 Mem:59.22M (Peak 59.22M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 51
+Fra:1 Mem:59.13M (Peak 59.22M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 54
+Fra:1 Mem:59.73M (Peak 59.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 55
+Fra:1 Mem:59.92M (Peak 59.92M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 70
+Fra:1 Mem:60.07M (Peak 60.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 69
+Fra:1 Mem:62.75M (Peak 62.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 56
+Fra:1 Mem:62.86M (Peak 62.86M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 57
+Fra:1 Mem:64.29M (Peak 64.29M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 68
+Fra:1 Mem:66.99M (Peak 66.99M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 67
+Fra:1 Mem:67.28M (Peak 67.28M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 58
+Fra:1 Mem:67.78M (Peak 67.78M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 59
+Fra:1 Mem:68.64M (Peak 68.64M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 60
+Fra:1 Mem:72.01M (Peak 72.01M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 61
+Fra:1 Mem:72.48M (Peak 72.48M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 62
+Fra:1 Mem:74.32M (Peak 74.32M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 63
+Fra:1 Mem:76.88M (Peak 76.88M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 64
+Fra:1 Mem:78.39M (Peak 78.39M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 65
+Fra:1 Mem:80.13M (Peak 80.13M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 66
+Fra:1 Mem:82.35M (Peak 82.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:75.06M (Peak 82.35M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:75.06M (Peak 82.35M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:75.06M (Peak 82.35M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:75.06M (Peak 82.35M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:75.21M (Peak 82.35M) | Time:00:00.03 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:75.21M (Peak 82.35M) | Time:00:00.03 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:75.21M (Peak 82.35M) | Time:00:00.03 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:75.21M (Peak 82.35M) | Time:00:00.03 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:75.21M (Peak 82.35M) | Time:00:00.03 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:78.61M (Peak 82.35M) | Time:00:00.03 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:78.60M (Peak 82.35M) | Time:00:00.03 | Mem:3.45M, Peak:3.45M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:78.60M (Peak 82.35M) | Time:00:00.03 | Mem:3.45M, Peak:3.45M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:78.60M (Peak 82.35M) | Time:00:00.03 | Mem:14.21M, Peak:14.21M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:78.60M (Peak 82.35M) | Time:00:00.05 | Mem:25.92M, Peak:36.69M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:78.60M (Peak 82.35M) | Time:00:00.05 | Mem:25.92M, Peak:36.69M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.05 | Mem:25.92M, Peak:36.69M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.05 | Mem:38.06M, Peak:38.06M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.05 | Mem:38.06M, Peak:38.06M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.05 | Mem:38.06M, Peak:38.06M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.05 | Mem:38.06M, Peak:38.06M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.05 | Mem:38.06M, Peak:38.06M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.05 | Mem:38.14M, Peak:38.14M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.05 | Mem:38.14M, Peak:38.14M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:90.74M (Peak 90.74M) | Time:00:00.05 | Mem:38.14M, Peak:38.14M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:90.74M (Peak 90.74M) | Time:00:00.05 | Mem:38.14M, Peak:38.14M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:90.74M (Peak 90.74M) | Time:00:00.05 | Mem:38.06M, Peak:38.14M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:90.74M (Peak 90.74M) | Time:00:00.05 | Mem:38.15M, Peak:38.15M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:90.74M (Peak 90.74M) | Time:00:00.05 | Mem:38.15M, Peak:38.15M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:90.75M (Peak 90.75M) | Time:00:00.05 | Mem:38.15M, Peak:38.15M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:90.75M (Peak 90.75M) | Time:00:00.05 | Mem:38.15M, Peak:38.15M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:206.84M (Peak 206.84M) | Time:00:00.34 | Remaining:00:06.48 | Mem:154.11M, Peak:154.11M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:255.67M (Peak 328.92M) | Time:00:10.47 | Mem:154.11M, Peak:154.11M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:255.67M (Peak 328.92M) | Time:00:10.47 | Mem:154.11M, Peak:154.11M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\Administrator\iot-practice-dot\direct-stack-20261207\nose-imu-20261208\assembly\top-imu.png'
+Time: 00:10.67 (Saving: 00:00.19)
+
+Fra:1 Mem:62.81M (Peak 62.81M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | DC 5.5x2.1 mm male shell
+Fra:1 Mem:62.82M (Peak 62.82M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | DC grip ring
+Fra:1 Mem:62.83M (Peak 62.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | DC grip ring.003
+Fra:1 Mem:62.84M (Peak 62.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | M3 screw shank
+Fra:1 Mem:62.85M (Peak 62.85M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | M3 copper-column envelope.001
+Fra:1 Mem:62.86M (Peak 62.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | M3 screw shank.001
+Fra:1 Mem:62.86M (Peak 62.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Low M3 screw head envelope.001
+Fra:1 Mem:62.88M (Peak 62.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | M3 copper-column envelope.002
+Fra:1 Mem:62.88M (Peak 62.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | M3 screw shank.002
+Fra:1 Mem:62.89M (Peak 62.89M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Low M3 screw head envelope.002
+Fra:1 Mem:62.89M (Peak 62.89M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 1 shoulder
+Fra:1 Mem:62.90M (Peak 62.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 1 solder land
+Fra:1 Mem:62.91M (Peak 62.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 2 shoulder
+Fra:1 Mem:62.93M (Peak 62.93M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 2 solder land
+Fra:1 Mem:62.95M (Peak 62.95M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 3 solder land
+Fra:1 Mem:62.99M (Peak 62.99M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 3 solder stud
+Fra:1 Mem:63.00M (Peak 63.00M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 4 shoulder
+Fra:1 Mem:63.03M (Peak 63.03M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 4 solder land
+Fra:1 Mem:63.04M (Peak 63.04M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 5 solder stud
+Fra:1 Mem:63.07M (Peak 63.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 6 shoulder
+Fra:1 Mem:63.07M (Peak 63.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 6 solder land
+Fra:1 Mem:63.10M (Peak 63.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 6 solder stud
+Fra:1 Mem:63.13M (Peak 63.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 7 solder land
+Fra:1 Mem:63.15M (Peak 63.15M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 8 shoulder
+Fra:1 Mem:63.16M (Peak 63.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 8 solder land
+Fra:1 Mem:63.16M (Peak 63.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 pin 8 solder stud
+Fra:1 Mem:63.18M (Peak 63.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | MPU-6050 4x4 chip
+Fra:1 Mem:63.20M (Peak 63.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 voltage regulator
+Fra:1 Mem:63.24M (Peak 63.24M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 visible passives
+Fra:1 Mem:63.25M (Peak 63.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 visible passives.003
+Fra:1 Mem:63.27M (Peak 63.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 visible passives.005
+Fra:1 Mem:63.33M (Peak 63.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 visible passives.006
+Fra:1 Mem:63.35M (Peak 63.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Carrier · native EasyEDA OBJ
+Fra:1 Mem:63.36M (Peak 63.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 01
+Fra:1 Mem:63.40M (Peak 63.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 03
+Fra:1 Mem:63.42M (Peak 63.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 04
+Fra:1 Mem:63.42M (Peak 63.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 06
+Fra:1 Mem:63.53M (Peak 63.53M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 07
+Fra:1 Mem:63.64M (Peak 63.64M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 08
+Fra:1 Mem:64.00M (Peak 64.00M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 09
+Fra:1 Mem:64.36M (Peak 64.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 10
+Fra:1 Mem:64.49M (Peak 64.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 11
+Fra:1 Mem:64.67M (Peak 64.67M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 12
+Fra:1 Mem:64.69M (Peak 64.69M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 13
+Fra:1 Mem:65.98M (Peak 65.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 16
+Fra:1 Mem:66.12M (Peak 66.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 18
+Fra:1 Mem:66.12M (Peak 66.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 19
+Fra:1 Mem:66.13M (Peak 66.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 20
+Fra:1 Mem:66.32M (Peak 66.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 21
+Fra:1 Mem:66.45M (Peak 66.45M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 22
+Fra:1 Mem:66.53M (Peak 66.53M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 23
+Fra:1 Mem:66.53M (Peak 66.53M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 24
+Fra:1 Mem:66.82M (Peak 66.82M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 25
+Fra:1 Mem:66.69M (Peak 66.82M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 26
+Fra:1 Mem:66.69M (Peak 66.82M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 27
+Fra:1 Mem:66.90M (Peak 66.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Soft fill
+Fra:1 Mem:67.02M (Peak 67.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wing rim
+Fra:1 Mem:66.99M (Peak 67.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Below key
+Fra:1 Mem:67.02M (Peak 67.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | North softbox
+Fra:1 Mem:67.13M (Peak 67.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | GY-521 facade and PCB envelope
+Fra:1 Mem:67.08M (Peak 67.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 30
+Fra:1 Mem:67.14M (Peak 67.14M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 82
+Fra:1 Mem:67.43M (Peak 67.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 33
+Fra:1 Mem:67.60M (Peak 67.60M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 34
+Fra:1 Mem:68.12M (Peak 68.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 81
+Fra:1 Mem:68.27M (Peak 68.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 36
+Fra:1 Mem:68.56M (Peak 68.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 38
+Fra:1 Mem:68.85M (Peak 68.85M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 40
+Fra:1 Mem:69.57M (Peak 69.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 80
+Fra:1 Mem:69.75M (Peak 69.75M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 41
+Fra:1 Mem:69.91M (Peak 69.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 79
+Fra:1 Mem:69.97M (Peak 69.97M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 42
+Fra:1 Mem:70.23M (Peak 70.23M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 43
+Fra:1 Mem:70.29M (Peak 70.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 46
+Fra:1 Mem:70.36M (Peak 70.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 48
+Fra:1 Mem:70.38M (Peak 70.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 49
+Fra:1 Mem:70.55M (Peak 70.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 50
+Fra:1 Mem:70.41M (Peak 70.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 51
+Fra:1 Mem:70.41M (Peak 70.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 53
+Fra:1 Mem:71.12M (Peak 71.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 54
+Fra:1 Mem:71.21M (Peak 71.21M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 55
+Fra:1 Mem:71.47M (Peak 71.47M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 56
+Fra:1 Mem:72.00M (Peak 72.00M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 57
+Fra:1 Mem:73.35M (Peak 73.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 76
+Fra:1 Mem:73.86M (Peak 73.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 58
+Fra:1 Mem:73.95M (Peak 73.95M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 75
+Fra:1 Mem:75.12M (Peak 75.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 59
+Fra:1 Mem:75.17M (Peak 75.17M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 74
+Fra:1 Mem:75.18M (Peak 75.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 61
+Fra:1 Mem:75.73M (Peak 75.73M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 73
+Fra:1 Mem:77.77M (Peak 77.77M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 62
+Fra:1 Mem:79.04M (Peak 79.04M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 63
+Fra:1 Mem:80.06M (Peak 80.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 72
+Fra:1 Mem:80.52M (Peak 80.52M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 71
+Fra:1 Mem:81.03M (Peak 81.03M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 70
+Fra:1 Mem:81.27M (Peak 81.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 69
+Fra:1 Mem:81.19M (Peak 81.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 64
+Fra:1 Mem:81.35M (Peak 81.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 65
+Fra:1 Mem:81.78M (Peak 81.78M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | RYDZ STEP · 67
+Fra:1 Mem:82.35M (Peak 82.35M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:75.06M (Peak 82.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:75.06M (Peak 82.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:75.06M (Peak 82.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:75.06M (Peak 82.35M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:75.18M (Peak 82.35M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:75.21M (Peak 82.35M) | Time:00:00.02 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:75.21M (Peak 82.35M) | Time:00:00.02 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:75.21M (Peak 82.35M) | Time:00:00.02 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:75.21M (Peak 82.35M) | Time:00:00.02 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:75.21M (Peak 82.35M) | Time:00:00.02 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:78.61M (Peak 82.35M) | Time:00:00.02 | Mem:0.07M, Peak:0.07M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:78.60M (Peak 82.35M) | Time:00:00.02 | Mem:3.45M, Peak:3.45M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:78.60M (Peak 82.35M) | Time:00:00.02 | Mem:3.45M, Peak:3.45M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:78.60M (Peak 82.35M) | Time:00:00.02 | Mem:14.21M, Peak:14.21M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:78.60M (Peak 82.35M) | Time:00:00.03 | Mem:25.92M, Peak:36.69M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:78.60M (Peak 82.35M) | Time:00:00.03 | Mem:25.92M, Peak:36.69M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.04 | Mem:25.92M, Peak:36.69M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.04 | Mem:38.06M, Peak:38.06M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.04 | Mem:38.06M, Peak:38.06M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.04 | Mem:38.06M, Peak:38.06M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.04 | Mem:38.06M, Peak:38.06M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.04 | Mem:38.06M, Peak:38.06M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.04 | Mem:38.14M, Peak:38.14M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:90.73M (Peak 90.73M) | Time:00:00.04 | Mem:38.14M, Peak:38.14M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:90.74M (Peak 90.74M) | Time:00:00.04 | Mem:38.14M, Peak:38.14M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:90.74M (Peak 90.74M) | Time:00:00.04 | Mem:38.14M, Peak:38.14M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:90.74M (Peak 90.74M) | Time:00:00.04 | Mem:38.06M, Peak:38.14M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:90.74M (Peak 90.74M) | Time:00:00.04 | Mem:38.15M, Peak:38.15M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:90.74M (Peak 90.74M) | Time:00:00.04 | Mem:38.15M, Peak:38.15M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:90.75M (Peak 90.75M) | Time:00:00.04 | Mem:38.15M, Peak:38.15M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:90.75M (Peak 90.75M) | Time:00:00.04 | Mem:38.15M, Peak:38.15M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:206.84M (Peak 206.84M) | Time:00:00.31 | Remaining:00:06.30 | Mem:154.11M, Peak:154.11M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:255.67M (Peak 328.92M) | Time:00:10.71 | Mem:154.11M, Peak:154.11M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:255.67M (Peak 328.92M) | Time:00:10.71 | Mem:154.11M, Peak:154.11M | Scene, ViewLayer | Finished
+Saved: 'C:\Users\Administrator\iot-practice-dot\direct-stack-20261207\nose-imu-20261208\assembly\nose-bottom.png'
+Time: 00:10.82 (Saving: 00:00.10)
+
+
+Blender quit

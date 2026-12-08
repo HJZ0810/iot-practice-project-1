@@ -1,0 +1,127 @@
+{
+  "J5": {
+    "seat_center_mm": [
+      79.8078310992502,
+      40.327599681359786
+    ],
+    "land_center_mm": [
+      76.19509131938837,
+      35.350591415041166
+    ],
+    "outward_unit": [
+      0.5874373625791596,
+      0.8092696367997757
+    ],
+    "world_rotation_deg_for_local_minus_y": 144.0246342169772,
+    "pad_board_edge_mm": 3.5999999999999943,
+    "plug_sweep_edge_gap_mm": 0.949999999999994,
+    "plug_envelope_mm": [
+      11.0,
+      14.5,
+      4.0
+    ],
+    "assembled_extension_from_board_mm": 3.17,
+    "side": "top",
+    "pin_count": 4
+  },
+  "J6": {
+    "seat_center_mm": [
+      20.192167690723494,
+      40.32759965143419
+    ],
+    "land_center_mm": [
+      23.804907737471385,
+      35.35059157884439
+    ],
+    "outward_unit": [
+      -0.5874374059752671,
+      0.8092696052991546
+    ],
+    "world_rotation_deg_for_local_minus_y": -144.02463114456012,
+    "pad_board_edge_mm": 3.6000000000000014,
+    "plug_sweep_edge_gap_mm": 0.9499999999999952,
+    "plug_envelope_mm": [
+      11.0,
+      14.5,
+      4.0
+    ],
+    "assembled_extension_from_board_mm": 3.17,
+    "side": "top",
+    "pin_count": 4
+  },
+  "J7": {
+    "seat_center_mm": [
+      91.0668624292502,
+      32.154828371359784
+    ],
+    "land_center_mm": [
+      87.45412264938837,
+      27.177820105041164
+    ],
+    "outward_unit": [
+      0.5874373625791596,
+      0.8092696367997757
+    ],
+    "world_rotation_deg_for_local_minus_y": 144.0246342169772,
+    "pad_board_edge_mm": 3.5999999999999956,
+    "plug_sweep_edge_gap_mm": 0.9499999999999926,
+    "plug_envelope_mm": [
+      11.0,
+      14.5,
+      4.0
+    ],
+    "assembled_extension_from_board_mm": 3.17,
+    "side": "bottom",
+    "pin_count": 4
+  },
+  "J8": {
+    "seat_center_mm": [
+      30.525955000861604,
+      66.9826934261813
+    ],
+    "land_center_mm": [
+      34.46438531991541,
+      62.25921307563915
+    ],
+    "outward_unit": [
+      -0.6403951738298872,
+      0.7680455854540073
+    ],
+    "world_rotation_deg_for_local_minus_y": -140.17870706889656,
+    "pad_board_edge_mm": 1.909027582944071,
+    "plug_sweep_edge_gap_mm": 0.9741082026924159,
+    "plug_envelope_mm": [
+      8.4,
+      14.5,
+      4.0
+    ],
+    "assembled_extension_from_board_mm": 3.17,
+    "side": "bottom",
+    "pin_count": 3
+  },
+  "J9": {
+    "seat_center_mm": [
+      69.474044064168,
+      66.9826934853563
+    ],
+    "land_center_mm": [
+      65.53561420455412,
+      62.25921275173391
+    ],
+    "outward_unit": [
+      0.6403950991242079,
+      0.7680456477434762
+    ],
+    "world_rotation_deg_for_local_minus_y": 140.178712641899,
+    "pad_board_edge_mm": 1.9090272694140185,
+    "plug_sweep_edge_gap_mm": 0.9741084514751079,
+    "plug_envelope_mm": [
+      8.4,
+      14.5,
+      4.0
+    ],
+    "assembled_extension_from_board_mm": 3.17,
+    "side": "bottom",
+    "pin_count": 3
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "req_7567",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-07T15:35:42.151792Z",
+  "ok": true,
+  "result": {
+    "designator": "J1",
+    "model": {
+      "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+      "name": "EA_AGENT__DOT_HX_PM254_2X4P_TP_8_90MM",
+      "uuid": "2bb3225130d6457f896e5cf9d4aeb444"
+    },
+    "previous": {
+      "3D Model": "9985920181a74d23a5a8c8a792d361fb|0819f05c4eef4c71ace90d822a990e87",
+      "3D Model Title": "HDR-SMD_8P-P2.54-F-LS-2X4P"
+    },
+    "primitiveId": "ef42eab537f424e5",
+    "verified": true
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "warnings": [
+    "Model placement was kept from the previous binding; review size/offset with pcb 3d models."
+  ],
+  "seq": 1201,
+  "seqAbandoned": 0
+}

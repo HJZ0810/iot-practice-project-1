@@ -1,0 +1,228 @@
+{
+  "availability": {
+    "components.json": "available",
+    "drc.json": "available",
+    "nets.json": "available",
+    "pours.json": "available",
+    "snapshot.png": "unknown",
+    "tracks.json": "available",
+    "vias.json": "available"
+  },
+  "blank": false,
+  "capture": {
+    "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+    "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+    "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328",
+    "startedAt": "2026-12-07T14:18:09.9831646Z",
+    "completedAt": "2026-12-07T14:18:14.9394176Z",
+    "consistency": "sequential-response-boundaries",
+    "identityVerified": false,
+    "missing": [
+      "pcb.snapshot: context missing"
+    ],
+    "requests": [
+      {
+        "action": "pcb.snapshot",
+        "requestId": "req_5783",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:18:09.9836844Z",
+        "completedAt": "2026-12-07T14:18:10.0138051Z",
+        "responseCreatedAt": "2026-12-07T14:18:10.0127631Z",
+        "resultSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sequence": {
+          "Known": true,
+          "Seq": 20,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "unknown",
+        "error": "pcb.snapshot failed: The EasyEDA tab is hidden, so the canvas is not repainted and a capture would be stale (nothing was captured). Bring the EasyEDA window to the front and retry, or render from fresh readback (no tracks/pours): `easyeda pcb dump --include-copper --out board.json \u0026\u0026 easyeda pcb layout render --actual --board board.json --out board.svg`. Schematic pages export in the background with `easyeda sch export-image`."
+      },
+      {
+        "action": "pcb.components.list",
+        "requestId": "req_5784",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:18:10.0138051Z",
+        "completedAt": "2026-12-07T14:18:10.0713452Z",
+        "responseCreatedAt": "2026-12-07T14:18:10.0557848Z",
+        "resultSha256": "b105ecce6953609d856db64f8d09bde4560278c8c407a108eed19811dca90a25",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 21,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_5785",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:18:10.0898703Z",
+        "completedAt": "2026-12-07T14:18:10.1032543Z",
+        "responseCreatedAt": "2026-12-07T14:18:10.1016835Z",
+        "resultSha256": "3e1cbb7e2283b7c0baef63908866616c731413c4f78e606b35342f216a671364",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 22,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.via.list",
+        "requestId": "req_5786",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:18:10.1123764Z",
+        "completedAt": "2026-12-07T14:18:10.1234541Z",
+        "responseCreatedAt": "2026-12-07T14:18:10.1218779Z",
+        "resultSha256": "3ebdd5ba8869fde231f904ec153c60513572e2fa13fe0b2f9349ca0b8ae8aece",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 23,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.pour.list",
+        "requestId": "req_5787",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:18:10.1348372Z",
+        "completedAt": "2026-12-07T14:18:10.1485086Z",
+        "responseCreatedAt": "2026-12-07T14:18:10.1469021Z",
+        "resultSha256": "450c1cb71382370ba8aaffcab65e3f244b157175ee7fdae5ee286b048694be4d",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 24,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.nets.list",
+        "requestId": "req_5788",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:18:10.158122Z",
+        "completedAt": "2026-12-07T14:18:10.1719319Z",
+        "responseCreatedAt": "2026-12-07T14:18:10.1690081Z",
+        "resultSha256": "b4f0266e6170955fbda0f2c1619c8c27c6b59c3c2e3180b3011a48afee407ed8",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 25,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.drc.check",
+        "requestId": "req_5789",
+        "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+        "startedAt": "2026-12-07T14:18:10.1837458Z",
+        "completedAt": "2026-12-07T14:18:14.9394176Z",
+        "responseCreatedAt": "2026-12-07T14:18:14.9273442Z",
+        "resultSha256": "8717e113c7bd05c086020e37445b593eeb081d7598818593d81479cc5dbea748",
+        "context": {
+          "projectUuid": "0a59e250ba8b432b80664084e8fbb328",
+          "projectName": "物联网实训-dot-R0.6G-板边接口低剖面",
+          "documentUuid": "d27e6bbf3eec030f",
+          "documentType": "pcb",
+          "tabId": "d27e6bbf3eec030f@0a59e250ba8b432b80664084e8fbb328"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 26,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      }
+    ]
+  },
+  "captureKind": null,
+  "dataFiles": [
+    "components.json",
+    "tracks.json",
+    "vias.json",
+    "pours.json",
+    "nets.json",
+    "drc.json"
+  ],
+  "dir": "C:\\Users\\Administrator\\Pictures\\Agent截图\\20261207-智能小车直插\\01-R06G-top",
+  "drcPassKnown": true,
+  "drcPassed": false,
+  "fileHashes": {
+    "components.json": "7b44b261bbbe94236670bf738491accbb4c066698588170d26559e30ed0d3b7b",
+    "drc.json": "617cfecad25b496e9f99619d4f32a8213690b19332cf85edd9d6e6a78ac7ea34",
+    "nets.json": "f85a94ac7d66f746cb37c0e739bdce5ef365acbd63ce078ce4b23b686dcb3e36",
+    "pours.json": "a83d614fa38eae9421abdddb355a6e01d76b7f98a16578d245b8283e476200dc",
+    "tracks.json": "e91ffe188d8665a6318c3cdf3608813e8b35d17ce2ea438b908f972fb39e5adb",
+    "vias.json": "5980bdf09bfbb007516b642d70d5a500013989248b3a5a1c8131182d45e54846"
+  },
+  "fitApi": null,
+  "fitMode": null,
+  "frameColors": 0,
+  "frameContent": 0,
+  "imageError": "pcb.snapshot failed: The EasyEDA tab is hidden, so the canvas is not repainted and a capture would be stale (nothing was captured). Bring the EasyEDA window to the front and retry, or render from fresh readback (no tracks/pours): `easyeda pcb dump --include-copper --out board.json \u0026\u0026 easyeda pcb layout render --actual --board board.json --out board.svg`. Schematic pages export in the background with `easyeda sch export-image`.",
+  "imageValid": false,
+  "objectLevelExport": null,
+  "partial": [
+    "pcb.snapshot failed: The EasyEDA tab is hidden, so the canvas is not repainted and a capture would be stale (nothing was captured). Bring the EasyEDA window to the front and retry, or render from fresh readback (no tracks/pours): `easyeda pcb dump --include-copper --out board.json \u0026\u0026 easyeda pcb layout render --actual --board board.json --out board.svg`. Schematic pages export in the background with `easyeda sch export-image`.",
+    "capture provenance: pcb.snapshot: context missing"
+  ],
+  "sameImageAsPrevious": false,
+  "sha256": "",
+  "sha256Source": "unavailable",
+  "snapshot": "",
+  "stage": "01-R06G-top",
+  "stale": false
+}

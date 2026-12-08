@@ -1,0 +1,34 @@
+{
+  "connections": [
+    {
+      "pin": "J8:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J8:2",
+      "kind": "power",
+      "net": "V_SERVO"
+    },
+    {
+      "pin": "J8:3",
+      "kind": "netport",
+      "net": "STEER_SIG"
+    },
+    {
+      "pin": "J9:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J9:2",
+      "kind": "power",
+      "net": "V_SERVO"
+    },
+    {
+      "pin": "J9:3",
+      "kind": "netport",
+      "net": "PAN_SIG"
+    }
+  ]
+}

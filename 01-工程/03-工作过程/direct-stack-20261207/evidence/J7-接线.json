@@ -1,0 +1,24 @@
+{
+  "connections": [
+    {
+      "net": "V3V3",
+      "kind": "power",
+      "pin": "J7:1"
+    },
+    {
+      "net": "GND",
+      "kind": "ground",
+      "pin": "J7:2"
+    },
+    {
+      "net": "I2C_SDA",
+      "kind": "net_port_bi",
+      "pin": "J7:3"
+    },
+    {
+      "net": "I2C_SCL",
+      "kind": "net_port_bi",
+      "pin": "J7:4"
+    }
+  ]
+}

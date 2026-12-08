@@ -1,0 +1,160 @@
+{
+  "id": "req_9258",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T01:52:04.9153093Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "SMD_BD5.0-L5.0-D3.0",
+        "lcsc": "C9900022860",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "M3-H3.2mm",
+        "name": "M3-H3.2mm",
+        "score": 6,
+        "symbolName": "M3-H3.2MM",
+        "uuid": "ae6b0e6634f04523a21037df23dcb226"
+      },
+      {
+        "description": "",
+        "footprintName": "CRYSTAL-SMD_4P-L3.2-W2.5-BL-2",
+        "lcsc": "C9900023189",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "SMD3225-M412MHz±10ppm3.2mm*2.5mm-55℃-125℃奥泰克",
+        "name": "SMD3225-M412MHz±10ppm3.2mm*2.5mm-55℃-125℃奥泰克",
+        "score": 6,
+        "symbolName": "SMD3225-M412MHZ±10PPM3.2MM*2.5MM-55℃-125℃奥泰克",
+        "uuid": "f4d34b7912be4215a6b2bbb725f8e63f"
+      },
+      {
+        "description": "",
+        "footprintName": "PIM-36_L56.7-W42.5_NXH003P120M3F2PTNG",
+        "lcsc": "C9900176043",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "NXH003P120M3F2PTHG",
+        "name": "NXH003P120M3F2PTHG",
+        "score": 6,
+        "symbolName": "NXH003P120M3F2PTHG",
+        "uuid": "ff8fd6d659ac4a0e934e4d965e35cc34"
+      },
+      {
+        "description": "容值:120uF;精度:±10%;额定电压:8V;等效串联电阻:-;",
+        "footprintName": "CAP-TH_M39006-30-0028",
+        "lcsc": "C1139164",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Kyocera AVX",
+        "manufacturerId": "M39006/30-0028",
+        "name": "M39006/30-0028",
+        "score": 3,
+        "symbolName": "M39006/30-0028",
+        "uuid": "8b1ed52616094ffea26bbad503075f4c",
+        "value": "120uF"
+      },
+      {
+        "description": "容值:270uF;精度:±20%;额定电压:550V;脚间距:10mm;等效串联电阻(ESR):-;纹波电流:1.2A@120Hz;",
+        "footprintName": "CAP-TH_BD35.0-P10.00-D2.0-FD_RXA550V270M35X45",
+        "lcsc": "C52033290",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "JIERR(捷而瑞)",
+        "manufacturerId": "RXA550V270M35X45",
+        "name": "RXA550V270M35X45",
+        "score": 3,
+        "symbolName": "RXA550V270M35X45",
+        "uuid": "e2675c468cb6415394e105169a41b43b",
+        "value": "270uF"
+      },
+      {
+        "description": "容值:220uF;精度:±20%;额定电压:35V;类型:聚合物;",
+        "footprintName": "CAP-TH_BD6.3-P2.50-D0.5-FD_RV221M350E100R1Z00ZZ",
+        "lcsc": "C49435203",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "CH(创慧电子)",
+        "manufacturerId": "RV221M350E100R1Z00ZZ",
+        "name": "RV221M350E100R1Z00ZZ",
+        "score": 3,
+        "symbolName": "RV221M350E100R1Z00ZZ",
+        "uuid": "4ea4c8ced70241ddb92ae9c1e260c9d3",
+        "value": "220uF"
+      },
+      {
+        "description": "容值:47uF;精度:±20%;额定电压:35V;纹波电流:2A@100kHz;等效串联电阻(ESR):24mΩ@100kHz;类型:聚合物;",
+        "footprintName": "CAP-TH_BD5.0-P2.00-RV470M350D060R1Z00ZZ",
+        "lcsc": "C49435117",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "CH(创慧电子)",
+        "manufacturerId": "RV470M350D060R1Z00ZZ",
+        "name": "RV470M350D060R1Z00ZZ",
+        "score": 3,
+        "symbolName": "RV470M350D060R1Z00ZZ",
+        "uuid": "b8e4e600dbb6465fb641bb17d99e6fe5",
+        "value": "47uF"
+      },
+      {
+        "description": "容值:330uF;精度:±20%;额定电压:25V;纹波电流:-;等效串联电阻(ESR):-;",
+        "footprintName": "CAP-TH_BD8.0-P3.50-D0.6-FD_ERR1EM331F12OT",
+        "lcsc": "C724588",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "AISHI(艾华集团)",
+        "manufacturerId": "ERR1EM331F12OT",
+        "name": "ERR1EM331F12OT",
+        "score": 3,
+        "symbolName": "ERR1EM331F12OT",
+        "uuid": "502f9c1cd4be452b961248b86ed146ec",
+        "value": "330uF"
+      },
+      {
+        "description": "容值:33uF;精度:±20%;精度:±20%;额定电压:400V;",
+        "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD_CD1102GM330G200T",
+        "lcsc": "C49435348",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "CH(创慧电子)",
+        "manufacturerId": "CD1102GM330G200T",
+        "name": "CD1102GM330G200T",
+        "score": 3,
+        "symbolName": "CD1102GM330G200T",
+        "uuid": "c6be5a82873d4df0802f4c0b89023643",
+        "value": "33uF"
+      },
+      {
+        "description": "容值:390uF;精度:±20%;额定电压:450V;",
+        "footprintName": "CAP-TH_BD25.0-P10.00-D2.0-FD_LSM391M2W",
+        "lcsc": "C20415491",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Lelon(立隆)",
+        "manufacturerId": "LSM391M2W--A2550",
+        "name": "LSM391M2W--A2550",
+        "score": 3,
+        "symbolName": "LSM391M2W--A2550",
+        "uuid": "24e390ff8d3946c8a8da3cffc4fb7fd1",
+        "value": "390uF"
+      }
+    ],
+    "count": 10,
+    "query": "M3 3.2mm PTH"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "d27e6bbf3eec030f",
+    "documentType": "pcb",
+    "tabId": "d27e6bbf3eec030f@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 2374,
+  "seqAbandoned": 0
+}

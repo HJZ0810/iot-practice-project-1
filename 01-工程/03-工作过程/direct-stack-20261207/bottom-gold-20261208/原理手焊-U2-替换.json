@@ -1,0 +1,106 @@
+{
+  "id": "req_9470",
+  "type": "response",
+  "version": "v1",
+  "windowId": "cd43af22-e57f-4a38-8216-61e359e12880",
+  "createdAt": "2026-12-08T02:04:04.0759356Z",
+  "ok": true,
+  "result": {
+    "component": {
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "component": {
+        "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+        "name": "EA_AGENT__DOT_TI_SN74HC165DR_HAND_SOLDER",
+        "uuid": "9ca126a7c5c11c95"
+      },
+      "componentType": "part",
+      "designator": "U2",
+      "device": {
+        "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+        "name": "",
+        "uuid": "9ca126a7c5c11c95"
+      },
+      "footprint": {
+        "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+        "name": "EA_AGENT__DOT_SOIC16_1_27MM_HAND_TOE_1MM",
+        "uuid": "3e470db2730e5d70"
+      },
+      "manufacturer": "Texas Instruments",
+      "manufacturerId": "SN74HC165DR",
+      "mirror": false,
+      "name": "",
+      "net": "",
+      "otherProperty": {
+        "Description": "Same TI part with 1.00 mm outward pad toe extension",
+        "PCB Layer": "Default"
+      },
+      "primitiveId": "2ae3cf54ad485434",
+      "rotation": 0,
+      "subPartName": "SN74HC165DR.1",
+      "supplier": "LCSC",
+      "supplierId": "C61060",
+      "symbol": {
+        "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+        "name": "SN74HC165DR",
+        "uuid": "de37bb4008dcce36"
+      },
+      "uniqueId": "gge2",
+      "x": 650,
+      "y": 650
+    },
+    "device": {
+      "libraryUuid": "e46f1de9d6fa485bb79ab357d0e37f35",
+      "uuid": "de5d7cf3a3924adf983fa586dc27cb1c"
+    },
+    "geometryGuard": {
+      "baselineFindings": null,
+      "passed": true,
+      "phase": "readback",
+      "preexistingFindings": 0,
+      "readbackAttempts": 1,
+      "scope": "pin-exit-direction/wire-through-body"
+    },
+    "pinDiff": {
+      "added": [],
+      "addedCount": 0,
+      "available": true,
+      "moved": [],
+      "movedCount": 0,
+      "newCount": 16,
+      "oldCount": 16,
+      "removed": [],
+      "removedCount": 0
+    },
+    "previousDevice": {
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "={Manufacturer Part}",
+      "resolvedVia": "native-device-source",
+      "uuid": "b92d45ed64254179b70854b860a2f1fa"
+    },
+    "previousPrimitiveId": "61089e1f1b5af31c",
+    "primitiveId": "2ae3cf54ad485434"
+  },
+  "context": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "1bb11994f2a8b7ed",
+    "documentType": "schematic",
+    "tabId": "1bb11994f2a8b7ed@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3df030ee7bd54103af250c445e56547c",
+    "projectName": "物联网实训-dot-R0.7-驱动错位直插",
+    "documentUuid": "1bb11994f2a8b7ed",
+    "documentType": "schematic",
+    "tabId": "1bb11994f2a8b7ed@3df030ee7bd54103af250c445e56547c",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "warnings": [
+    "Re-placing minted a new primitiveId; wires on the old pins may need re-drawing — run `sch drc` / `sch check` to confirm connectivity."
+  ],
+  "seq": 2483,
+  "seqAbandoned": 0
+}
