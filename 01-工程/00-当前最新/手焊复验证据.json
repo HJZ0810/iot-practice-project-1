@@ -1,0 +1,74 @@
+{
+  "movedPartsMm": {
+    "C1": 1.016,
+    "C5": 2.008,
+    "C6": 0.635,
+    "C2": 0.889,
+    "R3": 2.032
+  },
+  "solderWorkingClearances": [
+    {
+      "pair": "C1/U2",
+      "beforeMm": 0.732,
+      "afterMm": 2.037
+    },
+    {
+      "pair": "C1/R4",
+      "beforeMm": 1.001,
+      "afterMm": 2.309
+    },
+    {
+      "pair": "C5/U3",
+      "beforeMm": 0.613,
+      "afterMm": 1.248
+    },
+    {
+      "pair": "C5/C3",
+      "beforeMm": 1.024,
+      "afterMm": 2.056
+    },
+    {
+      "pair": "C5/J1",
+      "beforeMm": 1.983,
+      "afterMm": 1.25
+    },
+    {
+      "pair": "C2/U4",
+      "beforeMm": 0.732,
+      "afterMm": 1.621
+    },
+    {
+      "pair": "R3/U4",
+      "beforeMm": 0.543,
+      "afterMm": 2.465
+    },
+    {
+      "pair": "C6/U2",
+      "beforeMm": 1.142,
+      "afterMm": 1.523
+    },
+    {
+      "pair": "C6/J4",
+      "beforeMm": 1.2,
+      "afterMm": 1.708
+    }
+  ],
+  "nativePcbDrc": 0,
+  "matchedNamedPads": 137,
+  "untouchedTraceSegments": 489,
+  "removedTraceSegments": 21,
+  "mergedAdjacentSegments": 2,
+  "addedBottomSegments": 34,
+  "totalSegments": 523,
+  "viaCount": 122,
+  "newGroundVias": 1,
+  "minimumNewCopperClearanceMm": 0.215,
+  "minimumNewCopperToOutlineMm": 4.704,
+  "driverModelVerticalClearanceMm": {
+    "C1": 3.54,
+    "C5": 2.038,
+    "C2": 9.129,
+    "R3": 10.54,
+    "C6": 8.59
+  }
+}
