@@ -1,0 +1,8 @@
+{
+  "onlyChangedLayer": "Gerber_TopSilkscreenLayer.GTO",
+  "removed": "Entire off-board reference image and one disconnected off-board footprint silk segment",
+  "sourceSha256": "fcd9524dc161a0516566ec5b9b9294c52e1580bda833353c9e81ae2a6f9d789e",
+  "fabricationSha256": "f4e40c03925594786d8ac9ea698de294e4495b3e1a51058834f28075e5e32f85",
+  "graphicOutlineClearanceMm": 21.338,
+  "detachedSegmentOutlineClearanceMm": 57.4
+}

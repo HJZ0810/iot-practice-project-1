@@ -1,0 +1,73 @@
+{
+  "layers": 2,
+  "preservedNonModulePlacements": 19,
+  "namedPads": 130,
+  "nativeDrc": 0,
+  "nativeTrackSegments": 506,
+  "viaCount": 98,
+  "groundPours": 2,
+  "antennaWindowMm": [
+    45.7,
+    8.9,
+    53.4,
+    11.5
+  ],
+  "minimumIndependentTrackClearanceMm": 0.1942,
+  "powerWidthsMil": {
+    "DRV5_IN": [
+      23.198,
+      43.0
+    ],
+    "MCU5V": [
+      37.0
+    ],
+    "V_SERVO": [
+      42.0
+    ],
+    "GND_SERVO": [
+      48.0
+    ]
+  },
+  "backSolderPads": [
+    {
+      "net": "IN_B2",
+      "modulePin": 38,
+      "pad": "21",
+      "oldSymbolSlot": "15",
+      "holeMm": 0.78,
+      "carrierPadMm": 1.3
+    },
+    {
+      "net": "STEER_PWM",
+      "modulePin": 41,
+      "pad": "22",
+      "oldSymbolSlot": "36",
+      "holeMm": 0.78,
+      "carrierPadMm": 1.3
+    },
+    {
+      "net": "PAN_PWM",
+      "modulePin": 42,
+      "pad": "23",
+      "oldSymbolSlot": "35",
+      "holeMm": 0.78,
+      "carrierPadMm": 1.3
+    },
+    {
+      "net": "IR_TX",
+      "modulePin": 17,
+      "pad": "19",
+      "oldSymbolSlot": "34",
+      "holeMm": 0.78,
+      "carrierPadMm": 1.3
+    },
+    {
+      "net": "IR_RX",
+      "modulePin": 18,
+      "pad": "20",
+      "oldSymbolSlot": "33",
+      "holeMm": 0.78,
+      "carrierPadMm": 1.3
+    }
+  ]
+}
