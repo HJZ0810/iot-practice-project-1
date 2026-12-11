@@ -1,0 +1,5 @@
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+# 固件产物随本仓库归档

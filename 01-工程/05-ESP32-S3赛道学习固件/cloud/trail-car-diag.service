@@ -1,0 +1,14 @@
+[Unit]
+Description=Trail car private control and diagnostics relay
+After=network.target
+
+[Service]
+EnvironmentFile=/etc/trail-car-diag/device.env
+ExecStart=/usr/bin/python3 /opt/trail-car-diag/relay.py
+DynamicUser=yes
+StateDirectory=trail-car-diag
+NoNewPrivileges=yes
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
