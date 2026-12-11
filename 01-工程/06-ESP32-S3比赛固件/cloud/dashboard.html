@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3f5f7">
+<title>靶道巡礼 · 小车控制台</title>
+<style>
+  :root { color-scheme:light; --ink:#172634; --muted:#506170; --accent:#13604e; --green:#e3f3ec;
+    --surface:#fff; --bg:#f3f5f7; --border:#dce4e8; --danger:#af233b; --blue:#315c75; }
+  * { box-sizing:border-box; }
+  body { margin:0; color:var(--ink); background:var(--bg); font:15px/1.55 "Inter","Microsoft YaHei",system-ui,sans-serif; }
+  [hidden] { display:none !important; }
+  button,input,select { font:inherit; color:inherit; }
+  button,select,input:not([type=range]):not([type=checkbox]) { border:1px solid var(--border); border-radius:9px; background:#fff; min-height:44px; }
+  button { padding:8px 14px; font-weight:650; cursor:pointer; touch-action:manipulation; }
+  button:disabled,fieldset:disabled { opacity:.55; cursor:default; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid #5aa995; outline-offset:2px; }
+  select,input:not([type=range]):not([type=checkbox]) { padding:7px 10px; max-width:100%; min-width:0; }
+  button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  button.stop { background:var(--danger); color:#fff; border-color:var(--danger); min-width:88px; }
+  button.held { background:#d7eee4; transform:translateY(1px); }
+  h1,h2,h3,p { margin:0; }
+  h1 { font-size:clamp(25px,3vw,34px); line-height:1.2; letter-spacing:-.03em; }
+  h2 { font-size:17px; }
+  h3 { font-size:15px; }
+  p + p { margin-top:6px; }
+  header { position:sticky; top:0; z-index:3; background:#fff; border-bottom:1px solid var(--border); }
+  .header { max-width:1350px; margin:auto; min-height:72px; display:flex; align-items:center; gap:14px; padding:10px 24px; }
+  .brand { font-weight:800; font-size:20px; letter-spacing:.04em; white-space:nowrap; }
+  .link-status { display:flex; align-items:center; gap:7px; color:var(--muted); font-size:13px; }
+  .link-status::before { content:""; width:8px; height:8px; background:#637482; border-radius:50%; }
+  .link-status[data-online=true]::before { background:#187951; }
+  #stop { margin-left:auto; }
+  .shell { max-width:1350px; display:grid; grid-template-columns:176px minmax(0,1fr); gap:28px; padding:26px 24px 50px; margin:auto; }
+  nav { display:grid; align-content:start; gap:5px; position:sticky; top:100px; align-self:start; }
+  nav button { text-align:left; border-color:transparent; background:transparent; color:var(--muted); font-weight:600; }
+  nav button[aria-current=page] { color:var(--accent); background:var(--green); border-color:#c4e4d7; }
+  main { min-width:0; }
+  .title { display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin-bottom:16px; }
+  .title span,.hint { color:var(--muted); font-size:13px; }
+  .grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.23fr); gap:16px; align-items:start; }
+  .stack { display:grid; gap:16px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:15px; padding:17px; min-width:0; }
+  .card > * + * { margin-top:13px; }
+  .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .spread { justify-content:space-between; }
+  .actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .actions.single { grid-template-columns:1fr; }
+  .field { display:grid; gap:5px; font-size:14px; }
+  .field > * { width:100%; }
+  .check { cursor:pointer; display:flex; align-items:center; gap:9px; min-height:39px; font-size:14px; }
+  input[type=checkbox] { width:20px; height:20px; accent-color:var(--accent); margin:0; }
+  input[type=range] { width:100%; min-height:37px; accent-color:var(--accent); cursor:pointer; }
+  .value { color:var(--accent); font-weight:750; font-size:25px; font-variant-numeric:tabular-nums; }
+  .map-body { position:relative; background:#eef4f2; overflow:hidden; border:1px solid #d5e4df; border-radius:11px; }
+  canvas { display:block; width:100%; height:clamp(230px,35vw,380px); }
+  .map-empty { position:absolute; inset:0; display:grid; place-items:center; text-align:center; color:var(--muted); padding:20px; }
+  .metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin-bottom:0; }
+  .metrics div { background:#f2f6f7; padding:9px 10px; border-radius:9px; min-width:0; }
+  .metrics dt { color:var(--muted); font-size:12px; }
+  .metrics dd { margin:1px 0 0; font-variant-numeric:tabular-nums; font-size:16px; font-weight:700; overflow-wrap:anywhere; }
+  .sensor-strip { display:grid; grid-template-columns:repeat(8,1fr); gap:5px; }
+  .sensor { display:grid; place-items:center; min-height:30px; border-radius:6px; color:var(--muted); background:#e8eff0; font-size:12px; }
+  .sensor.active { background:var(--accent); color:#fff; }
+  .target-layout,.form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  .dimensions { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+  .stages { display:grid; gap:7px; list-style:none; padding:0; margin-bottom:0; }
+  .stages li { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:8px 10px; background:#f3f6f7; border-radius:8px; }
+  .stages strong { color:var(--accent); white-space:nowrap; }
+  .banner { display:block; margin-bottom:13px; padding:10px 12px; border-radius:8px; background:#e8f1f5; color:#24475b; }
+  .banner[data-error=true] { color:#8f1930; background:#fbeaf0; }
+  .direction { display:grid; gap:7px; grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .direction button { min-height:56px; -webkit-touch-callout:none; -webkit-user-select:none; user-select:none; touch-action:none; }
+  #forward,#reverse { grid-column:2; }
+  #left { grid-column:1; grid-row:2; }
+  #right { grid-column:3; grid-row:2; }
+  .param-group { border-bottom:1px solid var(--border); padding:9px 0; }
+  summary { font-weight:680; cursor:pointer; padding:4px 0; }
+  details > .form-grid { margin:8px 0; }
+  .calibration { display:grid; gap:14px; }
+  .inline-link { color:var(--accent); text-underline-offset:3px; }
+  .format-code { font-family:Consolas,monospace; font-size:13px; letter-spacing:.03em; }
+  .result-list { padding-left:20px; margin-bottom:0; color:var(--muted); }
+  .result-list li { padding:2px 0; }
+  @media (max-width:910px) {
+    .shell { grid-template-columns:125px minmax(0,1fr); gap:15px; }
+    .grid { grid-template-columns:1fr; }
+    canvas { height:265px; }
+  }
+  @media (max-width:620px) {
+    .header { min-height:59px; padding:7px 12px; gap:10px; }
+    .brand { font-size:16px; }
+    .link-status { font-size:12px; }
+    .shell { display:block; padding:15px 11px calc(76px + env(safe-area-inset-bottom)); }
+    nav { position:fixed; bottom:0; top:auto; left:0; right:0; z-index:4; display:grid;
+      grid-template-columns:repeat(5,minmax(0,1fr)); gap:3px; padding:5px 6px calc(5px + env(safe-area-inset-bottom));
+      border-top:1px solid var(--border); background:#fff; }
+    nav button { text-align:center; padding:5px 1px; white-space:nowrap; font-size:13px; }
+    .card { padding:13px; border-radius:13px; }
+    .stack,.grid { gap:11px; }
+    .title { margin-bottom:12px; }
+    .title span { text-align:right; }
+    canvas { height:225px; }
+    #race[data-running=true] .race-setup { display:none; }
+    .metrics dd { font-size:14px; }
+  }
+</style>
+<header><div class="header">
+  <div class="brand">靶道巡礼</div>
+  <div id="link" class="link-status" role="status">连接中</div>
+  <button id="stop" class="stop" type="button">停止</button>
+</div></header>
+<div class="shell">
+<nav aria-label="功能">
+  <button type="button" data-page="race">竞速</button>
+  <button type="button" data-page="target">红外打靶</button>
+  <button type="button" data-page="courses">赛道</button>
+  <button type="button" data-page="manual">遥控</button>
+  <button type="button" data-page="settings">设置</button>
+</nav>
+<main>
+  <output id="message" class="banner" role="status" hidden></output>
+  <section id="race" hidden>
+    <div class="title"><h1>竞速</h1><span id="raceState">等待小车连接</span></div>
+    <div class="grid">
+      <div class="stack">
+        <article class="card">
+          <div class="row spread"><label for="raceSpeed"><strong>目标油门</strong></label><output id="racePercent" class="value">70%</output></div>
+          <input type="range" id="raceSpeed" min="12" max="100" value="70">
+          <div class="row"><button type="button" data-speed="50">50%</button><button type="button" data-speed="70">70%</button><button type="button" data-speed="80">80%</button><button type="button" data-speed="100">100%</button></div>
+          <label class="field race-setup">赛道辅助<select id="raceCourse"><option value="0">不使用赛道</option></select></label>
+          <label class="check race-setup"><input id="ai" type="checkbox">AI 识别辅助</label>
+          <label class="check race-setup"><input id="differential" type="checkbox" checked>差速过弯</label>
+          <label class="check race-setup"><input id="tail" type="checkbox">甩尾过弯</label>
+          <div class="actions race-setup"><button type="button" class="primary" id="startRace">开始竞速</button><button type="button" id="startTrack">练习巡线</button></div>
+          <p class="hint race-setup">关闭 AI 使用原算法。选用已验证赛道时，先限速定位。</p>
+        </article>
+      </div>
+      <article class="card">
+        <div class="row spread"><h2>赛道位置</h2><span class="hint" id="positionState">等待选择赛道</span></div>
+        <div class="map-body"><canvas id="raceMap" role="img" aria-label="二维赛道与车辆估计位置"></canvas><div id="raceEmpty" class="map-empty">选择赛道以显示地图</div></div>
+        <dl class="metrics"><div><dt>车端油门上限</dt><dd id="activeSpeed">—</dd></div><div><dt>已完成圈数</dt><dd id="raceLaps">—</dd></div><div><dt>车端总计时</dt><dd id="raceTime">—</dd></div></dl>
+        <ol id="lapResults" class="result-list" hidden></ol>
+      </article>
+    </div>
+  </section>
+  <section id="target" hidden>
+    <div class="title"><h1>红外打靶</h1><span id="targetPhase">1 圈</span></div>
+    <div class="grid">
+      <article class="card">
+        <h2>赛前编号</h2>
+        <div class="target-layout">
+          <label class="field">左靶 · 一道横杠<select id="leftAddr"><option value="1">01</option><option value="2">02</option></select></label>
+          <label class="field">右靶 · 两道横杠<select id="rightAddr"><option value="2">02</option><option value="1">01</option></select></label>
+        </div>
+        <div class="actions single"><button id="startTarget" type="button" class="primary">开始打靶</button></div>
+        <p class="hint">按探头实测识别补丁。空白处正常直行。发射次数由车端记录，命中以裁判靶标指示为准。</p>
+      </article>
+      <article class="card">
+        <h2>本轮进度</h2>
+        <dl class="metrics"><div><dt>最近补丁</dt><dd id="patch">—</dd></div><div><dt>已发射</dt><dd id="shots">—</dd></div><div><dt>车端计时</dt><dd id="targetTime">—</dd></div></dl>
+        <p><span class="hint">最近发送</span> <code id="irSent" class="format-code">—</code></p>
+        <p><span class="hint">串口接收</span> <code id="irReceived" class="format-code">—</code></p>
+      </article>
+    </div>
+  </section>
+  <section id="courses" hidden>
+    <div class="title"><h1>赛道</h1></div>
+    <div class="grid">
+      <div class="stack">
+        <article class="card">
+          <label class="field">赛道记录<select id="learnCourse"><option value="0">选择赛道</option></select></label>
+          <ul id="stages" class="stages" hidden><li><span>30% 采集</span><strong id="learnCount">0 / 2 圈</strong></li><li><span>50% 验证</span><strong id="verifyCount">0 / 2 圈</strong></li></ul>
+          <div class="actions single"><button id="learnLap" type="button" class="primary">开始录制单圈</button></div>
+          <p id="courseStatus" class="hint">每圈从同一位置同向出发，返回起点后点「停止」。</p>
+        </article>
+        <form id="newCourse" class="card">
+          <h2>新建赛道</h2>
+          <label class="field">名称<input required id="courseName" maxlength="40" type="text" placeholder="例如 比赛场地"></label>
+          <div class="dimensions">
+            <label class="field">长直道 cm<input id="longStraight" type="number" inputmode="numeric" min="10" max="800"></label>
+            <label class="field">短直道 cm<input id="shortStraight" type="number" inputmode="numeric" min="10" max="800"></label>
+            <label class="field">弯道半径 cm<input id="radius" type="number" inputmode="numeric" min="10" max="800"></label>
+          </div>
+          <p class="hint">尺寸可留空，让小车测绘。输入尺寸会先生成草图，实跑验证后替换。</p>
+          <button type="submit">创建赛道</button>
+        </form>
+      </div>
+      <article class="card">
+        <div class="row spread"><h2>地图预览</h2><span id="mapSource" class="hint"></span></div>
+        <div class="map-body"><canvas id="courseMap" role="img" aria-label="二维赛道预览"></canvas><div id="courseEmpty" class="map-empty">录制第一圈后显示实测地图</div></div>
+      </article>
+    </div>
+  </section>
+  <section id="manual" hidden>
+    <div class="title"><h1>遥控</h1><span>松开方向键停车</span></div>
+    <div class="grid">
+      <article class="card">
+        <div class="row spread"><label for="manualSpeed"><strong>手动油门</strong></label><output class="value" id="manualPercent">24%</output></div>
+        <input id="manualSpeed" type="range" min="12" max="38" value="24">
+        <div class="direction">
+          <button id="forward" data-motion="0" type="button">前进</button>
+          <button id="left" data-motion="-1" type="button">向左</button>
+          <button id="right" data-motion="1" type="button">向右</button>
+          <button id="reverse" data-motion="0" type="button">倒车</button>
+        </div>
+      </article>
+      <article class="card">
+        <h2>舵机与红外</h2>
+        <div><h3>前轮转向</h3><div class="direction"><button data-servo="steer,-1" type="button">左</button><button data-servo="steer,0" type="button">中</button><button data-servo="steer,1" type="button">右</button></div></div>
+        <div><h3>车顶云台</h3><div class="direction"><button data-servo="pan,-1" type="button">左靶</button><button data-servo="pan,0" type="button">中</button><button data-servo="pan,1" type="button">右靶</button></div></div>
+        <div class="actions"><button data-fire="1" type="button">发送 01</button><button data-fire="2" type="button">发送 02</button></div>
+      </article>
+    </div>
+  </section>
+  <section id="settings" hidden>
+    <div class="title"><h1>设置</h1></div>
+    <div class="grid">
+      <div class="stack">
+        <article class="card">
+          <h2>连接</h2>
+          <div class="row spread"><span class="hint" id="address">等待小车联网</span><button id="lan" type="button">开启低延迟</button></div>
+          <p class="hint" id="lanInfo">浏览器可在同一局域网直读车况，控制指令走已登录的服务器通道。</p>
+        </article>
+        <article class="card">
+          <h2>八路灰度</h2>
+          <div id="sensors" class="sensor-strip" role="img" aria-label="八路灰度实时状态"></div>
+          <p class="hint" id="lineWidth">等待数据</p>
+          <p class="hint">正式赛道黑线宽 2.5 cm。用现场读数确认黑线占用几路，再设置「常见黑线宽度」。</p>
+        </article>
+        <article class="card">
+          <h2>试跑诊断</h2>
+          <p class="hint" id="timing">等待车端采样</p>
+          <label class="check"><input id="trace" type="checkbox">录制下一次练习巡线</label>
+          <div class="row"><a class="inline-link" href="./api/log" download="trail-car-log.ndjson">下载事件日志</a><button id="downloadTrace" type="button">下载原始数据</button></div>
+          <p class="hint">用不带赛道辅助的练习巡线录制。停车后从局域网下载最近一趟。</p>
+        </article>
+      </div>
+      <article class="card">
+        <div class="row spread"><h2>车辆参数</h2><button id="loadConfig" type="button">读取参数</button></div>
+        <form id="configForm" hidden class="calibration"><div id="fields"></div><button id="save" type="submit" class="primary">保存修改</button></form>
+        <p class="hint">停车后可保存车辆参数。竞速页油门滑条允许行驶中调节。</p>
+      </article>
+    </div>
+  </section>
+</main>
+</div>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const all = selector => [...document.querySelectorAll(selector)];
+const buttons = all("nav button");
+const phases = ["循迹","驶向靶位","制动确认","云台对准","发射后保持","云台回中","已完成","部分完成","任务中止"];
+const states = {startup:"启动中",idle:"已停车",manual:"遥控中",track:"巡线中",seeking:"暂时丢线",recovering:"正在找线",
+  braking:"制动中",race_gate:"通过起终点白线",preview:"舵机对位",fault:"驱动异常",follow:"打靶巡线中",approach:"驶向靶位",
+  brake:"任务制动中",aim:"瞄准中",ir_hold:"红外已发送",recenter:"云台回中"};
+const notices = {line_lost:"持续丢线，车已停止",competition_encoder:"比赛里程计异常，请检查两轮编码器",
+  gate_missing:"未在设定里程窗内识别到白色终点线",wide_stuck:"连续宽线超出横杠范围",
+  stop_unsettled:"无法确认车轮停稳",start_line_missing:"起点未找到黑线",ir_error:"红外串口发送失败",
+  run_timeout:"任务超时",servo_fault:"舵机输出异常",motor_fault:"驱动异常",control_late:"控制循环超时",
+  competition_finished:"任务完成",competition_partial:"一圈已完成，发射次数不足",boot_stop:"车端按键停止"};
+let page, latest, remoteStatus, courses = [], revision, manual, operation = 0, changing = false;
+let speedTimer, speedBusy = false, desiredSpeed, sentSpeed, selectedSpeed = false, normalSpeedRun = false;
+let lanEnabled = false, laneIp = "", usingLan = false, checkedAt = 0, listedAt = 0, lastUpload = -1;
+let transient = "", failure = false;
+
+function tell(message, error = false) {
+  transient = message;
+  failure = error;
+  paintNotice();
+}
+function paintNotice() {
+  const notice = transient || notices[latest?.notice] || "";
+  $("message").textContent = notice;
+  $("message").dataset.error = String(failure || (!!notice && !transient && !notice.includes("完成")));
+  $("message").hidden = !notice;
+}
+function go(name) {
+  page = name;
+  buttons.forEach(button => {
+    const active = button.dataset.page === name;
+    $(button.dataset.page).hidden = !active;
+    if (active) button.setAttribute("aria-current","page");
+    else button.removeAttribute("aria-current");
+  });
+  updateView();
+  refreshMaps();
+}
+buttons.forEach(button => button.addEventListener("click", () => {
+  if (manual) finishManual();
+  history.replaceState(null,"","#" + button.dataset.page);
+  go(button.dataset.page);
+}));
+window.addEventListener("hashchange", () => {
+  const name = location.hash.slice(1);
+  if (buttons.some(button => button.dataset.page === name)) go(name);
+});
+
+async function request(path, opts = {}) {
+  const requestOptions = {cache:"no-store", signal:AbortSignal.timeout(opts.timeout ?? 4300)};
+  if (opts.body !== undefined) {
+    Object.assign(requestOptions, {method:"POST",body:opts.body,keepalive:!!opts.keepalive,headers:{
+      "Content-Type": opts.json ? "application/json" : "application/x-www-form-urlencoded",
+      "X-Car-Config":"1"
+    }});
+  }
+  const response = await fetch("." + path, requestOptions);
+  if (!response.ok) throw new Error((await response.text()).trim() || "请求失败 " + response.status);
+  return response.headers.get("Content-Type")?.includes("application/json") ? response.json() : response.text();
+}
+function command(kind, value = 0, direction = 0, epoch = latest?.epoch) {
+  if (kind !== "stop" && !Number.isInteger(epoch)) throw new Error("小车未连接");
+  return request("/api/command", {body:kind === "stop" ? "stop" : [kind,epoch,value,direction].join(",")});
+}
+const movingTrack = state => ["track","seeking","recovering","race_gate"].includes(state?.state);
+const available = () => latest?.api_version === 2;
+const selectedLearn = () => courses.find(course => course.id === Number($("learnCourse").value));
+const raceSelected = () => Number($("raceCourse").value);
+const stamp = ms => (ms / 1000).toFixed(2) + " s";
+const pct = number => number + "%";
+const stationHex = number => String(number).padStart(2,"0");
+
+function updateView() {
+  const s = latest;
+  const ready = available() && s.ready && !changing;
+  const [competition, phase, elapsed, laps, shots, patch, goal] = s?.task ?? [];
+  const [mode, coursePhase, distance, upload] = s?.course ?? [];
+  const learning = mode === 8 || mode === 16;
+  const liveTrack = movingTrack(s) && !learning;
+  normalSpeedRun = liveTrack && available();
+  $("race").dataset.running = String(liveTrack);
+  $("link").textContent = s ? (usingLan ? "局域网直连" : "服务器在线") : "小车离线";
+  $("link").dataset.online = String(!!s);
+  $("startRace").disabled = $("startTarget").disabled = !ready || s?.encoders !== 3;
+  $("startTrack").disabled = !ready;
+  $("raceCourse").disabled = $("ai").disabled = $("tail").disabled = $("differential").disabled = !ready;
+  $("raceSpeed").disabled = !!s && !s.ready && !liveTrack;
+  all("[data-speed]").forEach(button => button.disabled = $("raceSpeed").disabled);
+  $("leftAddr").disabled = $("rightAddr").disabled = !ready;
+  all("[data-motion]").forEach(button => button.disabled = !ready && !manual);
+  all("[data-servo]").forEach(button => button.disabled = !available() || !s.can_preview || changing);
+  all("[data-fire]").forEach(button => button.disabled = !available() || (!s.ready && s.state !== "preview") || changing);
+  $("learnCourse").disabled = changing || learning;
+  $("save").disabled = !ready;
+  $("trace").disabled = !ready;
+  $("downloadTrace").disabled = !ready || !usingLan;
+  const [missed, interval, inference] = s?.timing ?? [];
+  $("timing").textContent = interval === undefined ? "等待车端采样" :
+    `漏采 ${missed} 次 · 最长控制间隔 ${interval} µs · AI 峰值 ${inference} µs`;
+  $("address").textContent = s?.sta_ip ? "车端地址 " + s.sta_ip : "等待小车联网";
+  $("lan").disabled = !lanEnabled && !s?.sta_ip;
+  $("lan").textContent = lanEnabled ? "关闭低延迟" : "开启低延迟";
+  $("raceState").textContent = states[s?.state] || "等待小车连接";
+  $("raceLaps").textContent = competition === 1 ? laps + " / " + goal : "—";
+  $("raceTime").textContent = competition === 1 ? stamp(elapsed) : "—";
+  $("activeSpeed").textContent = movingTrack(s) ? pct(s.track_speed) : "—";
+  $("positionState").textContent = mode === 32 ?
+    ({1:"限速定位中",2:"已定位",3:"定位待恢复"}[coursePhase] || "等待定位") : "未运行地图辅助";
+  const results = $("lapResults");
+  results.hidden = competition !== 1 || !laps;
+  if (results.dataset.key !== s?.laps?.join(",")) {
+    results.dataset.key = s?.laps?.join(",") ?? "";
+    results.replaceChildren(...(s?.laps ?? []).slice(0,laps).map((ms,i,list) => {
+      const item = document.createElement("li");
+      item.textContent = "第 " + (i + 1) + " 圈　" + stamp(ms - (list[i - 1] ?? 0));
+      return item;
+    }));
+  }
+  if (sentSpeed && (sentSpeed.epoch !== s?.epoch || sentSpeed.value === s?.requested_speed ||
+          Date.now() - sentSpeed.when > 1000)) sentSpeed = null;
+  if (liveTrack && !desiredSpeed && !speedBusy && !sentSpeed) {
+    $("raceSpeed").value = s.requested_speed ?? s.track_speed;
+    $("racePercent").textContent = pct($("raceSpeed").value);
+  }
+  if (ready && !selectedSpeed && s?.requested_speed && !localStorage.getItem("race-speed")) {
+    $("raceSpeed").value = s.requested_speed;
+    $("racePercent").textContent = pct($("raceSpeed").value);
+  }
+  $("targetPhase").textContent = competition === 2 ?
+    (["stopped","boot_stop"].includes(s.notice) ? "已停止" : phases[phase]) : "1 圈";
+  $("patch").textContent = competition === 2 ? (["—","A · 左","B · 右"][patch] || "—") : "—";
+  $("shots").textContent = competition === 2 ? shots + " / 2" : "—";
+  $("targetTime").textContent = competition === 2 ? stamp(elapsed) : "—";
+  $("irSent").textContent = s?.ir_addr ? "FA F1 51 " + stationHex(s.ir_addr) + " 01" : "—";
+  $("irReceived").textContent = s?.ir_rx || "—";
+  $("lineWidth").textContent = s ? "识别宽度 " + s.line_width + " 路 · 舵量 " + s.steer_pct + "%" : "等待数据";
+  all(".sensor").forEach((node,i) => node.classList.toggle("active", Boolean(s?.track & (1 << i))));
+  const course = selectedLearn();
+  $("stages").hidden = !course || !!course.dimensions;
+  $("learnCount").textContent = (course?.learned ?? 0) + " / 2 圈";
+  $("verifyCount").textContent = (course?.validated ?? 0) + " / 2 圈";
+  const verify = course?.next_step === "verify";
+  $("learnLap").textContent = verify ? "50% 开始验证单圈" : "30% 开始录制单圈";
+  $("learnLap").disabled = !ready || s?.encoders !== 3 || !course || course.verified || upload === 1;
+  $("courseStatus").textContent = learning ? "正在采集　" + (distance / 1000).toFixed(1) + " m，回到起点后点「停止」。" :
+    upload === 1 ? "赛道记录正在上传。" : upload === 3 ? "本圈未通过，检查编码器、黑线覆盖及起止位置后重跑。" :
+    course?.verified ? "已验证，可在竞速页选择。"
+    : "每圈在同一位置同向出发，回到起点后点「停止」。";
+  paintNotice();
+}
+
+async function poll() {
+  const now = Date.now();
+  let snapshot;
+  if (lanEnabled && laneIp) {
+    try {
+      const direct = await fetch("http://" + laneIp + "/api/lan-status",
+        {cache:"no-store",credentials:"omit",targetAddressSpace:"local",signal:AbortSignal.timeout(550)});
+      if (!direct.ok) throw new Error("局域网未授权");
+      snapshot = await direct.json();
+      if (snapshot.api_version !== 2 || snapshot.sta_ip !== laneIp) throw new Error("地址不匹配");
+      usingLan = true;
+      $("lanInfo").textContent = "正在从局域网直读车况，控制指令仍走服务器。";
+    } catch {
+      snapshot = null;
+      usingLan = false;
+      lanEnabled = false;
+      $("lanInfo").textContent = "无法直连，已恢复服务器转发。请确认同一 Wi-Fi，并允许浏览器访问本地网络。";
+    }
+  }
+  try {
+    if (!snapshot || now - checkedAt > 3200) {
+      remoteStatus = await request("/api/status", {timeout:1500});
+      checkedAt = now;
+      if (snapshot && remoteStatus.sta_ip !== laneIp) {
+        lanEnabled = usingLan = false;
+        $("lanInfo").textContent = "车端地址已改变，请刷新页面后重新开启低延迟。";
+        snapshot = remoteStatus;
+      }
+      snapshot ||= remoteStatus;
+    }
+  } catch { /* A reachable LAN sensor can still display state during relay interruptions. */ }
+  if (snapshot && snapshot.api_version !== 2) {
+    // A server restarted before the previous firmware reconnected.
+    location.reload();
+    return;
+  }
+  latest = snapshot;
+  updateView();
+  const upload = latest?.course?.[3] ?? -1;
+  if ((page === "courses" || page === "race") && (upload !== lastUpload || now - listedAt > 6000)) {
+    lastUpload = upload;
+    void listCourses();
+  }
+  const [mapId, mm, length] = latest?.position ?? [];
+  if (mapId && latest?.course?.[0] === 32 && latest.course[1] === 2 && length > 0) {
+    if (page === "race") void raceMap.load(mapId);
+    raceMap.position(mapId, mm, length);
+  } else raceMap.clearPosition();
+  setTimeout(poll, document.hidden ? 2600 : usingLan ? 230 : 370);
+}
+
+function setSlider(value) {
+  selectedSpeed = true;
+  $("raceSpeed").value = value;
+  $("racePercent").textContent = pct(value);
+  localStorage.setItem("race-speed",value);
+  if (!normalSpeedRun) return;
+  desiredSpeed = {value:Number(value),epoch:latest.epoch};
+  clearTimeout(speedTimer);
+  speedTimer = setTimeout(applySpeed,100);
+}
+async function applySpeed() {
+  if (speedBusy || !desiredSpeed) return;
+  const update = desiredSpeed;
+  desiredSpeed = null;
+  speedBusy = true;
+  try {
+    await command("speed",update.value,0,update.epoch);
+    sentSpeed = {...update,when:Date.now()};
+  }
+  catch (error) { if (movingTrack(latest)) tell(error.message,true); }
+  finally {
+    speedBusy = false;
+    if (desiredSpeed) void applySpeed();
+  }
+}
+$("raceSpeed").addEventListener("input",event => setSlider(event.target.value));
+all("[data-speed]").forEach(button => button.addEventListener("click",() => setSlider(button.dataset.speed)));
+if (localStorage.getItem("race-speed")) setSlider(localStorage.getItem("race-speed"));
+
+async function start(action, value, flags, courseId) {
+  if (!latest?.ready || changing) return;
+  const op = ++operation;
+  const epoch = latest.epoch;
+  changing = true;
+  tell("");
+  updateView();
+  try {
+    if (courseId !== undefined) await request("/api/course-select",{body:String(courseId)});
+    if (op !== operation) return;
+    await command(action,value,flags,epoch);
+    if (flags & 4) $("trace").checked = false;
+  } catch (error) { if (op === operation) tell(error.message,true); }
+  finally { if (op === operation) { changing = false; updateView(); } }
+}
+function raceStart(action) {
+  const courseId = raceSelected();
+  const trace = action === "track" && !courseId && $("trace").checked;
+  const flags = Number($("differential").checked) + 2 * Number($("ai").checked) +
+                (trace ? 4 : 0) + (courseId ? 32 : 0) + ($("tail").checked ? 64 : 0);
+  void start(action,Number($("raceSpeed").value),flags,courseId || undefined);
+}
+$("startRace").onclick = () => raceStart("race");
+$("startTrack").onclick = () => raceStart("track");
+$("startTarget").onclick = () => start("target",Number($("leftAddr").value),0);
+const setAddresses = left => {
+  $("leftAddr").value = left;
+  $("rightAddr").value = 3 - left;
+  localStorage.setItem("left-address",left);
+};
+setAddresses(Number(localStorage.getItem("left-address")) === 2 ? 2 : 1);
+$("leftAddr").onchange = () => setAddresses(Number($("leftAddr").value));
+$("rightAddr").onchange = () => setAddresses(3 - Number($("rightAddr").value));
+
+async function stopCar() {
+  const op = ++operation;
+  clearTimeout(speedTimer);
+  desiredSpeed = null;
+  changing = true;
+  tell("");
+  updateView();
+  try { await command("stop"); }
+  catch (error) { tell(error.message,true); }
+  finally { if (op === operation) { changing = false; updateView(); } }
+}
+$("stop").onclick = () => manual ? finishManual() : stopCar();
+
+function keepManual(active) {
+  if (manual !== active) return;
+  void command("keep",0,0,active.epoch).catch(() => {});
+  active.keep = setTimeout(() => keepManual(active),250);
+}
+function startManual(button) {
+  if (manual || !latest?.ready || changing) return;
+  const active = {button,epoch:latest.epoch,keep:0};
+  manual = active;
+  button.classList.add("held");
+  const duty = Number($("manualSpeed").value) * (button.id === "reverse" ? -1 : 1);
+  void command("move",duty,Number(button.dataset.motion),active.epoch)
+    .then(() => keepManual(active))
+    .catch(error => { if (manual === active) { finishManual(); tell(error.message,true); } });
+}
+function finishManual(quiet = false) {
+  if (!manual) return;
+  clearTimeout(manual.keep);
+  manual.button.classList.remove("held");
+  manual = null;
+  void request("/api/command",{body:"stop",keepalive:true}).catch(error => { if (!quiet) tell(error.message,true); });
+}
+all("[data-motion]").forEach(button => {
+  button.oncontextmenu = event => event.preventDefault();
+  button.ondragstart = event => event.preventDefault();
+  button.onpointerdown = event => {
+    if (event.button !== 0) return;
+    event.preventDefault();
+    button.setPointerCapture(event.pointerId);
+    startManual(button);
+  };
+  for (const event of ["pointerup","pointercancel","lostpointercapture"]) {
+    button.addEventListener(event,() => { if (manual?.button === button) finishManual(); });
+  }
+  button.onkeydown = event => {
+    if (event.key === " " || event.key === "Enter") {
+      event.preventDefault();
+      if (!event.repeat) startManual(button);
+    }
+  };
+  button.onkeyup = event => { if (event.key === " " || event.key === "Enter") finishManual(); };
+  button.onblur = () => { if (manual?.button === button) finishManual(); };
+});
+document.addEventListener("visibilitychange",() => { if (document.hidden && manual) finishManual(true); });
+window.addEventListener("pagehide",() => { if (manual) finishManual(true); });
+$("manualSpeed").oninput = () => $("manualPercent").textContent = pct($("manualSpeed").value);
+
+all("[data-servo]").forEach(button => button.onclick = async () => {
+  const [axis,value] = button.dataset.servo.split(",");
+  try { await command(axis,value,0); } catch (error) { tell(error.message,true); }
+});
+all("[data-fire]").forEach(button => button.onclick = async () => {
+  try { await command("ir",button.dataset.fire,0); } catch (error) { tell(error.message,true); }
+});
+
+async function listCourses(selectId) {
+  listedAt = Date.now();
+  try {
+    const list = await request("/api/courses");
+    if (JSON.stringify(list) === JSON.stringify(courses) && !selectId) return;
+    courses = list;
+    for (const [id,first] of [["raceCourse","不使用赛道"],["learnCourse","选择赛道"]]) {
+      const select = $(id);
+      const previous = id === "learnCourse" && selectId ? selectId : Number(select.value) ||
+        (id === "raceCourse" ? Number(localStorage.getItem("race-course")) : 0);
+      const options = list.filter(course => id === "learnCourse" || course.verified);
+      select.replaceChildren(new Option(first,0),...options.map(course =>
+        new Option(course.name + (course.length_mm ? " · " + (course.length_mm / 1000).toFixed(1) + " m" : ""),course.id)));
+      select.value = options.some(course => course.id === previous) ? previous : 0;
+    }
+    updateView();
+    refreshMaps(true);
+  } catch { /* The current list stays available while the server reconnects. */ }
+}
+$("raceCourse").onchange = () => { localStorage.setItem("race-course",raceSelected()); refreshMaps(); };
+$("learnCourse").onchange = () => { updateView(); refreshMaps(); };
+$("learnLap").onclick = () => {
+  const c = selectedLearn();
+  if (c && !c.verified) {
+    const verify = c.next_step === "verify";
+    void start("track",verify ? 50 : 30,verify ? 16 : 8,c.id);
+  }
+};
+$("newCourse").onsubmit = async event => {
+  event.preventDefault();
+  const inputs = ["longStraight","shortStraight","radius"].map(key => $(key).value);
+  if (inputs.some(Boolean) && !inputs.every(Boolean)) return tell("请填全三个尺寸，或全部留空。",true);
+  const submit = event.submitter;
+  submit.disabled = true;
+  try {
+    const created = await request("/api/courses",{json:true,
+      body:JSON.stringify({name:$("courseName").value,dimensions:inputs.every(Boolean) ? inputs.map(Number) : null})});
+    event.target.reset();
+    await listCourses(created.id);
+    tell("赛道已创建");
+  } catch (error) { tell(error.message,true); }
+  finally { submit.disabled = false; }
+};
+
+function canvasMap(canvas, empty, change) {
+  let id = 0, map, fetching = 0, dot, tween, anim = 0;
+  const context = canvas.getContext("2d");
+  function schedule() { if (!anim) anim = requestAnimationFrame(draw); }
+  function draw(now) {
+    anim = 0;
+    const w = canvas.clientWidth;
+    const h = canvas.clientHeight;
+    if (!w || !h) return;
+    const dpi = Math.min(2,devicePixelRatio);
+    if (canvas.width !== Math.round(w*dpi) || canvas.height !== Math.round(h*dpi)) {
+      canvas.width = Math.round(w*dpi); canvas.height = Math.round(h*dpi);
+    }
+    context.setTransform(dpi,0,0,dpi,0,0);
+    context.clearRect(0,0,w,h);
+    const pts = map?.points;
+    empty.hidden = !!pts?.length;
+    if (!pts?.length) return;
+    const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+    const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
+    const scale = Math.min((w-55)/Math.max(1,maxX-minX),(h-55)/Math.max(1,maxY-minY));
+    const point = p => [w/2 + (p[0]-(maxX+minX)/2)*scale,h/2 + (p[1]-(maxY+minY)/2)*scale];
+    context.beginPath();
+    pts.forEach((p,i) => i ? context.lineTo(...point(p)) : context.moveTo(...point(p)));
+    context.closePath();
+    context.lineJoin = "round";
+    context.strokeStyle = map.source === "draft" ? "#9ab6b5" : "#265960";
+    context.lineWidth = 15;
+    context.stroke();
+    context.strokeStyle = "#eef5ef";
+    context.lineWidth = 1.5;
+    context.setLineDash([5,5]); context.stroke(); context.setLineDash([]);
+    const [sx,sy] = point(pts[0]);
+    const [nx,ny] = point(pts[1]);
+    context.save();
+    context.translate(sx,sy);
+    context.rotate(Math.atan2(ny-sy,nx-sx));
+    context.fillStyle = "#fff";
+    context.fillRect(-2,-8,4,16);
+    context.restore();
+    if (dot !== undefined) {
+      const fraction = tween ? Math.min(1,Math.max(0,(now-tween.at)/tween.duration)) : 1;
+      if (tween) dot = tween.start + tween.delta*fraction;
+      const segments = pts.length-1;
+      const position = ((dot % 1 + 1) % 1)*segments;
+      const seg = Math.min(segments-1,Math.floor(position));
+      const ratio = position-seg;
+      const [x,y] = point(pts[seg]), [nextX,nextY] = point(pts[seg+1]);
+      context.save();
+      context.translate(x+(nextX-x)*ratio,y+(nextY-y)*ratio);
+      context.rotate(Math.atan2(nextY-y,nextX-x));
+      context.fillStyle = "#d55238";
+      context.strokeStyle = "#fff";
+      context.lineWidth = 2;
+      context.beginPath();
+      context.moveTo(10,0); context.lineTo(1,6); context.lineTo(-7,6);
+      context.lineTo(-7,-6); context.lineTo(1,-6); context.closePath();
+      context.fill(); context.stroke(); context.restore();
+      if (fraction < 1 && !document.hidden) schedule();
+    }
+  }
+  new ResizeObserver(schedule).observe(canvas);
+  return {
+    async load(course,refresh) {
+      if (course === id && !refresh) { schedule(); return; }
+      if (course !== id) { map = undefined; dot = tween = undefined; }
+      id = course;
+      const requestId = ++fetching;
+      if (id) {
+        try {
+          const result = await request("/api/course-map/" + id);
+          if (requestId !== fetching) return;
+          map = result;
+        } catch { if (requestId !== fetching) return; }
+      }
+      if (!id) map = undefined;
+      change?.(map);
+      schedule();
+    },
+    position(course,mm,length) {
+      if (id !== course || mm < 0) return;
+      const next = (mm/length)%1;
+      if (dot === undefined) dot = next;
+      const delta = ((next-dot+1.5)%1)-0.5;
+      tween = {start:dot,delta,at:performance.now(),duration:usingLan ? 200 : 320};
+      schedule();
+    },
+    clearPosition() {
+      if (dot !== undefined) { dot = tween = undefined; schedule(); }
+    }
+  };
+}
+const raceMap = canvasMap($("raceMap"),$("raceEmpty"));
+const courseMap = canvasMap($("courseMap"),$("courseEmpty"),map => {
+  $("mapSource").textContent = ({draft:"尺寸草图",observed:"实测待验证",verified:"实测已验证"})[map?.source] ?? "";
+});
+function refreshMaps(refresh = false) {
+  if (page === "race") void raceMap.load(latest?.position?.[0] && latest.course?.[0] === 32 ?
+    latest.position[0] : raceSelected(),refresh);
+  if (page === "courses") void courseMap.load(Number($("learnCourse").value),refresh);
+}
+
+$("lan").onclick = () => {
+  lanEnabled = !lanEnabled && !!latest?.sta_ip;
+  laneIp = lanEnabled ? latest.sta_ip : "";
+  if (!lanEnabled) usingLan = false;
+  $("lanInfo").textContent = lanEnabled ? "正在检查局域网，请允许浏览器访问本地网络。" : "正在通过服务器接收车况。";
+  updateView();
+};
+$("downloadTrace").onclick = async () => {
+  if (!usingLan) return;
+  const address = "http://" + laneIp;
+  const options = {cache:"no-store",credentials:"omit",targetAddressSpace:"local",signal:AbortSignal.timeout(4500)};
+  try {
+    const catalog = await fetch(address + "/api/trace-ready",options);
+    if (!catalog.ok) throw new Error("无法读取车端录制记录。");
+    const run = (await catalog.json()).runs[0];
+    if (!run) throw new Error("请先录制一趟练习巡线。");
+    const response = await fetch(address + "/api/trace-" + (run.ai ? "ai" : "classic") + "?epoch=" + run.epoch,options);
+    if (!response.ok) throw new Error("录制已更新，请重试。");
+    const url = URL.createObjectURL(await response.blob());
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `trail-${run.ai ? "ai" : "classic"}-${run.speed}-${run.epoch}.tcr`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url),1000);
+  } catch (error) { tell(error.message,true); }
+};
+const groupNames = {race:"比赛配置",line:"光学与横杠",lap:"终点与里程",patch:"补丁和云台",
+  speed:"任务二行驶",servo:"舵机脉宽",wheels:"电机和编码器",test_line:"黑线识别",
+  test_speed:"巡线速度",test_steer:"巡线转向",test_preview:"预转向"};
+const booleanParams = {dark_high:["低电平","高电平"],reverse_sensors:["正常","反向"],
+  lap_source:["识别白线","按里程"],launch_on_white:["关闭","开启"]};
+for (let i=1;i<=8;i++) {
+  const cell = document.createElement("span");
+  cell.className = "sensor";
+  cell.textContent = i;
+  $("sensors").append(cell);
+}
+$("loadConfig").onclick = async () => {
+  $("loadConfig").disabled = true;
+  try {
+    const config = await request("/api/config");
+    revision = config.revision;
+    const groups = {};
+    $("fields").replaceChildren();
+    for (const field of config.params) {
+      if (field.key === "steer_center_us") continue;
+      if (!Object.hasOwn(groups,field.group)) {
+        const detail = document.createElement("details");
+        detail.className = "param-group";
+        const heading = document.createElement("summary");
+        heading.textContent = groupNames[field.group] ?? field.group;
+        const grid = document.createElement("div");
+        grid.className = "form-grid";
+        detail.append(heading,grid);
+        $("fields").append(detail);
+        groups[field.group] = grid;
+      }
+      const label = document.createElement("label");
+      label.className = "field";
+      label.append(field.label + (field.unit ? " · " + field.unit : ""));
+      const choices = booleanParams[field.key];
+      const input = document.createElement(choices ? "select" : "input");
+      if (choices) input.replaceChildren(...choices.map((name,i) => new Option(name,i)));
+      else Object.assign(input,{type:"number",min:field.min,max:field.max,required:true,inputMode:"numeric"});
+      input.name = field.key;
+      input.value = field.value;
+      input.dataset.saved = input.value;
+      label.append(input);
+      groups[field.group].append(label);
+    }
+    $("configForm").hidden = false;
+    tell("");
+  } catch (error) { tell(error.message,true); }
+  finally { $("loadConfig").disabled = false; }
+};
+$("configForm").onsubmit = async event => {
+  event.preventDefault();
+  const edited = all("#fields input, #fields select").filter(input => input.value !== input.dataset.saved);
+  if (!edited.length) return tell("参数没有修改。");
+  $("save").disabled = true;
+  try {
+    const body = "revision=" + revision + "&" + edited.map(input => input.name + "=" + input.value).join("&");
+    await request("/api/config",{body});
+    await $("loadConfig").onclick();
+    tell("车辆参数已保存");
+  } catch (error) { tell(error.message,true); }
+  finally { updateView(); }
+};
+go(buttons.some(button => button.dataset.page === location.hash.slice(1)) ? location.hash.slice(1) : "race");
+void poll();
+</script>
+</html>
