@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小车测试台</title>
+<style>
+:root {
+  color-scheme: light; font: 16px/1.55 "Instrument Sans", system-ui, "Microsoft YaHei", sans-serif;
+  --ink: #152c26; --muted: #526861; --paper: #f1f5f0; --surface: #fff;
+  --line: #d6e2da; --green: #135b46; --mint: #d9f4e7; --red: #9e252a; --rose: #fcebed;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+main { max-width: 940px; margin: 0 auto; padding: 26px clamp(14px, 4vw, 40px) 36px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 0 0 16px; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(1.65rem, 5vw, 2.15rem); letter-spacing: -.035em; }
+h2 { font-size: 1.05rem; }
+#link { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; color: var(--muted); font-size: .84rem; }
+#link::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #a06522; }
+#link[data-online="true"]::before { background: #208657; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); align-items: start; gap: 14px; }
+.panel { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+.state { background: var(--mint); padding: 12px 14px; border-radius: 11px; margin-bottom: 14px; min-height: 72px; }
+.state[data-alert="true"] { background: var(--rose); }
+#state { font-weight: 750; }
+#notice, .hint { color: var(--muted); font-size: .85rem; }
+.actions, .drive, .servo, .settings { display: grid; gap: 8px; }
+.actions { grid-template-columns: 1.4fr 1fr; margin-bottom: 12px; }
+.drive, .servo { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.settings { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 10px 0; }
+button { border: 1px solid var(--line); background: #f5f8f4; color: var(--ink); border-radius: 9px;
+         min-width: 0; min-height: 44px; padding: 7px 6px; font: inherit; font-weight: 670; cursor: pointer; }
+button:active, button[data-held="true"] { background: var(--mint); }
+button:disabled { opacity: .46; cursor: default; }
+button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid #278d6a; outline-offset: 2px; }
+.primary, .primary:active { background: var(--green); color: white; border-color: var(--green); }
+.stop, .stop:active { background: var(--red); color: white; border-color: var(--red); }
+.drive button { min-height: 57px; touch-action: none; user-select: none; -webkit-user-select: none; font-size: .84rem; }
+.drive span { display: block; font-size: 1.11rem; line-height: 1; }
+.speed { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; font-size: .88rem; margin-top: 13px; }
+input[type=range] { width: 100%; accent-color: var(--green); margin: 4px 0 10px; min-height: 24px; }
+.track { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(8, minmax(0,1fr)); gap: 4px; margin: 10px 0 3px; }
+.track li { text-align: center; min-width: 0; border: 1px solid var(--line); border-radius: 6px; background: #f2f7f3; padding: 3px 0; font-size: .78rem; }
+.track li[data-on="true"] { background: #e9efea; border-color: #768a80; font-weight: 750; }
+.track li[data-line="true"] { background: var(--green); border-color: var(--green); color: white; }
+dl { margin: 10px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+dl div { border-top: 1px solid var(--line); padding: 6px 0 3px; min-width: 0; }
+dt { font-size: .8rem; color: var(--muted); }
+dd { margin: 0; font-size: .98rem; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+details { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
+summary { font-weight: 710; cursor: pointer; }
+fieldset { border: 0; margin: 10px 0 0; padding: 0; }
+legend { font-size: .85rem; color: var(--muted); padding: 0 0 3px; }
+.settings label { display: flex; flex-direction: column; min-width: 0; font-size: .82rem; }
+.settings input, .settings select { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 6px; min-height: 38px; background: white; color: var(--ink); font: inherit; padding: 3px; }
+#message { margin-top: 8px; overflow-wrap: anywhere; }
+#settings fieldset { border-top: 1px solid var(--line); margin-top: 12px; }
+#settings legend { font-weight: 700; padding-right: 8px; color: var(--ink); }
+#settings p { margin: 4px 0 0; }
+.text-button { margin-top: 9px; padding: 3px 10px; min-height: 38px; font-size: .87rem; }
+@media (max-width: 680px) { main { padding-top: 14px; } .layout { grid-template-columns: 1fr; gap: 10px; } header { margin-bottom: 10px; } }
+</style>
+</head>
+<body>
+<main>
+<header><h1>小车测试台</h1><span id="link" data-online="false">连接中</span></header>
+<div class="layout">
+  <section class="panel" aria-label="遥控小车">
+    <div class="state" id="stateBox" data-alert="false" role="status">
+      <div id="state">等待小车</div><p id="notice">正在读取车端状态</p>
+    </div>
+    <div class="actions">
+      <button class="primary" id="trackButton" disabled>开始巡线</button>
+      <button class="stop" id="stopButton">停车</button>
+    </div>
+    <div id="trackThrottle" hidden>
+      <div class="speed">
+        <label for="trackSpeed">巡线速度上限</label><output for="trackSpeed" id="trackSpeedValue">22%</output>
+      </div>
+      <input type="range" id="trackSpeed" min="0" max="100" value="22" step="1" aria-describedby="trackSpeedHint">
+      <p class="hint" id="trackSpeedHint">直道 PWM 上限。调到 0% 停车。</p>
+      <p class="hint" id="trackController" hidden><label><input type="checkbox" id="trackAI"> AI 高速识线辅助</label></p>
+      <p class="hint" id="trackMode"><label><input type="checkbox" id="trackDifferential"> <span id="diffLabel">差速巡线（可设直道预减速里程）</span></label></p>
+    </div>
+    <details id="driftMode" hidden>
+      <summary>赛道漂移</summary>
+      <p class="hint">从发车位对准第一段直道。按八段预设里程跑一圈，识线时修正，完成后停车。</p>
+      <button type="button" class="primary" id="driftButton" disabled>开始漂移</button>
+      <p class="hint" id="driftProgress"></p>
+      <p class="hint" id="driftWheelSpeed"></p>
+    </details>
+    <div class="speed">
+      <label for="speed">手动基础油门</label><output for="speed" id="speedValue">22%</output>
+    </div>
+    <input type="range" id="speed" min="12" max="38" value="22" step="1">
+    <div class="drive" aria-label="按住方向行驶">
+      <button data-drive="1" data-turn="-1" disabled><span aria-hidden="true">↖</span>左前</button>
+      <button data-drive="1" data-turn="0" disabled><span aria-hidden="true">↑</span>前进</button>
+      <button data-drive="1" data-turn="1" disabled><span aria-hidden="true">↗</span>右前</button>
+      <button data-drive="-1" data-turn="-1" disabled><span aria-hidden="true">↙</span>左转倒车</button>
+      <button data-drive="-1" data-turn="0" disabled><span aria-hidden="true">↓</span>倒车</button>
+      <button data-drive="-1" data-turn="1" disabled><span aria-hidden="true">↘</span>右转倒车</button>
+    </div>
+    <p class="hint" style="margin-top:8px">方向键按住行驶，松手停车。巡线从任意探头看到的黑线开始。</p>
+    <button id="openTuning" class="text-button" type="button">巡线调参</button>
+    <p class="hint" id="message" role="status"></p>
+    <p class="hint" id="launchCheck"></p>
+  </section>
+  <section class="panel" aria-labelledby="readings">
+    <h2 id="readings">外设读数</h2>
+    <p class="hint" id="stationIp"></p>
+    <ol class="track" id="gray" aria-label="从车头左至右的八路灰度"></ol>
+    <p class="hint">左 → 右 · 描边表示检测到黑色，绿底表示选中的线</p>
+    <dl>
+      <div><dt>左轮编码器</dt><dd id="leftTicks">—</dd></div>
+      <div><dt>右轮编码器</dt><dd id="rightTicks">—</dd></div>
+      <div><dt>左 / 右轮占空比</dt><dd id="motorDuty">—</dd></div>
+      <div><dt>灰度原始位</dt><dd id="raw">—</dd></div>
+      <div><dt>识别线宽</dt><dd id="lineWidth">—</dd></div>
+      <div><dt>黑线偏差 / 转向</dt><dd id="lineEstimate">—</dd></div>
+      <div><dt>转向 / 云台设定</dt><dd id="servoReadout">—</dd></div>
+      <div><dt>GPIO41 / 42 实测</dt><dd id="servoMeasured">—</dd></div>
+      <div><dt>红外回包</dt><dd id="irReadout">—</dd></div>
+    </dl>
+    <details>
+      <summary>舵机与红外测试</summary>
+      <fieldset><legend>前轮转向</legend><div class="servo">
+        <button data-test="steer" data-value="-1" disabled>左</button>
+        <button data-test="steer" data-value="0" disabled>中</button>
+        <button data-test="steer" data-value="1" disabled>右</button>
+      </div></fieldset>
+      <fieldset><legend>红外云台</legend><div class="servo">
+        <button data-test="pan" data-value="-1" disabled>左</button>
+        <button data-test="pan" data-value="0" disabled>中</button>
+        <button data-test="pan" data-value="1" disabled>右</button>
+      </div></fieldset>
+      <fieldset><legend>红外串口</legend><div class="servo">
+        <button data-test="ir" data-value="1" disabled>发送 01</button>
+        <button data-test="ir" data-value="2" disabled>发送 02</button>
+      </div></fieldset>
+    </details>
+    <details>
+      <summary>诊断日志</summary>
+      <p class="hint" id="pwmCheck"></p>
+      <a href="api/log" download="trail-car-log.ndjson">下载最近车端日志</a>
+      <div id="traceDownloads" hidden>
+        <p class="hint">停车后可下载该模式最近一次的记录。单次最多采集约 120 秒。</p>
+        <p><a href="api/trace-classic" download="trail-car-classic.tcr">下载纯算法记录</a> · <a href="api/trace-ai" download="trail-car-ai.tcr">下载 AI 记录</a></p>
+      </div>
+    </details>
+    <details id="adjust">
+      <summary>巡线参数与舵机校准</summary>
+      <form id="configForm">
+        <p class="hint" id="paramsStatus">停车后保存，下一次巡线生效。</p>
+        <div id="settings"></div>
+        <button type="submit" id="save" disabled>保存参数</button>
+      </form>
+    </details>
+  </section>
+</div>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const keys = Array.from(document.querySelectorAll('[data-drive]'));
+const tests = Array.from(document.querySelectorAll('[data-test]'));
+const outputs = Array.from({length: 8}, (_, i) => {
+  const bit = document.createElement('li');
+  bit.textContent = i + 1;
+  el('gray').append(bit);
+  return bit;
+});
+const modes = {startup:'等待小车', idle:'已停车', manual:'手动行驶', track:'正在巡线', seeking:'暂时丢线', recovering:'快速找线', drift:'赛道漂移', braking:'正在制动', preview:'舵机对位', fault:'驱动故障'};
+const reasons = {waiting:'正在读取车端状态', stopped:'收到停车指令', boot_stop:'通过板载 BOOT 停车', line_start:'请让任意探头看到黑线，再点开始巡线',
+  line_lost:'连续 5 秒未重新识别黑线，小车已停车', link_timeout:'手机连接超时，小车已停车', motor_fault:'电机驱动输出已锁止，请检查后复位',
+  drift_done:'已完成预设赛道，停车', drift_encoder:'编码器读数异常，已停车',
+  drift_stall:'编码器里程未持续增加，已停车', drift_timeout:'超过单圈 60 秒，已停车',
+  servo_fault:'舵机 PWM 输出失败', encoder_io:'编码器读取失败', control_late:'控制循环超时，小车已停车',
+  ir_sent:'红外串口已发送，回包会显示在外设读数中', ir_error:'红外串口发送失败', preview_done:'舵机已回中'};
+const modeHints = {manual:'松开方向键即停车', track:'点击停车结束本次测试', seeking:'已制动，正在重新检测黑线', recovering:'沿最近的扫线方向找线，连续 5 秒未恢复则停车', drift:'按设定里程行驶，检测到黑线时修正方向', braking:'请等待车辆停稳', preview:'对位保持 5 秒，可继续点左、中、右'};
+const alerts = new Set(['line_lost','link_timeout','motor_fault','servo_fault','control_late','line_start','encoder_io','ir_error','drift_encoder','drift_stall','drift_timeout']);
+let missedStatus = 0;
+let latest, connected = false, operation, stopping = false, polling = false;
+let revision, saving = false, loadingSettings = false;
+let trackSpeedPicked = false;
+const trackSpeedInput = el('trackSpeed');
+const trackSpeedValue = el('trackSpeedValue');
+const trackDifferential = el('trackDifferential');
+const trackAI = el('trackAI');
+const viaDomain = location.pathname.startsWith('/trail-car/');
+const postHeaders = {'X-Car-Config':'1','Content-Type':'application/x-www-form-urlencoded'};
+
+async function request(path, {method='GET', body, timeout=850, keepalive=false}={}) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeout);
+  try {
+    const reply = await fetch(viaDomain ? '/trail-car' + path : path, {method, body, headers: body ? postHeaders : {},
+      signal:controller.signal, cache:'no-store', keepalive});
+    if (!reply.ok) {
+      const error = new Error(await reply.text());
+      error.status = reply.status;
+      throw error;
+    }
+    return path === '/api/status' || (path === '/api/config' && method === 'GET') ? await reply.json() : await reply.text();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+function command(name, epoch, value=0, direction=0) {
+  const body = name === 'stop' ? name : [name, epoch, value, direction].join(',');
+  return request('/api/command', {method:'POST', body, timeout:viaDomain ? (name === 'keep' ? 1100 : 4600) : name === 'keep' ? 520 : 650, keepalive:name === 'stop'});
+}
+function refreshControls() {
+  const ready = connected && latest?.ready && !operation && !stopping && !saving;
+  const tracking = operation?.mode === 'track';
+  const liveSpeed = Number.isInteger(latest?.track_speed) && latest.track_speed > 0;
+  el('trackThrottle').hidden = !liveSpeed;
+  trackSpeedInput.disabled = !liveSpeed || (!ready && !tracking);
+  el('trackMode').hidden = typeof latest?.track_differential !== 'boolean';
+  trackDifferential.disabled = trackSpeedInput.disabled;
+  const aiAvailable = typeof latest?.track_ai === 'boolean';
+  el('trackController').hidden = !aiAvailable;
+  trackAI.disabled = !ready || !aiAvailable;
+  el('traceDownloads').hidden = !aiAvailable || viaDomain;
+  el('trackButton').disabled = !tracking && (!ready || (liveSpeed && Number(trackSpeedInput.value) === 0));
+  el('trackButton').textContent = tracking ? '停止巡线' : '开始巡线';
+  const drifting = operation?.mode === 'drift';
+  el('driftMode').hidden = !Array.isArray(latest?.drift);
+  el('driftButton').disabled = !drifting && !ready;
+  el('driftButton').textContent = drifting ? '停止漂移' : '开始漂移';
+  for (const key of keys) key.disabled = !ready && operation?.key !== key;
+  for (const key of tests) {
+    key.disabled = key.dataset.test === 'ir' ? !ready :
+      !(connected && latest?.can_preview && !operation && !stopping && !saving);
+  }
+  el('speed').disabled = !!operation;
+  el('save').disabled = !ready || revision === undefined;
+}
+function updateView() {
+  el('link').dataset.online = connected;
+  el('link').textContent = connected ? '已连接' : '未连接';
+  if (!connected || !latest) {
+    el('state').textContent = '等待小车';
+    el('driftProgress').textContent = '';
+    el('driftWheelSpeed').textContent = '';
+    el('notice').textContent = viaDomain ? '域名已打开，正在等待小车连上 OPPO' : '请确认手机与小车在同一 Wi-Fi';
+  } else {
+    const s = latest;
+    const title = modes[s.state] ?? s.state;
+    const blocked = s.state === 'idle' && alerts.has(s.notice);
+    const activeTrack = ['track','recovering','seeking'].includes(s.state);
+    const shown = blocked ? '巡线或遥控已停止' : activeTrack && s.track_ai ? title + ' · AI 识线' : title;
+    if (el('state').textContent !== shown) el('state').textContent = shown;
+    const [segment, mm, phase, leftSpeed, rightSpeed, encoders] = s.drift ?? [];
+    const phaseLabel = ['直道', '入弯甩尾', '反打', '回正'][phase] ?? (segment % 2 ? '直道' : '弯道');
+    el('driftProgress').textContent = segment ?
+      `第 ${segment} / 8 段 · ${phaseLabel} · 剩 ${Math.round(mm / 10)} cm` : '';
+    const odometry = ['按预设时间估算', '左轮里程', '右轮里程', '双轮里程'][encoders];
+    el('driftWheelSpeed').textContent = segment && Number.isFinite(leftSpeed) ?
+      `${odometry ?? '编码器'} · 左右轮速 ${leftSpeed} / ${rightSpeed} mm/s` : '';
+    const detail = reasons[s.notice] ?? modeHints[s.state] ?? '可手动遥控或开始巡线';
+    if (el('notice').textContent !== detail) el('notice').textContent = detail;
+    el('stateBox').dataset.alert = alerts.has(s.notice);
+    el('launchCheck').textContent = s.ready ?
+      (s.launch_ready ? '巡线就绪 · 起步会按当前线位修正' : '巡线准备 · 暂时未识线，启动后会原地等待') : '';
+    el('stationIp').textContent = s.sta_ip ? 'OPPO 地址 ' + s.sta_ip : 'OPPO 尚未分配地址';
+    el('pwmCheck').textContent = s.servo_pwm_ok ?
+      'GPIO41 / 42 实测来自 ESP32 引脚。若读数随按键变化而舵机不动，请检查插头信号线与共地。' :
+      '舵机 PWM 尚未确认。查看最近车端日志。';
+    for (const [i, cell] of outputs.entries()) {
+      const bit = 1 << i;
+      const black = (s.track & bit) !== 0;
+      const chosen = (s.line_mask & bit) !== 0;
+      cell.dataset.on = black;
+      cell.dataset.line = chosen;
+      cell.setAttribute('aria-label', '通道 ' + (i + 1) + (chosen ? ' 选中' : black ? ' 黑' : ' 白'));
+    }
+    el('leftTicks').textContent = s.ticks[0];
+    el('rightTicks').textContent = s.ticks[1];
+    el('motorDuty').textContent = s.duty.map(n => n.toFixed(0) + '%').join(' / ');
+    el('servoReadout').textContent = s.steer + ' / ' + s.pan + ' µs';
+    el('servoMeasured').textContent = s.servo_read ?
+      s.servo_read.map((us, i) => us && s.servo_period[i] ?
+        us + ' µs · ' + (1e6 / s.servo_period[i]).toFixed(0) + ' Hz' : '未测到').join(' / ') : '—';
+    el('raw').textContent = outputs.map((_, i) => (s.raw >> i) & 1).join('');
+    el('lineWidth').textContent = s.line_width ? s.line_width + ' 路' : '未识别';
+    const offset = s.line_width ? (s.line_offset > 0 ? '+' : '') + s.line_offset.toFixed(2) + ' 格' : '—';
+    el('lineEstimate').textContent = offset + ' / ' + s.steer_pct + '%';
+    el('irReadout').textContent = s.ir_rx || (s.ir_addr ? '已发 ' + String(s.ir_addr).padStart(2, '0') : '—');
+  }
+  refreshControls();
+}
+function clearOperation() {
+  if (operation?.key) operation.key.dataset.held = 'false';
+  operation = undefined;
+}
+async function stop({quiet=false}={}) {
+  clearOperation();
+  if (stopping) return;
+  stopping = true;
+  if (latest) latest.ready = false;
+  refreshControls();
+  try {
+    await command('stop');
+  } catch {
+    if (!quiet) el('message').textContent = '停车请求未收到回应，车端将按连接超时停车。';
+  } finally {
+    stopping = false;
+    void poll();
+  }
+}
+async function poll() {
+  if (polling || document.hidden) return;
+  polling = true;
+  try {
+    latest = await request('/api/status', {timeout:viaDomain ? 6500 : 600});
+    if (!trackSpeedPicked && latest.ready && Number.isInteger(latest.track_speed) && latest.track_speed > 0) {
+      trackSpeedInput.value = latest.track_speed;
+      trackSpeedValue.textContent = trackSpeedInput.value + '%';
+    }
+    missedStatus = 0;
+    connected = true;
+    if (operation && latest.epoch !== operation.epoch) clearOperation();
+  } catch {
+    if (++missedStatus >= 2) connected = false;
+  } finally {
+    polling = false;
+    updateView();
+  }
+}
+async function begin(mode, value, direction, key, pointer) {
+  if (!connected || !latest?.ready || operation || stopping || saving) return;
+  const pending = {mode, epoch:latest.epoch, key, pointer, waiting:true, keeping:false};
+  operation = pending;
+  if (key) key.dataset.held = 'true';
+  el('message').textContent = '';
+  refreshControls();
+  try {
+    await command(mode, pending.epoch, value, direction);
+    pending.waiting = false;
+    void keepDriving();
+  } catch (err) {
+    if (operation !== pending) return;
+    el('message').textContent = err.name === 'AbortError' ? '小车未及时响应' : err.message;
+    clearOperation();
+    void poll();
+  }
+}
+async function keepDriving() {
+  const active = operation;
+  if (!active || (active.waiting && !viaDomain) || active.keeping || document.hidden) return;
+  active.keeping = true;
+  try {
+    const speed = active.mode === 'track' && !el('trackThrottle').hidden ? Number(trackSpeedInput.value) : 0;
+    await command('keep', active.epoch, speed, speed && trackDifferential.checked ? 1 : 0);
+  } catch (err) {
+    if (operation === active && err.status === 409 && !active.waiting) {
+      clearOperation();
+      void poll();
+    }
+  } finally {
+    active.keeping = false;
+  }
+}
+for (const key of keys) {
+  const start = pointer => begin('move', Number(key.dataset.drive) * Number(el('speed').value),
+                                 Number(key.dataset.turn), key, pointer);
+  key.addEventListener('pointerdown', event => {
+    if (event.button !== 0 || operation || key.disabled) return;
+    event.preventDefault();
+    key.setPointerCapture(event.pointerId);
+    void start(event.pointerId);
+  });
+  for (const eventName of ['pointerup', 'pointercancel', 'lostpointercapture']) {
+    key.addEventListener(eventName, event => {
+      if (operation?.key === key && operation.pointer === event.pointerId) void stop();
+    });
+  }
+  key.addEventListener('contextmenu', event => event.preventDefault());
+  key.addEventListener('keydown', event => {
+    if ([' ', 'Enter'].includes(event.key)) {
+      event.preventDefault();
+      if (!event.repeat) void start('keyboard');
+    }
+  });
+  window.addEventListener('keyup', event => {
+    if (operation?.key === key && operation.pointer === 'keyboard' && [' ', 'Enter'].includes(event.key)) void stop();
+  });
+}
+el('trackButton').addEventListener('click', () => {
+  if (operation?.mode === 'track') void stop();
+  else if (el('trackThrottle').hidden) void begin('track', 0, 0);
+  else if (Number(trackSpeedInput.value) > 0) {
+    const flags = (trackDifferential.checked ? 1 : 0) | (trackAI.checked && !el('trackController').hidden ? 2 : 0);
+    void begin('track', Number(trackSpeedInput.value), flags);
+  }
+});
+el('driftButton').addEventListener('click', () => {
+  if (operation?.mode === 'drift') void stop();
+  else void begin('drift', 0, 0);
+});
+trackDifferential.addEventListener('change', () => { if (operation?.mode === 'track') void keepDriving(); });
+trackSpeedInput.addEventListener('input', () => {
+  trackSpeedPicked = true;
+  trackSpeedValue.textContent = trackSpeedInput.value + '%';
+  if (operation?.mode === 'track') {
+    if (Number(trackSpeedInput.value) === 0) void stop();
+    else void keepDriving();
+  }
+  refreshControls();
+});
+el('stopButton').addEventListener('click', () => { el('message').textContent = ''; void stop(); });
+el('speed').addEventListener('input', event => { el('speedValue').textContent = event.target.value + '%'; });
+for (const key of tests) {
+  key.addEventListener('click', async () => {
+    const allowed = key.dataset.test === 'ir' ? latest?.ready : latest?.can_preview;
+    if (!allowed || operation || stopping || saving) return;
+    const epoch = latest.epoch;
+    latest.ready = false;
+    el('message').textContent = '';
+    refreshControls();
+    try {
+      await command(key.dataset.test, epoch, Number(key.dataset.value));
+      el('message').textContent = key.dataset.test === 'ir' ? '红外命令已收到' : '舵机命令已收到，查看下方 PWM 脉宽读数';
+    } catch (err) {
+      el('message').textContent = err.message;
+    }
+    void poll();
+  });
+}
+function backgroundStop() { if (operation) void stop({quiet:true}); }
+document.addEventListener('visibilitychange', () => document.hidden ? backgroundStop() : void poll());
+window.addEventListener('pagehide', backgroundStop);
+
+const tuningGroups = [
+  ['线宽与丢线', '在直道上看上方读数，按黑线通常覆盖的探头数设置。细线常在 1、2 路间切换，可选「细线」。',
+    p => p.group === 'test_line' || ['dark_high','reverse_sensors'].includes(p.key)],
+  ['油门与缓加速', '自动模式按偏差持续时间逐级降速。两种模式丢线时缓降到设定油门的 65%，确认回线稳定后加速。差速巡线保留外轮油门，高速弯按轮速增强内外轮差速。预减速里程设为 0 cm 即关闭里程预减速。加速和减速均以 PWM 百分点/秒设置。',
+    p => p.group === 'test_speed' || p.key === 'wheel_mix_pct'],
+  ['巡线转向', '常规舵量用于直线和缓弯。黑线接近最外侧探头时逐步进入急弯舵量，100% 对应各自校准的左、右端点。',
+    p => p.group === 'test_steer' || ['steer_kp_milli','steer_kd_ms'].includes(p.key)],
+  ['舵机角度', '停车校准。前轮中位取左右端点的平均值。调好后点「左」「中」「右」检查机构行程。',
+    p => p.group === 'servo'],
+  ['漂移赛道', '从发车位起，按顺序填写直道长度和弯道半径。弯道按 90° 计算。', p => p.group === 'drift'],
+  ['电机与编码器', '里程按 66 mm 轮径和每轮约 1,570 个脉冲初校。前进时两个计数应增加，实车可用已知距离校准左右每米计数。', p => p.group === 'wheels']
+];
+const labels = {wheel_mix_pct:'基础差速内轮最大降幅', steer_kp_milli:'纠偏力度 P × 1000',
+  steer_kd_ms:'转向阻尼 D', dark_high:'黑线输出电平', reverse_sensors:'反转灰度左右顺序', swap_motors:'交换左右轮',
+  left_motor_rev:'左轮电机反向', right_motor_rev:'右轮电机反向', left_encoder_rev:'左编码器反向', right_encoder_rev:'右编码器反向'};
+async function loadSettings() {
+  if (loadingSettings) return;
+  loadingSettings = true;
+  try {
+    const config = await request('/api/config', {timeout:viaDomain ? 4800 : 850});
+    revision = config.revision;
+    const makeControl = param => {
+      const label = document.createElement('label');
+      const name = labels[param.key] ?? param.label;
+      label.textContent = name + (param.unit ? ' (' + param.unit + ')' : '');
+      const widths = param.key === 'track_width_channels';
+      const binary = param.min === 0 && param.max === 1;
+      const input = document.createElement(widths || binary ? 'select' : 'input');
+      if (widths) {
+        for (let width = param.min; width <= param.max; width++) {
+          input.add(new Option(width === 1 ? '细线（1–2 路交替）' : width + ' 路', width));
+        }
+      } else if (binary) {
+        const items = param.key === 'dark_high' ? ['低电平', '高电平'] :
+          param.key === 'drift_right' ? ['四个左弯', '四个右弯'] : ['关', '开'];
+        input.append(...items.map((text, i) => new Option(text, i)));
+      } else {
+        input.type = 'number';
+        input.min = param.min; input.max = param.max;
+        input.step = 1; input.required = true;
+        if (param.group === 'servo') {
+          const range = document.createElement('small');
+          range.textContent = '允许 ' + param.min + '–' + param.max + ' µs';
+          input.setAttribute('aria-describedby', range.id = param.key + 'Range');
+          input.addEventListener('invalid', () => {
+            el('paramsStatus').textContent = name + '允许 ' + param.min + '–' + param.max + ' µs，请检查输入。';
+          });
+          label.append(input, range);
+        }
+      }
+      input.name = param.key; input.value = param.value;
+      if (!input.parentNode) label.append(input);
+      if (param.key === 'steer_center_us' && param.min === 0) {
+        input.readOnly = true;
+        input.removeAttribute('aria-describedby');
+        label.querySelector('small')?.remove();
+      }
+      return label;
+    };
+    const sections = tuningGroups.map(([title, hint, filter]) => {
+      const section = document.createElement('fieldset');
+      const legend = document.createElement('legend');
+      const grid = document.createElement('div');
+      grid.className = 'settings';
+      legend.textContent = title;
+      section.append(legend);
+      if (hint) {
+        const text = document.createElement('p');
+        text.className = 'hint';
+        text.textContent = hint;
+        section.append(text);
+      }
+      grid.append(...config.params.filter(filter).map(makeControl));
+      section.append(grid);
+      return section;
+    });
+    el('settings').replaceChildren(...sections);
+    const {steer_left_us: left, steer_right_us: right, steer_center_us: center} = el('configForm').elements;
+    if (center?.readOnly && left && right) {
+      const updateCenter = () => {
+        center.value = Number.isFinite(left.valueAsNumber + right.valueAsNumber) ?
+          Math.round((left.valueAsNumber + right.valueAsNumber) / 2) : '';
+      };
+      left.addEventListener('input', updateCenter);
+      right.addEventListener('input', updateCenter);
+      updateCenter();
+    }
+  } catch (err) {
+    el('message').textContent = '读取校准参数失败，请重开校准菜单。';
+  } finally {
+    loadingSettings = false;
+    refreshControls();
+  }
+}
+el('openTuning').addEventListener('click', () => {
+  el('adjust').open = true;
+  el('adjust').scrollIntoView({block:'start'});
+  el('adjust').querySelector('summary').focus({preventScroll:true});
+});
+el('adjust').addEventListener('toggle', () => {
+  if (el('adjust').open && revision === undefined) void loadSettings();
+});
+el('configForm').addEventListener('submit', async event => {
+  event.preventDefault();
+  if (el('save').disabled) return;
+  const fields = new URLSearchParams(new FormData(event.target));
+  if (event.target.elements.steer_center_us?.readOnly) {
+    fields.delete('steer_center_us');
+  }
+  fields.append('revision', revision);
+  saving = true;
+  refreshControls();
+  try {
+    el('paramsStatus').textContent = await request('/api/config', {method:'POST', body:fields.toString(), timeout:viaDomain ? 4800 : 850});
+    revision++;
+  } catch (err) {
+    el('paramsStatus').textContent = err.message;
+  } finally {
+    saving = false;
+    refreshControls();
+  }
+});
+void poll();
+setInterval(poll, 330);
+setInterval(keepDriving, 150);
+</script>
+</body>
+</html>
