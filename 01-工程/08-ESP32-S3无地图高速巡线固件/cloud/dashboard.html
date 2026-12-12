@@ -1,0 +1,1808 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6faff">
+<meta name="trail-lan-address" content="">
+<title>靶道巡礼 · 小车控制台</title>
+<style>
+
+:root {
+  color-scheme:light;
+  --ink:#112344;--blue:#205cf5;--soft:#edf4ff;--muted:#61718e;--line:#e1eaf6;
+  --green:#008866;--mint:#09c69a;--red:#e73349;
+  --gap:20px;--pad:24px;--max:1264px;
+  --num:"Bahnschrift","Arial",sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html{min-height:100%;scroll-padding:106px 0 90px}
+body{margin:0;color:var(--ink);font:500 15px/1.5 "Segoe UI","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif;background:#f2f7ff}
+body:before,body:after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none}
+body:before{background:radial-gradient(ellipse at 105% 70%,#c9ffef 0,transparent 42%),radial-gradient(ellipse at -5% 3%,#cde5ff,transparent 43%),linear-gradient(127deg,#e2edff,#f6faff 46%,#e4eeff)}
+body:after{background:repeating-radial-gradient(ellipse 86% 76% at -5% 136%,transparent 0 12px,#78aafa38 13px,transparent 14px 19px);mask-image:linear-gradient(38deg,black,transparent 48%);z-index:-1}
+h1,h2,h3,p,dl,dd,ol,ul{margin:0}
+h1{font-size:30px;letter-spacing:-1px;font-weight:800}
+h2,h2 label,.row,.title,.actions,.brand,button,nav,.header,.top-actions,.link-status,.map-tools,.check,.check span,.race-metrics,.race-metrics div,.race-metrics dt,.inline-link,.feed{display:flex;align-items:center;gap:9px}
+h2,h2 label{font-size:18px;line-height:1.45;font-weight:700}
+h3{font-size:14px;color:var(--muted);margin:22px 0 10px}
+svg{display:block;flex:none;pointer-events:none}
+.icon{width:1.35em;height:1.35em;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linejoin:round;stroke-linecap:round}
+h2 .icon,.check .icon{color:var(--blue);width:22px;height:22px}
+a{text-decoration:none;color:inherit}
+input,select,button{font:inherit;color:inherit;max-width:100%;min-width:0}
+button,summary,nav,.brand,.check,.pad,.inline-link,.hero,.map-body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+button,summary,.check,.inline-link,select{cursor:pointer;touch-action:manipulation}
+button,.inline-link{
+  justify-content:center;min-height:44px;padding:0 17px;border:1px solid #dce6f5;border-radius:13px;
+  background:white;font-weight:650;transition:background .16s,box-shadow .16s,transform .16s,color .16s,border-color .16s
+}
+button:enabled:active{transform:scale(.975)}
+button:disabled,select:disabled,input:disabled{cursor:default}
+button:disabled{color:#788aa6;background:#eff4fa;border-color:#e8eef6;box-shadow:none}
+:focus-visible{outline:3px solid #3c91ff;outline-offset:3px}
+[aria-pressed=true]:not(.expand),.primary:enabled,.pad button.held{
+ color:white;border-color:transparent;background:linear-gradient(112deg,#297aff,#1d51f1 88%);box-shadow:0 6px 15px #1a5eff30
+}
+@media(hover:hover){
+  button:enabled:hover:not(.primary,.stop,[aria-pressed=true],.held),select:enabled:hover,summary:hover,.inline-link:hover{color:var(--blue);background-color:var(--soft);border-color:#bfd6ff}
+  .primary:enabled:hover,.stop:hover{filter:brightness(1.07);transform:translateY(-1px)}
+}
+header{position:sticky;top:0;background:#ffffffee;backdrop-filter:blur(22px);z-index:8;box-shadow:0 3px 20px #3760a009;border-bottom:1px solid #fff}
+.header,main{max-width:var(--max);width:92%;margin:auto}
+.header{height:82px;justify-content:space-between}
+.brand{gap:10px;flex:none}
+.brand svg{width:47px}
+.brand b{font-size:23px;font-weight:900;letter-spacing:-.8px;transform:skewX(-9deg)}
+nav{gap:5px}
+nav button{background:none;border:0;color:#51607b;height:45px;padding:0 20px}
+nav button[aria-current]{background:#e9f1ff;color:#1456ee}
+.top-actions{gap:21px}
+.link-status{font-size:14px;gap:7px;color:#657491}
+.link-status:has([data-online=true]){color:#008564}
+.stop{background:#fff1f2;border:1px solid #ffcdd4;color:var(--red);gap:8px;min-width:104px;font-size:16px}
+.stop:before{content:"";width:13px;height:13px;border-radius:3px;background:currentColor}
+body[data-moving=true] .stop{background:#ec3548;color:white;border-color:transparent;box-shadow:0 5px 14px #ec354830}
+main{padding:0 0 36px}
+.title{min-height:96px;gap:16px}
+.title>span,.map-tools span,.feed{color:var(--muted);font-size:13px;font-weight:600}
+.title>span,.map-tools span:not(:empty){background:#f4f8ff;padding:5px 11px;border-radius:20px;display:inline-flex;align-items:center;gap:7px}
+.title>span{background:#ffffffbf}
+.title>span:before,.feed:before{content:"";width:7px;height:7px;display:inline-block;border-radius:50%;background:#91a2ba}
+[data-moving=true] .title>span,.map-tools span[data-live=true]{color:var(--green);background:#ddfaf0}
+[data-moving=true] .title>span:before,.feed[data-live=true]:before{background:var(--mint);box-shadow:0 0 0 4px #19cf9c17}
+.race-metrics{margin-left:auto;gap:0}
+.race-metrics div{padding:0 24px;gap:15px}
+.race-metrics div+div{border-left:1px solid #cfddee}
+.race-metrics div:last-child{padding-right:0;min-width:199px}
+.race-metrics dt{gap:6px;font-size:14px;color:#506482}
+.race-metrics dd{font:600 21px var(--num);font-variant-numeric:tabular-nums;min-width:52px}
+.grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5.5fr);gap:var(--gap);align-items:start}
+.stack{display:grid;gap:var(--gap);min-width:0}
+.card{background:#fffffffa;border-radius:24px;box-shadow:0 12px 32px #3d639410,0 1px 4px #4f648408;border:1px solid #fff;padding:var(--pad);min-width:0}
+.row{flex-wrap:wrap;gap:12px}.spread{justify-content:space-between}
+.hint{color:var(--muted);font-size:13px;line-height:1.65;overflow-wrap:anywhere}
+p:not(:empty){margin-top:13px}
+.banner{position:fixed;top:92px;z-index:11;left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;padding:12px 21px;border-radius:16px;color:white;background:#0e906d;box-shadow:0 8px 24px #344c9130;pointer-events:none}
+.banner[data-error=true]{background:#b32a42}
+.throttle{position:relative;overflow:hidden;background:linear-gradient(173deg,#eff7ff 0%,white 72%)}
+.hero{position:relative;isolation:isolate;height:143px}
+.hero:before{content:"";position:absolute;z-index:-2;inset:-40px calc(0px - var(--pad)) 0 19%;background:linear-gradient(104deg,transparent 5%,#cee4ff9c 80%,#a2f6e485);mask-image:linear-gradient(#000 45%,transparent)}
+.hero:after{content:"";position:absolute;inset:-26px calc(0px - var(--pad)) 0 12%;z-index:-1;background:repeating-linear-gradient(14deg,#fff0 0 4px,#ffffff9e 4px 5px,#fff0 5px 10px);mask-image:linear-gradient(125deg,transparent,#000)}
+.vehicle{position:absolute;width:69%;right:-4%;top:43%;transform:translateY(-50%);overflow:visible;z-index:-1}
+.value{color:#1758ee;display:block;font:800 italic 86px/1.13 Arial,sans-serif;letter-spacing:-5px;margin:6px 0 0 -3px}
+.value small{font-size:.41em;margin-left:7px;letter-spacing:-1px;font-weight:700}
+input[type=range]{display:block;width:100%;height:44px;margin:0;padding:0 1px;appearance:none;background:transparent;cursor:pointer;--fill:66%;--rail:linear-gradient(90deg,#4089ff,#1855fa var(--fill),#e6edf8 var(--fill));touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:10px;background:var(--rail)}
+input[type=range]::-moz-range-track{height:10px;border-radius:10px;background:var(--rail)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:28px;height:28px;margin-top:-9px;background:#2463fc;border-radius:50%;border:5px solid white;box-shadow:0 3px 12px #2149a949,0 0 0 1px #b4cbfa}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;background:#2463fc;border-radius:50%;border:5px solid white;box-shadow:0 3px 12px #2149a949}
+input[type=range]:disabled{opacity:.55}
+.quick-speed,.target-layout,.dimensions,.form-grid,.direction,.metrics,.meters,.sensor-strip,#liveEyes{display:grid;gap:10px}
+.quick-speed{grid-template-columns:repeat(4,1fr);margin-top:9px}
+.quick-speed button{font:700 17px var(--num);background:#f3f7fd;color:#466184;border-color:transparent}
+.quick-speed [aria-pressed=true]{background:#e6efff;border:1.5px solid #3e7bff;color:#1456f5;box-shadow:none}
+.course-choice{display:grid;grid-template-columns:max-content 1fr;gap:24px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.switches{padding:8px 0 15px}
+.check{min-height:50px;justify-content:space-between;gap:12px;font-size:15px;font-weight:600;position:relative}
+.check span{gap:12px}
+.check .i-diff{color:#00ad85}.check .i-tail{color:#8259e8}
+.check input{order:1;flex:none;appearance:none;width:46px;height:27px;padding:3px;background:#ccd7e7;margin:0;border-radius:22px;transition:background .18s;cursor:pointer}
+.check input:before{content:"";display:block;width:21px;height:21px;border-radius:50%;background:white;box-shadow:0 1px 4px #33466836;transition:transform .2s cubic-bezier(.22,.8,.2,1)}
+.check input:checked{background:var(--blue)}
+.check input:checked:before{transform:translateX(19px)}
+.check:has(:disabled){cursor:default;color:#636f88}.check input:disabled{opacity:.74}
+.actions{gap:12px;margin-top:18px}
+.actions button{flex:1;min-height:51px;font-size:16px;border-radius:15px}
+.launch{margin:0}.launch button{min-height:56px}
+.launch #startRace{flex:1.36}
+.launch #startTrack:enabled,.inline-link,#lan:enabled,#loadConfig:enabled{color:var(--blue);background:var(--soft);border-color:transparent}
+.map-tools{margin-left:auto}
+.expand{width:38px;min-height:38px;padding:0;color:#49618a;border-radius:11px}
+.expand[aria-pressed=false] .i-fold,.expand[aria-pressed=true] .i-expand{display:none}
+.map-body{position:relative;height:clamp(292px,34vh,395px);border-radius:17px;overflow:hidden;margin-top:16px;
+ background:radial-gradient(circle,#aac9ef85 .95px,transparent 1.1px) center/17px 17px,radial-gradient(ellipse at bottom right,#dcfaf5,transparent 65%),linear-gradient(123deg,#e6f1ff,#f5faff);border:1px solid #deecfb}
+.map-body:before,.map-body:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-radial-gradient(ellipse 45% 80% at 110% 115%, transparent 0 7px,#75c8d637 8px,transparent 9px 12px);mask-image:linear-gradient(-38deg,#000,transparent 35%)}
+.map-body:after{transform:rotate(180deg)}
+canvas{position:relative;z-index:1;display:block;width:100%;height:100%}
+canvas.editing{touch-action:none;cursor:crosshair}
+.map-empty{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;pointer-events:none;color:#597294;font-size:14px}
+.empty-icon{border:1px solid white;background:#ffffffc9;box-shadow:0 8px 25px #5985bb20;transform:rotate(-8deg);padding:16px;border-radius:21px;color:#568dff;font-size:29px}
+.map-info{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;color:#465e80;font-size:14px;font-weight:550;gap:6px;margin-top:15px;font-variant-numeric:tabular-nums}
+.map-info:empty{display:none}.map-info strong{color:var(--ink)}
+.editor{border-top:1px solid var(--line);margin-top:16px;padding-top:10px}
+summary{display:flex;align-items:center;justify-content:space-between;min-height:40px;color:#245cef;list-style:none;font-size:14px;font-weight:600}
+summary:after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 7px 4px}
+details[open]>summary:after{transform:rotate(225deg);margin-top:6px}
+summary::-webkit-details-marker{display:none}
+.editor .row,.patch-row{margin-top:12px;gap:7px}
+.editor button{padding:0 13px;font-size:14px}
+.patch-row{display:grid;grid-template-columns:minmax(96px,1fr) 1.2fr auto;align-items:center}
+.map-detail ol,.result-list{list-style:none;display:grid;gap:8px;grid-template-columns:repeat(2,1fr);padding:14px 0 0}
+.map-detail li,.result-list li{background:#f3f7fd;border-radius:10px;padding:10px 12px;font-size:13px;color:#516484}
+.result-list{padding:0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.result-list li{background:white;font-weight:650}
+.grid.zoom{display:block}
+.zoom .map-body{height:clamp(280px,62dvh,820px)}
+.zoom>*:not(:has(.expanded),.expanded),.zoom .overview>*:not(.expanded){display:none}
+.feed{font-size:12px;gap:7px}
+.feed[data-live=true]{color:var(--green)}
+.meters{grid-template-columns:1.5fr 1fr 1fr 1fr;gap:24px;margin-top:17px;color:#5a6f8e;font-size:13px}
+.meters>div{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.meters b{color:var(--ink);font:600 15px var(--num)}
+#liveEyes,.bar i{width:100%}
+#liveEyes{grid-template-columns:repeat(8,1fr);gap:4px}
+#liveEyes i{height:15px;background:#e4ebf6;border-radius:4px}
+#liveEyes .on,.sensor.active{background:var(--mint);color:#fff}
+.bar i{background:#e6eef9;border-radius:8px;height:8px;display:block;position:relative}
+.bar i:before{content:"";position:absolute;left:var(--left,0);height:100%;width:var(--v,0);border-radius:8px;background:linear-gradient(90deg,#4b99ff,#1957fa);transition:width .21s,left .21s}
+#steering i:after{position:absolute;left:50%;content:"";width:2px;background:#6583af;height:14px;top:-3px}
+#steering i:before{background:var(--mint)}
+
+
+.field{display:flex;flex-direction:column;gap:7px;font-size:14px;color:#435b7c;font-weight:600;min-width:0}
+.field,.target-layout,.dimensions,.metrics,.direction,.sensor-strip,.stages,.calibration{margin-top:17px}
+.card>.field:first-child{margin-top:0}
+.field+h2{margin-top:22px}
+select,input:not([type=range],[type=checkbox]){background:#f6f9ff;color:var(--ink);border:1px solid #dce7f6;min-height:46px;border-radius:12px;padding:0 13px;width:100%;font-size:16px}
+select{appearance:none;padding-right:34px;text-overflow:ellipsis;background-image:linear-gradient(45deg,transparent 50%,#5e7595 50%),linear-gradient(-45deg,transparent 50%,#5e7595 50%);background-position:calc(100% - 19px) 51%,calc(100% - 14px) 51%;background-size:5px 5px;background-repeat:no-repeat}
+.target-layout,.form-grid,.chassis-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dimensions,.metrics:not(.chassis-metrics),.direction{grid-template-columns:repeat(3,minmax(0,1fr))}
+.target-layout .field,.dimensions .field{margin-top:0}
+.format-code{margin-left:12px;font:600 14px Consolas,monospace;overflow-wrap:anywhere}
+.metrics>div,.stages li{background:#f4f8ff;border-radius:13px;padding:14px}
+.metrics dt{font-size:13px;color:var(--muted)}
+.metrics dd{font-size:17px;font-weight:700;margin-top:5px;overflow-wrap:anywhere}
+.stages{list-style:none;padding:0;display:grid;gap:8px}
+.stages li{display:flex;justify-content:space-between;gap:10px;color:#415675}
+.stages li strong{color:var(--green)}
+#newCourse button,#save{width:100%;margin-top:18px;color:var(--blue);background:#ebf3ff;border:0;min-height:48px}
+#save:enabled{background:var(--blue);color:white}
+#manual .value{font-size:40px;letter-spacing:-1px}
+.direction button{min-height:55px}
+.pad{max-width:380px;margin:14px auto 0;gap:12px;grid-template-areas:". up ." "left hub right" ". down .";align-items:center;justify-items:center;background:radial-gradient(closest-side,#d5e6ffb0,#eff6ff 80%,transparent)}
+.pad button,.hub{display:flex;justify-content:center;align-items:center;aspect-ratio:1;width:100%;border-radius:24px;font-size:14px;touch-action:none;flex-direction:column;gap:6px;box-shadow:0 4px 10px #3760a012}
+.pad button:enabled:not(.held){color:var(--blue)}.pad .icon{width:29px;height:29px}
+.hub{grid-area:hub;border-radius:50%;width:70%;background:#dbe9ff;color:#587fb9;box-shadow:inset 0 3px 6px #3760a021}
+#forward{grid-area:up}#reverse{grid-area:down}#left{grid-area:left}#right{grid-area:right}
+#left .icon{transform:rotate(-90deg)}#right .icon{transform:rotate(90deg)}#reverse .icon{transform:rotate(180deg)}
+[data-servo][aria-pressed=true]{background:#e7f1ff;color:var(--blue);box-shadow:none}
+.sensor-strip{grid-template-columns:repeat(8,1fr);gap:6px}
+.sensor{background:#eef3fb;color:#6a7f9c;text-align:center;border-radius:10px;font:bold 15px/38px var(--num)}
+.param-group{border-top:1px solid var(--line);padding:6px 0}.param-group summary{font-size:16px;color:var(--ink)}
+.form-grid{margin:0 0 14px}.form-grid label{justify-content:space-between}
+#settings .check{margin:9px 0}
+#settings .row{gap:10px}
+#settings .card>h2+.row{margin-top:14px}
+#settings .stack .card:last-child .row>*{font-size:14px;padding:0 10px}
+@media (min-width:1001px){
+  .race-grid{align-items:stretch}
+  .drive,.overview{display:flex;flex-direction:column}
+  .modes,.map-card{flex:1}
+  .overview .map-card{display:flex;flex-direction:column}
+  .overview .map-body{flex:auto;min-height:264px;height:auto}
+  .overview .map-body canvas{position:absolute;inset:0}
+  .overview .map-card:has(details[open]) .map-body{min-height:314px}
+  .race-grid.zoom .overview .map-body{height:60dvh}
+  .modes{display:flex;flex-direction:column;justify-content:space-between}
+  #target .map-body,#courses .map-body{height:clamp(350px,46vh,630px)}
+  #settings>.grid>.card{position:sticky;top:105px}
+}
+@media(max-width:1180px){
+  :root{--gap:16px;--pad:20px}
+  .header,main{width:94%}
+  nav button{padding:0 13px}
+  .top-actions{gap:12px}
+  .meters{gap:13px}
+  .hero{height:125px}.value{font-size:73px}.brand b{font-size:21px}
+  .course-choice{gap:14px}
+}
+@media(max-width:1000px){
+  .header{height:70px}.brand{gap:6px}.brand svg{width:39px}.brand b{font-size:19px}
+  nav{gap:2px}nav button{font-size:14px;padding:0 10px;gap:6px}
+  .top-actions{gap:10px}.link-status{font-size:12px}.stop{min-width:84px;padding:0 11px}
+  .grid{grid-template-columns:1fr 1.15fr}.title{min-height:80px}h1{font-size:25px}
+  .race-metrics div{padding:0 12px;gap:7px}.race-metrics div:last-child{min-width:157px}
+  .race-metrics dt{font-size:13px}.race-metrics dd{font-size:18px;min-width:40px}
+  .meters{grid-template-columns:repeat(2,1fr);gap:17px 24px}
+  .map-info{font-size:12px}.quick-speed button{padding:0 7px;font-size:15px}
+  .map-detail ol{grid-template-columns:1fr}
+  .actions button{font-size:15px;padding:0 10px}
+  .title>span,.map-tools span:not(:empty){font-size:12px;padding:4px 8px}
+  .hero{height:105px}.value{font-size:62px}
+  .course-choice h2 label{font-size:15px;gap:5px}
+  .vehicle{width:64%}
+  .metrics>div{padding:10px}.metrics dd{font-size:15px}
+}
+@media(max-width:900px){
+  .header{height:62px}.header,main{width:calc(100% - 32px)}
+  nav{position:fixed;bottom:0;left:0;right:0;justify-content:space-around;background:#fffffff7;box-shadow:0 -6px 24px #244d9110;border-top:1px solid #e6eef9;padding:6px 6px calc(6px + env(safe-area-inset-bottom));backdrop-filter:blur(24px)}
+  header{backdrop-filter:none;background:#fffffffa}
+  nav button{gap:3px;flex-direction:column;flex:1;padding:5px 0 4px;min-height:53px;font-size:12px;border-radius:14px}
+  nav .icon{width:22px;height:22px}
+  .top-actions{gap:16px}.stop{min-width:82px;min-height:40px;font-size:15px}
+  main{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+  .banner{top:70px;font-size:14px}
+  .race-metrics dt svg{display:none}
+  .race-metrics div:last-child{min-width:138px}
+}
+@media(max-width:760px){
+  :root{--gap:14px;--pad:17px}
+  .grid{grid-template-columns:minmax(0,1fr)}
+  main{max-width:580px}.header,main{width:calc(100% - 26px)}
+  .title{min-height:68px;gap:10px}
+  h1{font-size:23px}
+  h2,h2 label{font-size:16px}
+  .card{border-radius:20px}
+  #race .title{flex-wrap:wrap;justify-content:space-between;min-height:0;margin:17px 3px 13px;gap:11px}
+  .race-metrics{width:100%;justify-content:space-between}
+  .race-metrics div{padding:0;gap:6px;flex:1}
+  .race-metrics div+div{justify-content:center;border:0}
+  .race-metrics div:last-child{justify-content:flex-end;min-width:110px}
+  .race-metrics dt{font-size:12px}.race-metrics dd{font-size:16px;min-width:0}
+  .hero{height:clamp(86px,23vw,124px)}
+  .value{font-size:clamp(54px,15.2vw,75px);letter-spacing:-3px;line-height:1;margin-top:5px}
+  .value small{margin-left:4px}
+  .vehicle{width:65%;right:-3%;top:46%}
+  input[type=range]::-webkit-slider-runnable-track{height:8px}
+  input[type=range]::-webkit-slider-thumb{margin-top:-10px}
+  .quick-speed{gap:8px;margin-top:2px}.quick-speed button{border-radius:12px}
+  .course-choice{padding-bottom:14px}.course-choice h2 label{gap:6px}
+  .switches{display:grid;grid-template-columns:repeat(3,1fr);padding:12px 0 15px}
+  .switches .check{flex-direction:column;gap:8px;font-size:13px;justify-content:center;padding:2px 0}
+  .switches .check+.check{border-left:1px solid var(--line)}
+  .switches .check span{gap:3px}
+  .switches .icon{width:17px;height:17px}
+  .launch button{min-height:50px}
+  #race[data-running=true] .modes,#target[data-running=true] .target-setup{display:none}
+  #target[data-running=true] .map-card{order:-1}
+  .map-body{height:264px;margin-top:12px}
+  .map-tools{gap:6px}
+  .map-tools span:not(:empty){font-size:11px}
+  .editor button{padding:0 9px;font-size:13px}
+  .editor .row{gap:5px}
+  .patch-row select{padding-left:7px;font-size:14px}
+  .direction button{padding:0 6px}
+  .pad{max-width:301px}
+  #settings>.grid>.card{order:-1}
+  input,select,button,summary{scroll-margin:8px 0}
+}
+@media(max-width:374px){
+  :root{--pad:13px;--gap:11px}
+  .brand b{font-size:17px}.brand svg{width:32px}
+  .top-actions{gap:8px}.link-status{font-size:11px;gap:3px}.stop{min-width:70px}
+  .title{gap:6px}.title>span{font-size:11px}
+  .quick-speed button{font-size:14px}
+  .switches .check{font-size:12px}.switches .icon{display:none}
+  .race-metrics div{flex-direction:column;gap:3px;align-items:flex-start}
+  .race-metrics div+div{align-items:center}
+  .race-metrics div:last-child{min-width:0;align-items:flex-end}
+  .map-tools span:not(:empty){padding:3px;font-size:10px}
+  .map-info{font-size:11px}
+  .actions button{font-size:14px;padding:0 4px}
+  .map-card h2{font-size:15px;gap:5px}
+  .sensor-strip{gap:3px}
+  .check{font-size:13px}.dimensions{gap:5px}.dimensions label{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+
+/* Controls stay aligned as values change and the page enters a run. */
+.vehicle{top:49%;width:65%;right:-3%}
+.value[data-value="100"]{font-size:76px;line-height:1.27}
+body[data-moving=true] .title>span{color:#496280;background:#f2f6fc}
+body[data-moving=true] .title>span:before{background:#92a6c3;box-shadow:none}
+body[data-moving=true] [data-running=true] .title>span{color:var(--green);background:#dbf9ef}
+body[data-moving=true] [data-running=true] .title>span:before{background:#0ac699;box-shadow:0 0 0 3px #0ac69918}
+#race[data-running=true] .launch{display:none}
+#race[data-running=false] .run-info{display:none}
+.run-info{min-height:56px;display:flex;align-items:center;gap:12px;background:#eef5ff;border-radius:15px;padding:10px 16px;color:#2564e7;font-weight:650}
+.run-info b{margin-left:auto;font-variant-numeric:tabular-nums}
+.rhythm{display:flex;flex:1;height:10px;position:relative;overflow:hidden;border-radius:10px;background:#d5e5ff}
+.rhythm i{border-radius:inherit;background:linear-gradient(90deg,#4685ff,#1259fc);transition:width .26s}
+.rhythm i.reset{transition:none}
+.meters b{font-size:14px}
+.distance{display:flex;align-items:center;gap:12px;width:100%;margin-top:14px;font:600 14px var(--num);color:#245fee}
+.distance .rhythm{height:6px}
+.distance b{font-weight:600;min-width:4ch;text-align:right}
+#targetPanel .map-tools span:empty{display:none}
+.target-layout{position:relative;gap:14px}
+.target-layout .field{border-radius:16px;background:linear-gradient(145deg,#eff6ff,#e3edff);padding:14px;color:#245ee3}
+.target-layout .field+label{background:linear-gradient(145deg,#eefbf7,#dbf7ee);color:#007b60}
+.target-layout select{font:700 28px var(--num);background-color:#ffffffad;border-color:#fff;color:inherit}
+.target-layout label>span{display:flex;align-items:center;justify-content:space-between;font-weight:650;font-size:14px}
+.target-layout label>span:after{content:"";width:17px;height:4px;border-radius:4px;background:currentColor}
+.target-layout label+label>span:after{box-shadow:0 6px currentColor;transform:translateY(-3px)}
+#swapAddr{padding:0 12px;min-height:38px;font-size:14px;color:var(--blue)}
+#swapAddr:disabled{color:var(--muted)}
+.target-setup .spread{margin-top:16px}
+.stages li{position:relative;overflow:hidden}
+.stages li:after{content:"";position:absolute;bottom:0;left:0;width:var(--completion,0);height:4px;background:var(--mint);transition:width .3s}
+#courseStatus[data-ready=true]{color:var(--green);font-weight:600}
+#fieldSearch{margin:0 0 12px}
+#noMatches{font-size:14px;color:var(--muted)}
+#manual .direction:not(.pad) button:active,#manual [data-fire]:active{background:var(--blue);color:white}
+#manual .pad button.held{box-shadow:0 4px 18px #2b65ff4a}
+#manual .pad .hub{transition:transform .2s}
+.pad:has(#left.held) .hub{transform:rotate(-42deg)}
+.pad:has(#right.held) .hub{transform:rotate(42deg)}
+#settings>.grid>.card{max-height:none;position:static}
+.form-grid label{overflow-wrap:anywhere}
+#settings #save:disabled{color:var(--muted)}
+#settings .chassis-metrics{grid-template-columns:1fr 1.25fr}
+#settings .chassis-metrics dd{font-size:15px}
+#race .map-body:has(.map-empty:not([hidden])){min-height:240px}
+#raceEmpty{pointer-events:auto;z-index:1}
+.map-empty button{border-color:#cddffc;color:#245be0;background:#ffffffed;padding:0 20px;font-size:14px}
+#raceMapName{max-width:52%;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+#raceMapName:not([hidden]){display:block}
+#raceMapName:not([hidden])+h2{display:none}
+@media(min-width:761px){
+  #raceMapName:not([hidden]){display:none}
+  #raceMapName:not([hidden])+h2{display:flex}
+}
+@media(max-width:1180px){
+  .value[data-value="100"]{font-size:62px}
+}
+@media(max-width:1000px){
+  .value[data-value="100"]{font-size:53px}
+  .target-layout .field{padding:10px}
+  .target-layout label>span{font-size:13px}
+  .target-layout label>span:after{width:12px}
+  .vehicle{width:61%}
+  .meters b{font-size:14px}
+}
+@media(min-width:761px) and (max-width:850px){
+  .actions button{padding:0 5px}
+  .metrics:not(.chassis-metrics){gap:5px}
+  .metrics>div{padding:8px}
+  .course-choice label svg{display:none}
+  .map-tools{gap:5px}
+}
+@media(min-width:1001px) and (max-height:855px){
+  :root{--gap:16px;--pad:19px}
+  .header{height:68px}.title{min-height:73px}
+  .hero{height:121px}.vehicle{width:55%;right:1%}
+  .value{font-size:74px}.value[data-value="100"]{font-size:65px}
+  .course-choice{padding-bottom:13px}
+  .switches{padding:6px 0 10px}.switches .check{min-height:45px}
+  .launch button{min-height:52px}
+  .overview .map-body{min-height:242px;margin-top:10px}
+  .editor{margin-top:10px;padding-top:5px}
+  .meters{margin-top:12px}
+  .banner{top:73px}
+}
+@media(max-width:760px){
+  .vehicle{top:49%;width:61%;right:-3%;max-width:280px}
+  .value[data-value="100"]{font-size:clamp(45px,13vw,68px);line-height:1.2}
+  .race-metrics dd{font-size:15px}
+  .race-metrics div:last-child{min-width:118px}
+  #race .map-body:has(.map-empty:not([hidden])){min-height:166px;height:166px}
+  .map-empty{gap:9px}
+  .empty-icon{font-size:23px;padding:12px;border-radius:17px}
+  #target .grid>.stack,#courses .grid>.stack{display:contents}
+  #target .target-progress,#newCourse{order:2}
+  #courses .grid:not(.zoom):has(#courseEmpty:not([hidden])) #newCourse{order:0}
+  #courses .grid:not(.zoom):has(#courseEmpty:not([hidden])) .map-card{order:2}
+  .map-body{height:clamp(200px,30dvh,300px)}
+  .zoom .map-body{height:clamp(220px,53dvh,550px)}
+  .map-body:has(canvas.editing){height:clamp(203px,29dvh,310px)}
+  .map-tools .expand{min-height:40px;width:40px}
+  .target-layout{gap:10px}
+  .target-layout select{font-size:23px;min-height:42px}
+  .target-layout label>span{font-size:12px}
+  .target-layout label>span:after{height:3px}
+  .target-layout label+label>span:after{box-shadow:0 5px currentColor}
+  .map-info{font-size:12px}
+  #raceMapName{max-width:43%;font-size:15px}
+  .distance{margin-top:10px;font-size:13px}
+  .race-grid.zoom .drive{display:none}
+  .banner{top:auto;bottom:calc(76px + env(safe-area-inset-bottom))}
+}
+@media(max-width:374px){
+  .race-metrics div:last-child{min-width:0}
+  .target-layout label>span:after{display:none}
+  .target-layout .field{padding:8px}
+  .metrics:not(.chassis-metrics){gap:5px}
+  .metrics>div{padding:9px 6px}
+  .metrics dd{font-size:14px}
+  .map-info{font-size:11px}
+  #raceMapName{max-width:37%}
+  #settings .chassis-metrics dd{font-size:13px}
+}
+@media(max-width:900px) and (max-height:510px){
+  nav{position:static;padding:0;background:none;box-shadow:none;border:0}
+  .brand b,.link-status{display:none}
+  nav button{min-width:58px;flex:1}
+  .top-actions{gap:0}
+  .header{height:57px}
+  html{scroll-padding:64px 0 20px}
+}
+
+
+@media (max-width:760px) and (max-height:710px) and (orientation:portrait){
+  :root{--pad:13px;--gap:10px}
+  .header{height:54px}
+  #race .title{margin:10px 2px;gap:6px}
+  #race:not([data-running=true]) .race-metrics{display:none}
+  #race[data-running=true] .title{margin:8px 2px}
+  .hero{height:75px}.vehicle{width:min(57%,168px);top:47%}
+  .value{font-size:48px}
+  .value[data-value="100"]{font-size:43px}
+  .course-choice{padding-bottom:9px}
+  .switches{padding:9px 0 11px}
+  .launch button{min-height:46px}
+}
+@media (max-width:900px) and (max-height:510px) and (orientation:landscape){
+  :root{--pad:12px;--gap:12px}
+  main{max-width:none;padding-bottom:22px}
+  .header{height:52px}
+  .title,#race .title{min-height:46px;margin:0}
+  .title h1{font-size:18px}
+  nav button{flex:0 0 auto;flex-direction:row;min-height:40px;padding:0 12px;white-space:nowrap;gap:5px}
+  .race-metrics{width:auto}
+  #race:not([data-running=true]) .race-metrics{display:none}
+  #race .drive{display:grid;grid-template-columns:1fr 1.2fr}
+  .race-grid{display:flex;flex-direction:column;align-items:stretch}
+  #race .race-grid.zoom .drive{display:none}
+  #race[data-running=true] .race-grid:not(.zoom){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+  #race[data-running=true] .drive{display:block}
+  #race[data-running=true] .modes{display:none}
+  .hero{height:94px}.vehicle{width:min(57%,200px)}
+  .value,.value[data-value="100"]{font-size:50px}
+  .course-choice{padding-bottom:8px}
+  .modes{display:flex;flex-direction:column;justify-content:space-between}
+  .switches{display:grid;grid-template-columns:repeat(3,1fr);padding:8px 0}
+  .switches .check{flex-direction:column;gap:4px;font-size:12px;justify-content:center}
+  .switches .icon{display:none}
+  .switches .check+.check{border-left:1px solid var(--line)}
+  .launch button{min-height:46px}
+  #race[data-running=true] .grid:not(.zoom) .map-body{min-height:135px;height:40dvh;margin-top:4px}
+  .map-tools span:not(:empty){font-size:11px;padding:3px}
+  .race-metrics div{min-width:0!important}
+  .distance{margin-top:5px}
+  #race .map-info{margin-top:5px}
+}
+@media (max-width:700px) and (max-height:510px) and (orientation:landscape){
+  nav .icon,.launch .icon,.course-choice .icon,.race-metrics,.title .race-metrics{display:none}
+  nav button{min-width:46px;padding:0 5px}
+  .course-choice{gap:5px}
+  .course-choice label{font-size:13px}
+  .map-tools span:not(:empty){max-width:92px}
+  .link-status{display:none}
+}
+
+@media(min-width:761px) and (max-width:900px) and (max-height:510px){
+  .link-status{display:flex}
+}
+@media(max-width:760px){
+  #target .grid.zoom>.stack,#courses .grid.zoom>.stack{display:none}
+}
+</style>
+<header><div class="header">
+  <a class="brand" href="#race" aria-label="靶道巡礼">
+    <svg aria-hidden="true" viewBox="0 0 49 34"><path fill="#235dff" d="M0 31 15 3h33l-4.6 8H20L9 31zM14 31l9-16h10l-9 16z"/><path fill="#0bc899" d="M28 31l9-16h9l-9 16z"/></svg>
+    <b>靶道巡礼</b>
+  </a>
+  <nav aria-label="功能">
+    <button type="button" data-page="race"><svg class="icon i-flag" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21V4c5-5 9 4 15-1v11c-6 5-10-4-15 1 M10 3v10m5-8v10M5 9c5-5 9 4 15-1"/></svg>竞速</button>
+    <button type="button" data-page="target"><svg class="icon i-aim" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v5m0 10v5M2 12h5m10 0h5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0 M13.5 12a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0"/></svg>红外打靶</button>
+    <button type="button" data-page="courses"><svg class="icon i-map" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg>赛道</button>
+    <button type="button" data-page="manual"><svg class="icon i-pad" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6h8c3 0 4 2 5 6l1 5a2.5 2.5 0 0 1-4 2l-3-3H9l-3 3a2.5 2.5 0 0 1-4-2l1-5c1-4 2-6 5-6zM6 11h4m-2-2v4m8-1h.2M18 10h.2"/></svg>遥控</button>
+    <button type="button" data-page="settings"><svg class="icon i-gear" aria-hidden="true" viewBox="0 0 24 24"><path d="M9.8 2h4.4l.8 2.5 2.1 1.1 2.6-.4 2.2 3.7-1.8 2v2.2l1.8 2-2.2 3.7-2.6-.4-2.1 1.1-.8 2.5H9.8L9 19.5l-2.1-1.1-2.6.4-2.2-3.7 1.8-2v-2.2l-1.8-2 2.2-3.7 2.6.4L9 4.5z M15.4 12a3.4 3.4 0 1 1-6.8 0 3.4 3.4 0 1 1 6.8 0"/></svg>设置</button>
+  </nav>
+  <div class="top-actions"><div class="link-status"><svg class="icon i-wifi" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8q10-9 20 0M5.5 12q6.5-6 13 0M9 16q3-3 6 0M12 20h.01"/></svg><span id="link" role="status">连接中</span></div>
+  <button id="stop" class="stop" type="button">停止</button></div>
+</div></header>
+<main>
+<output id="message" class="banner" role="status" hidden></output>
+<section id="race" hidden>
+  <div class="title">
+    <h1>竞速控制</h1><span id="raceState">等待小车连接</span>
+    <dl class="race-metrics">
+      <div><dt><svg class="icon i-gauge" aria-hidden="true" viewBox="0 0 24 24"><path d="M3.2 18a10 10 0 1 1 17.6 0H3.2zM12 14l5-6M6 12l1 0m4-6 .1 1"/></svg>油门上限</dt><dd id="activeSpeed">—</dd></div>
+      <div><dt><svg class="icon i-loop" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9a8.5 8.5 0 0 1 15-2l1 2m0-5v5h-5M20 15a8.5 8.5 0 0 1-15 2l-1-2m0 5v-5h5"/></svg>完成圈数</dt><dd id="raceLaps">—</dd></div>
+      <div><dt><svg class="icon i-clock" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 13a8 8 0 1 1-16 0 8 8 0 1 1 16 0M10 2h4m-2 3V2m6 5 2-2m-8 8 3-4"/></svg>总计时</dt><dd id="raceTime">—</dd></div>
+    </dl>
+  </div>
+  <div class="grid race-grid">
+    <div class="stack drive">
+      <article class="card throttle">
+        <div class="hero"><h2><label for="raceSpeed"><svg class="icon i-gauge" aria-hidden="true" viewBox="0 0 24 24"><path d="M3.2 18a10 10 0 1 1 17.6 0H3.2zM12 14l5-6M6 12l1 0m4-6 .1 1"/></svg>目标油门</label></h2>
+        <output id="racePercent" for="raceSpeed" class="value">70%</output>
+        <svg viewBox="0 0 372 174" class="vehicle" aria-hidden="true">
+<defs>
+<linearGradient id="rubber" x2="0" y2="1"><stop stop-color="#09132a"/><stop offset=".16" stop-color="#3d4b67"/><stop offset=".25" stop-color="#65738b"/><stop offset=".48" stop-color="#253149"/><stop offset=".87" stop-color="#11192e"/><stop offset="1" stop-color="#05132c"/></linearGradient>
+<linearGradient id="pearl" x2=".22" y2="1"><stop stop-color="#97b5ed"/><stop offset=".22" stop-color="#eef9ff"/><stop offset=".44" stop-color="white"/><stop offset=".83" stop-color="#ecf5ff"/><stop offset="1" stop-color="#adc8f2"/></linearGradient>
+<linearGradient id="cobalt" x2=".2" y2="1"><stop stop-color="#082980"/><stop offset=".3" stop-color="#0853fe"/><stop offset=".62" stop-color="#438bff"/><stop offset=".88" stop-color="#1255f3"/><stop offset="1" stop-color="#082dba"/></linearGradient>
+<linearGradient id="visor" x2="0.2" y2="1"><stop stop-color="#040f28"/><stop offset=".4" stop-color="#0e2450"/><stop offset=".56" stop-color="#4987c8"/><stop offset=".72" stop-color="#122954"/><stop offset="1" stop-color="#000e27"/></linearGradient>
+<linearGradient id="trail"><stop stop-color="#267aff" stop-opacity="0"/><stop offset="1" stop-color="#267aff" stop-opacity=".24"/></linearGradient>
+<g id="wheel">
+<rect width="50" height="29" rx="6" fill="url(#rubber)"/>
+<path d="M3 6h44M3 23h44" fill="none" stroke="#a4bada" opacity=".36"/>
+<path d="M1 14h48" stroke="#0d172e" stroke-dasharray="1 3" stroke-width="19" opacity=".14"/>
+<path d="M6 1h38M6 28h38" stroke="#357aff" stroke-width="1.1"/>
+</g>
+<g id="bodyHalf">
+<path fill="#0b1831" d="M92 0h180v37l-29-2-10 12-88-1-29-23-5-12H92z"/>
+<path fill="url(#rubber)" d="M68 8h8l-6 33-5 1zm37 2-23 32H72l23-32zm147 2 23 27h-7l-33-25zm35-6-2 35h-8l1-32z"/>
+<path d="M71 9l2 37m171-23 34 14" stroke="#687e99" stroke-width="2"/>
+<path fill="url(#rubber)" d="M12 0Q2 34 6 54l28-2 5-32 10-7 2-13z"/>
+<path fill="url(#cobalt)" d="M12 0 6 47l10-2 4-45h-8zm148 16l84 15 1 9-96 2-25-20z"/>
+<path fill="url(#pearl)" d="M22 0l-5 45 11-3L36 9zm20 9-9 31h-3l7-30z"/>
+<path fill="#0dcca0" d="M6 50l25-5v3L6 53z"/>
+<path fill="#1041be" d="M3 50l34-4-1 8-33 3z"/>
+<path fill="url(#rubber)" d="M291 0h30v44h-31l12-15h-24l6-9h9z"/>
+<path fill="url(#cobalt)" d="M299 0h22v40h-18l-5-15z"/>
+<path fill="white" d="M305 0h5v40h-5z"/>
+<path fill="#09d8ac" d="M297 0h4v40h-4z"/>
+<path fill="#152849" d="M113 12l-5 15 5 3 8-14z"/>
+<path fill="url(#cobalt)" d="M103 27l11-1 4 4-10 4z"/>
+<use href="#wheel" x="49" y="32"/><use href="#wheel" transform="translate(242 32)scale(1.12 1.09)"/>
+<path fill="#102756" d="M131 14q-2 27 22 29l99-17-21-13z"/>
+<path fill="url(#pearl)" d="M135 11l6 20q6 12 24 9l71-16 45-8-65-7z"/>
+<path fill="url(#cobalt)" d="M137 19l43 5 81-2-88 15q-22 3-26-6z"/>
+<path fill="#0ad6a5" d="M148 33l10 3 75-10-68 13q-12 1-17-6Z"/>
+<path fill="#0d1e43" d="M136 17l14 17c2-4 3-11 0-13z"/>
+<path fill="#0d3dd1" d="M161 22l-10-1 7 9 53-6z"/>
+<path fill="white" d="M171 26l5 5h-5l-5-5zm9 0 5 4-5 .5-5-4.5zm9 0 4 3-5 .5-4-3.5z"/>
+</g></defs>
+<g transform="translate(18 42) rotate(14 0 0)">
+<path fill="url(#trail)" d="M-20-56h480v12h-385zm15 93h490v16H47zM81-87h431v7zM0 20l450-22v22z"/>
+<path fill="#2d84ff" opacity=".23" d="M-12-28h500v1zM45 74h480v2zM136-64h500v3z"/>
+<g style="filter:drop-shadow(1px 7px 6px #1d4b9a55)">
+<use href="#bodyHalf"/><use href="#bodyHalf" transform="scale(1 -1)"/>
+<path fill="url(#pearl)" stroke="#9bbcee" stroke-width=".6" d="M15 0Q16-8 38-8L95-14C128-17 142-28 183-24L247-14 296-6V6L247 14 183 24C142 28 128 17 95 14L38 8Q16 8 15 0Z"/>
+<path fill="url(#cobalt)" d="M17 0q0-5 27-6L118-10l16 10-16 10L44 6Q17 5 17 0zm174-19 97 14v10l-97 14z"/>
+<path fill="#1136af" d="M28 1l85-2 11 5-65-1z"/>
+<path fill="white" d="M104-6l5 6-5 6h8l5-6-5-6zm-13 0 5 6-5 6h8l5-6-5-6z"/>
+<path fill="url(#visor)" stroke="white" stroke-width="2" d="M114 0C133-31 181-24 197-12L202 0 197 12C181 24 133 31 114 0Z"/>
+<path d="M127 0q8-21 53-15m-53 15q8 21 53 15M128 0h-13" stroke="#3175e6" fill="none" stroke-width="3"/>
+<ellipse cx="161" cy="0" rx="14" ry="13" fill="#04d49d"/><path d="M156-12q-10 12 0 24l-5-1q-10-12 0-22z" fill="#122a4e"/>
+<path d="M160-11q14 0 13 11" stroke="#9affd2" stroke-width="3" fill="none"/>
+<path fill="url(#pearl)" d="M180 0q0-19 30-13l64 10v6l-64 10q-30 6-30-13"/>
+<path fill="#0b2451" d="M182 0l4-8 14 3V5l-14 3z"/>
+<path fill="#13ce9a" d="M247 0l-18-3 39 2v2l-39 2z"/>
+<path d="M209-5h9v10h-9zM222-4v9m-2-7 2-3" fill="none" stroke-width="2.4" stroke="#1054e9" transform="skewX(-12)"/>
+<path d="M312-34v68" stroke="#417aff" stroke-width="2"/>
+</g></g></svg></div>
+        <input type="range" id="raceSpeed" min="12" max="100" value="70">
+        <div class="quick-speed"><button type="button" data-speed="50">50%</button><button type="button" data-speed="70">70%</button><button type="button" data-speed="80">80%</button><button type="button" data-speed="100">100%</button></div>
+      </article>
+      <article class="card modes">
+        <div class="course-choice"><h2><label for="raceCourse"><svg class="icon i-route" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 17C0 17 0 4 6 4h12c7 0 4 9-1 9h-4c-4 0-2 7-7 7a3 3 0 0 1 0-6 3 3 0 1 1-3 3"/></svg>选择赛道</label></h2>
+          <select id="raceCourse"><option value="0">不使用赛道</option></select>
+        </div>
+        <div class="switches">
+          <label class="check"><span><svg class="icon i-spark" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 4Q9 12 2 13q7 1 8 9 1-8 8-9-7-1-8-9ZM18 2v6m-3-3h6"/></svg>AI 识别辅助</span><input id="ai" role="switch" type="checkbox"></label>
+          <label class="check"><span><svg class="icon i-diff" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 21V5m-4 4 4-4 4 4M17 21v-9m-4 4 4-4 4 4"/></svg>差速过弯</span><input id="differential" role="switch" type="checkbox" checked></label>
+          <label class="check"><span><svg class="icon i-tail" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20c0-8 13-3 13-10V3m-4 4 4-4 4 4M10 21c0-4 11-1 11-10"/></svg>甩尾过弯</span><input id="tail" role="switch" type="checkbox"></label>
+        </div>
+        <div class="actions launch"><button type="button" class="primary" id="startRace"><svg class="icon i-flag" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21V4c5-5 9 4 15-1v11c-6 5-10-4-15 1 M10 3v10m5-8v10M5 9c5-5 9 4 15-1"/></svg>开始竞速</button><button type="button" id="startTrack"><svg class="icon i-route" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 17C0 17 0 4 6 4h12c7 0 4 9-1 9h-4c-4 0-2 7-7 7a3 3 0 0 1 0-6 3 3 0 1 1-3 3"/></svg>练习巡线</button></div>
+        <div class="run-info"><span>车端上限</span><span class="rhythm"><i id="capBar"></i></span><b id="capValue"></b></div>
+      </article>
+    </div>
+    <div class="stack overview">
+      <article class="card map-card" id="racePanel">
+  <div class="row spread"><h2 id="raceMapName" hidden></h2><h2><svg class="icon i-map" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg>赛道地图</h2><div class="map-tools"><span id="positionState"></span><button class="expand" type="button" aria-label="展开地图" aria-pressed="false"><svg class="icon i-expand" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg><svg class="icon i-fold" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></svg></button></div></div>
+  <div class="map-body"><canvas id="raceMap" role="img" aria-label="赛道中心线与车辆估计位置"></canvas>
+    <div id="raceEmpty" class="map-empty"><div class="empty-icon"><svg class="icon i-map" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg></div>选择已验证的赛道查看地图<button type="button" id="toCourses">管理赛道</button></div></div>
+  <div class="distance" id="raceDistance" hidden><span></span><div class="rhythm"><i></i></div><b></b></div>
+  <div class="map-info" id="raceInfo"></div>
+  <div id="raceEditor"></div>
+  
+</article>
+      <article class="card instruments">
+        <div class="row spread"><h2><svg class="icon i-pulse" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg>实时车况</h2><span class="feed" id="feed">暂无数据</span></div>
+        <div class="meters">
+          <div><span>八路灰度</span><div id="liveEyes" aria-label="八路循迹读数" role="img"></div></div>
+          <div class="bar" id="leftMeter"><span>左轮</span><b>—</b><i></i></div>
+          <div class="bar" id="rightMeter"><span>右轮</span><b>—</b><i></i></div>
+          <div class="bar" id="steering"><span>舵量</span><b>—</b><i></i></div>
+        </div>
+      </article>
+      <ol id="lapResults" class="result-list" hidden></ol>
+    </div>
+  </div>
+</section>
+<section id="target" hidden>
+    <div class="title"><h1>红外打靶</h1><span id="targetPhase">1 圈</span></div>
+    <div class="grid">
+      <div class="stack">
+      <article class="card target-setup">
+        <label class="field">赛道<select id="targetCourse"><option value="0">不使用赛道</option></select></label>
+        <div class="row spread"><h2><svg class="icon i-aim" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v5m0 10v5M2 12h5m10 0h5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0 M13.5 12a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0"/></svg>赛前编号</h2><button type="button" id="swapAddr">互换编号</button></div>
+        <div class="target-layout">
+          <label class="field"><span>左靶 · 一道横杠</span><select id="leftAddr"><option value="1">01</option><option value="2">02</option></select></label>
+          <label class="field"><span>右靶 · 两道横杠</span><select id="rightAddr"><option value="2">02</option><option value="1">01</option></select></label>
+        </div>
+        <div class="actions single"><button id="startTarget" type="button" class="primary"><svg class="icon i-aim" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v5m0 10v5M2 12h5m10 0h5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0 M13.5 12a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0"/></svg>开始打靶</button></div>
+        <p class="hint">以现场识别为准，发射计数不代表命中。</p>
+      </article>
+      <article class="card target-progress">
+        <h2><svg class="icon i-pulse" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg>本轮进度</h2>
+        <dl class="metrics"><div><dt>最近补丁</dt><dd id="patch">—</dd></div><div><dt>已发射</dt><dd id="shots">—</dd></div><div><dt>车端计时</dt><dd id="targetTime">—</dd></div></dl>
+        <p><span class="hint">最近发送</span> <code id="irSent" class="format-code">—</code></p>
+        <p><span class="hint">串口接收</span> <code id="irReceived" class="format-code">—</code></p>
+      </article>
+      </div>
+      <article class="card map-card" id="targetPanel">
+  <div class="row spread"><h2><svg class="icon i-map" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg>补丁位置</h2><div class="map-tools"><span id="targetPosition"></span><button class="expand" type="button" aria-label="展开地图" aria-pressed="false"><svg class="icon i-expand" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg><svg class="icon i-fold" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></svg></button></div></div>
+  <div class="map-body"><canvas id="targetMap" role="img" aria-label="赛道中心线与车辆估计位置"></canvas>
+    <div id="targetEmpty" class="map-empty"><div class="empty-icon"><svg class="icon i-map" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg></div>可选赛道标记补丁</div></div>
+  <div class="distance" id="targetDistance" hidden><span></span><div class="rhythm"><i></i></div><b></b></div>
+  <div class="map-info" id="targetInfo"></div>
+  <div id="targetEditor"></div>
+  <p class="hint" id="upcoming"></p>
+</article>
+    </div>
+  </section>
+  <section id="courses" hidden>
+    <div class="title"><h1>赛道管理</h1></div>
+    <div class="grid">
+      <div class="stack">
+        <article class="card">
+          <label class="field">赛道记录<select id="learnCourse"><option value="0">选择赛道</option></select></label>
+          <ul id="stages" class="stages" hidden><li><span>30% 采集</span><strong id="learnCount">0 / 2 圈</strong></li><li><span>50% 验证</span><strong id="verifyCount">0 / 2 圈</strong></li></ul>
+          <div class="actions single"><button id="learnLap" type="button" class="primary">开始录制单圈</button></div>
+          <p id="courseStatus" class="hint">每圈从同一位置同向出发，返回起点后点「停止」。</p>
+        </article>
+        <form id="newCourse" class="card">
+          <h2><svg class="icon i-plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>新建赛道</h2>
+          <label class="field">名称<input required id="courseName" maxlength="40" type="text" placeholder="例如 比赛场地"></label>
+          <div class="dimensions">
+            <label class="field">长直道 cm<input id="longStraight" type="number" inputmode="numeric" min="10" max="800"></label>
+            <label class="field">短直道 cm<input id="shortStraight" type="number" inputmode="numeric" min="10" max="800"></label>
+            <label class="field">弯道半径 cm<input id="radius" type="number" inputmode="numeric" min="10" max="800"></label>
+          </div>
+          <p class="hint">尺寸可全部留空，实跑后更新地图。</p>
+          <button type="submit"><svg class="icon i-plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>创建赛道</button>
+        </form>
+      </div>
+      <article class="card map-card" id="coursePanel">
+  <div class="row spread"><h2><svg class="icon i-map" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg>地图预览</h2><div class="map-tools"><span id="mapSource"></span><button class="expand" type="button" aria-label="展开地图" aria-pressed="false"><svg class="icon i-expand" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg><svg class="icon i-fold" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></svg></button></div></div>
+  <div class="map-body"><canvas id="courseMap" role="img" aria-label="赛道中心线与车辆估计位置"></canvas>
+    <div id="courseEmpty" class="map-empty"><div class="empty-icon"><svg class="icon i-map" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg></div>选择赛道或录制首圈</div></div>
+  <div class="map-info" id="courseInfo"></div>
+  <div class="map-detail" id="courseDetails"></div>
+  
+</article>
+    </div>
+  </section>
+  <section id="manual" hidden>
+    <div class="title"><h1>手动遥控</h1><span>松开方向键停车</span></div>
+    <div class="grid">
+      <article class="card">
+        <div class="row spread"><label for="manualSpeed"><strong>手动油门</strong></label><output class="value" id="manualPercent">24%</output></div>
+        <input id="manualSpeed" type="range" min="12" max="38" value="24">
+        <div class="direction pad"><div class="hub"><svg class="icon i-wheel" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 11q10-4 20 0M12 21v-6M3 12l9 3 9-3"/></svg></div>
+          <button id="forward" data-motion="0" type="button"><svg class="icon i-up" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12l8-8 8 8m-8-8v16"/></svg>前进</button>
+          <button id="left" data-motion="-1" type="button"><svg class="icon i-up" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12l8-8 8 8m-8-8v16"/></svg>向左</button>
+          <button id="right" data-motion="1" type="button"><svg class="icon i-up" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12l8-8 8 8m-8-8v16"/></svg>向右</button>
+          <button id="reverse" data-motion="0" type="button"><svg class="icon i-up" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12l8-8 8 8m-8-8v16"/></svg>倒车</button>
+        </div>
+      </article>
+      <article class="card">
+        <h2><svg class="icon i-wheel" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 11q10-4 20 0M12 21v-6M3 12l9 3 9-3"/></svg>舵机与红外</h2>
+        <div><h3>前轮转向</h3><div class="direction"><button data-servo="steer,-1" type="button">左</button><button data-servo="steer,0" type="button">中</button><button data-servo="steer,1" type="button">右</button></div></div>
+        <div><h3>车顶云台</h3><div class="direction"><button data-servo="pan,-1" type="button">左靶</button><button data-servo="pan,0" type="button">中</button><button data-servo="pan,1" type="button">右靶</button></div></div>
+        <div class="actions"><button data-fire="1" type="button">发送 01</button><button data-fire="2" type="button">发送 02</button></div>
+      </article>
+    </div>
+  </section>
+  <section id="settings" hidden>
+    <div class="title"><h1>车辆设置</h1></div>
+    <div class="grid">
+      <div class="stack">
+        <article class="card">
+          <h2><svg class="icon i-wifi" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8q10-9 20 0M5.5 12q6.5-6 13 0M9 16q3-3 6 0M12 20h.01"/></svg>连接</h2>
+          <div class="row spread"><span class="hint" id="address">等待小车联网</span><button id="lan" type="button">开启低延迟</button></div>
+          <p class="hint" id="lanInfo">浏览器可在同一局域网直读车况，控制指令走已登录的服务器通道。</p>
+        </article>
+        <article class="card">
+          <h2><svg class="icon i-chip" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg>八路灰度</h2>
+          <div id="sensors" class="sensor-strip" role="img" aria-label="八路灰度实时状态"></div>
+          <p class="hint" id="lineWidth">等待数据</p>
+          <p class="hint">赛道黑线宽 2.5 cm，按现场占用路数校准。</p>
+        </article>
+        <article class="card">
+          <h2><svg class="icon i-gauge" aria-hidden="true" viewBox="0 0 24 24"><path d="M3.2 18a10 10 0 1 1 17.6 0H3.2zM12 14l5-6M6 12l1 0m4-6 .1 1"/></svg>底盘读数</h2>
+          <dl class="metrics chassis-metrics">
+            <div><dt>左 / 右编码器计数</dt><dd id="wheelTicks">—</dd></div>
+            <div><dt>转向 / 云台脉宽回读</dt><dd id="servoPulse">—</dd></div>
+          </dl>
+        </article>
+        <article class="card">
+          <h2><svg class="icon i-pulse" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg>试跑诊断</h2>
+          <p class="hint" id="timing">等待车端采样</p>
+          <label class="check"><input id="trace" type="checkbox">录制下一次练习巡线</label>
+          <div class="row"><a class="inline-link" href="./api/log" download="trail-car-log.ndjson">下载事件日志</a><button id="downloadTrace" type="button">下载原始数据</button></div>
+          <p class="hint">用不带赛道辅助的练习巡线录制。停车后从局域网下载最近一趟。</p>
+        </article>
+      </div>
+      <article class="card">
+        <div class="row spread"><h2><svg class="icon i-settings" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h5m4 0h9M3 17h10m4 0h4M12 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0M17 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg>车辆参数</h2><button id="loadConfig" type="button">读取参数</button></div>
+        <form id="configForm" hidden class="calibration">
+          <input id="fieldSearch" type="search" placeholder="搜索参数" aria-label="搜索参数" autocomplete="off">
+          <span id="noMatches" hidden>没有匹配的参数</span><div id="fields"></div><button id="save" type="submit" class="primary">保存修改</button></form>
+        <p class="hint">停车后可保存参数。</p>
+      </article>
+    </div>
+  </section>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const all = selector => [...document.querySelectorAll(selector)];
+const buttons = all("nav button");
+const phases = ["循迹","驶向靶位","制动确认","云台对准","发射后保持","云台回中","已完成","部分完成","任务中止"];
+const states = {startup:"启动中",idle:"已停车",manual:"遥控中",track:"巡线中",seeking:"暂时丢线",recovering:"正在找线",
+  braking:"制动中",race_gate:"通过起终点白线",preview:"舵机对位",fault:"驱动异常",follow:"打靶巡线中",approach:"驶向靶位",
+  brake:"任务制动中",aim:"瞄准中",ir_hold:"红外已发送",recenter:"云台回中"};
+const notices = {line_lost:"持续丢线，车已停止",competition_encoder:"比赛里程计异常，请检查两轮编码器",
+  gate_missing:"未在设定里程窗内识别到白色终点线",wide_stuck:"连续宽线超出横杠范围",
+  stop_unsettled:"无法确认车轮停稳",start_line_missing:"起点未找到黑线",ir_error:"红外串口发送失败",
+  run_timeout:"任务超时",servo_fault:"舵机输出异常",motor_fault:"驱动异常",control_late:"控制循环超时",
+  competition_finished:"任务完成",competition_partial:"一圈已完成，发射次数不足",boot_stop:"车端按键停止"};
+let page, latest, remoteStatus, courses = [], revision, manual, operation = 0, changing = false;
+let speedTimer, speedBusy = false, desiredSpeed, sentSpeed, selectedSpeed = false, normalSpeedRun = false;
+let lanEnabled = false, laneIp = "", usingLan = false, checkedAt = 0, listedAt = 0, lastUpload = -1;
+const allowedLanAddress = document.querySelector('meta[name="trail-lan-address"]').content;
+let transient = "", failure = false, noticeTimer;
+
+function tell(message, error = false) {
+  clearTimeout(noticeTimer);
+  transient = message;
+  failure = error;
+  if (message && !error) noticeTimer = setTimeout(() => tell(""),3500);
+  paintNotice();
+}
+function paintNotice() {
+  const notice = transient || notices[latest?.notice] || "";
+  $("message").textContent = notice;
+  $("message").dataset.error = String(failure || (!!notice && !transient && !notice.includes("完成")));
+  $("message").hidden = !notice;
+}
+function go(name) {
+  if (page !== name) {
+    if (manual) finishManual();
+    all(".expanded .expand").forEach(button=>magnify(button,false));
+    tell("");
+    window.scrollTo(0,0);
+  }
+  page = name;
+  buttons.forEach(button => {
+    const active = button.dataset.page === name;
+    $(button.dataset.page).hidden = !active;
+    if (active) button.setAttribute("aria-current","page");
+    else button.removeAttribute("aria-current");
+  });
+  updateView();
+  refreshMaps();
+}
+buttons.forEach(button => button.addEventListener("click", () => {
+  if (manual) finishManual();
+  history.replaceState(null,"","#" + button.dataset.page);
+  go(button.dataset.page);
+}));
+window.addEventListener("hashchange", () => {
+  const name = location.hash.slice(1);
+  if (buttons.some(button => button.dataset.page === name)) go(name);
+});
+
+async function request(path, opts = {}) {
+  const requestOptions = {cache:"no-store", signal:AbortSignal.timeout(opts.timeout ?? 4300)};
+  if (opts.body !== undefined) {
+    Object.assign(requestOptions, {method:"POST",body:opts.body,keepalive:!!opts.keepalive,headers:{
+      "Content-Type": opts.json ? "application/json" : "application/x-www-form-urlencoded",
+      "X-Car-Config":"1"
+    }});
+  }
+  const response = await fetch("." + path, requestOptions);
+  if (!response.ok) throw new Error((await response.text()).trim() || "请求失败 " + response.status);
+  return response.headers.get("Content-Type")?.includes("application/json") ? response.json() : response.text();
+}
+function command(kind, value = 0, direction = 0, epoch = latest?.epoch) {
+  if (kind !== "stop" && !Number.isInteger(epoch)) throw new Error("小车未连接");
+  return request("/api/command", {body:kind === "stop" ? "stop" : [kind,epoch,value,direction].join(",")});
+}
+const movingTrack = state => ["track","seeking","recovering","race_gate"].includes(state?.state);
+const available = () => latest?.api_version === 2;
+const selectedLearn = () => courses.find(course => course.id === Number($("learnCourse").value));
+const raceSelected = () => Number($("raceCourse").value);
+const stamp = ms => (ms / 1000).toFixed(2) + " s";
+const pct = number => number + "%";
+const stationHex = number => String(number).padStart(2,"0");
+
+
+function syncThrottle(input, output) {
+  input.style.setProperty("--fill",100*(input.valueAsNumber-input.min)/(input.max-input.min)+"%");
+  if (output.dataset.value !== input.value) {
+    const unit = document.createElement("small");
+    unit.textContent = "%";
+    output.replaceChildren(input.value,unit);
+    output.dataset.value = input.value;
+  }
+  if (input.id === "raceSpeed") {
+    all("[data-speed]").forEach(button => button.setAttribute("aria-pressed",String(button.dataset.speed === input.value)));
+  }
+}
+for (let index=1;index<=8;index++) $("liveEyes").append(document.createElement("i"));
+function showTelemetry(s) {
+  document.body.dataset.moving = String(!!s && !s.ready);
+  const live = !!s && Number.isFinite(s.track);
+  $("feed").textContent = live ? "已连接" : "暂无数据";
+  $("feed").dataset.live = String(live);
+  const eyes = $("liveEyes");
+  [...eyes.children].forEach((cell,i) => cell.classList.toggle("on",live && !!(s.track & (1<<i))));
+  eyes.setAttribute("aria-label",live ? "八路灰度 "+Array.from(eyes.children,el=>+el.classList.contains("on")).join(" ") : "灰度无数据");
+  const values = [s?.duty?.[0],s?.duty?.[1],s?.steer_pct];
+  ["leftMeter","rightMeter","steering"].forEach((id,index) => {
+    const item=$(id), value=values[index];
+    const reading=Number.isFinite(value);
+    const n=reading ? Math.min(100,Math.max(-100,value)) : 0;
+    item.querySelector("b").textContent = reading ? pct(value) : "—";
+    item.style.setProperty("--v",Math.abs(n)/(index===2 ? 2 : 1)+"%");
+    item.style.setProperty("--left",(index===2 ? 50+Math.min(0,n)/2 : 0)+"%");
+  });
+  syncThrottle($("raceSpeed"),$("racePercent"));
+  $("capBar").style.width = Math.min(100,Math.max(0,s?.track_speed || 0))+"%";
+  $("capValue").textContent = Number.isFinite(s?.track_speed) ? pct(s.track_speed) : "—";
+  const [mapId, mm, length] = s?.position ?? [];
+  const name=courses.find(c=>c.id===mapId)?.name;
+  $("raceMapName").hidden=!(normalSpeedRun && s.course?.[0]===32 && name);
+  $("raceMapName").textContent=name ?? "";
+  for (const prefix of ["race","target"]) {
+    const container=$(prefix+"Distance");
+    container.hidden=!(mapId && length>0 && mm>=0 && s.course?.[0]===32 && s.course[1]===2 && (s.task?.[0]===2)===(prefix==="target"));
+    if (!container.hidden) {
+      const fraction=Math.min(100,100*mm/length);
+      container.querySelector("span").textContent="地图位置 "+metres(mm);
+      const bar=container.querySelector("i");
+      bar.classList.toggle("reset",fraction<parseFloat(bar.style.width)-40);
+      bar.style.width=fraction+"%";
+      container.querySelector("b").textContent=pct(Math.round(fraction));
+    }
+  }
+}
+function magnify(button,expanded) {
+  button.closest(".grid").classList.toggle("zoom",expanded);
+  button.closest(".map-card").classList.toggle("expanded",expanded);
+  button.setAttribute("aria-pressed",String(expanded));
+  button.setAttribute("aria-label",expanded ? "还原地图" : "展开地图");
+}
+all(".expand").forEach(button => button.onclick=()=>{
+  const open=button.getAttribute("aria-pressed")!=="true";
+  magnify(button,open);
+  window.scrollTo(0,0);
+});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape") all(".expanded .expand").forEach(button=>magnify(button,false));
+});
+
+
+function updateView() {
+  const s = latest;
+  const ready = available() && s.ready && !changing;
+  const [competition, phase, elapsed, laps, shots, patch, goal] = s?.task ?? [];
+  const [mode, coursePhase, distance, upload] = s?.course ?? [];
+  const learning = mode === 8 || mode === 16;
+  const liveTrack = movingTrack(s) && !learning;
+  normalSpeedRun = liveTrack && available();
+  $("race").dataset.running = String(liveTrack);
+  $("link").textContent = s ? (usingLan ? "局域网直连" : "服务器在线") : "小车离线";
+  $("link").dataset.online = String(!!s);
+  $("startRace").disabled = $("startTarget").disabled = !ready || s?.encoders !== 3;
+  $("startTrack").disabled = !ready;
+  $("ai").disabled = $("tail").disabled = $("differential").disabled = !ready;
+  $("raceSpeed").disabled = !!s && !s.ready && !liveTrack;
+  all("[data-speed]").forEach(button => button.disabled = $("raceSpeed").disabled);
+  $("target").dataset.running = String(competition === 2 && !s?.ready && !["idle","braking","fault"].includes(s?.state));
+  const busy = changing || !!(s && !s.ready);
+  raceMap.setRunning(busy);
+  targetMap.setRunning(busy);
+  $("raceCourse").disabled = $("targetCourse").disabled = busy;
+  $("swapAddr").disabled = $("leftAddr").disabled = $("rightAddr").disabled = !ready;
+  all("[data-motion]").forEach(button => button.disabled = !ready && !manual);
+  all("[data-servo]").forEach(button => button.disabled = !available() || !s.can_preview || changing);
+  all("[data-fire]").forEach(button => button.disabled = !available() || (!s.ready && s.state !== "preview") || changing);
+  $("learnCourse").disabled = changing || learning;
+  $("save").disabled = !ready;
+  $("trace").disabled = !ready;
+  $("downloadTrace").disabled = !ready || !usingLan;
+  const [missed, interval, inference] = s?.timing ?? [];
+  $("timing").textContent = interval === undefined ? "等待车端采样" :
+    `漏采 ${missed} 次 · 最长控制间隔 ${interval} µs · AI 峰值 ${inference} µs`;
+  $("address").textContent = s?.sta_ip ? "车端地址 " + s.sta_ip : "等待小车联网";
+  $("lan").disabled = !lanEnabled && !s?.sta_ip;
+  $("lan").textContent = lanEnabled ? "关闭低延迟" : "开启低延迟";
+  $("raceState").textContent = states[s?.state] || "待连接";
+  $("raceLaps").textContent = competition === 1 ? laps + " / " + goal : "—";
+  $("raceTime").textContent = competition === 1 ? stamp(elapsed) : "—";
+  $("activeSpeed").textContent = movingTrack(s) ? pct(s.track_speed) : "—";
+  $("targetPosition").textContent = competition === 2 && mode === 32 ?
+    ({1:"定位中",2:"循线中 · 已定位",3:"重新定位"}[coursePhase] || "") : "";
+  $("positionState").textContent = mode === 32 && competition !== 2 ?
+    ({1:"限速定位中",2:s?.map_control ? "已定位 · 地图控制" : "已定位 · 循线辅助",
+      3:"限速重新定位"}[coursePhase] || "等待定位") : (raceSelected() ? "待定位" : "自由巡线");
+  const results = $("lapResults");
+  results.hidden = competition !== 1 || !laps;
+  if (results.dataset.key !== s?.laps?.join(",")) {
+    results.dataset.key = s?.laps?.join(",") ?? "";
+    results.replaceChildren(...(s?.laps ?? []).slice(0,laps).map((ms,i,list) => {
+      const item = document.createElement("li");
+      item.textContent = "第 " + (i + 1) + " 圈　" + stamp(ms - (list[i - 1] ?? 0));
+      return item;
+    }));
+  }
+  if (sentSpeed && (sentSpeed.epoch !== s?.epoch || sentSpeed.value === s?.requested_speed ||
+          Date.now() - sentSpeed.when > 1000)) sentSpeed = null;
+  if (liveTrack && !desiredSpeed && !speedBusy && !sentSpeed) {
+    $("raceSpeed").value = s.requested_speed ?? s.track_speed;
+
+  }
+  if (ready && !selectedSpeed && s?.requested_speed && !localStorage.getItem("race-speed")) {
+    $("raceSpeed").value = s.requested_speed;
+
+  }
+  showTelemetry(s);
+  $("positionState").dataset.live = $("targetPosition").dataset.live = String(mode===32 && coursePhase===2);
+  $("targetPhase").textContent = competition === 2 ?
+    (["stopped","boot_stop"].includes(s.notice) || (s.ready && phase < 6) ? "已停止" : phases[phase]) : "1 圈";
+  $("patch").textContent = competition === 2 ? (["—","A · 左","B · 右"][patch] || "—") : "—";
+  $("shots").textContent = competition === 2 ? shots + " / 2" : "—";
+  $("targetTime").textContent = competition === 2 ? stamp(elapsed) : "—";
+  $("irSent").textContent = s?.ir_addr ? "FA F1 51 " + stationHex(s.ir_addr) + " 01" : "—";
+  $("irReceived").textContent = s?.ir_rx || "—";
+  const darkCount = all(".sensor").reduce((sum,_,i) => sum + ((s?.track >> i) & 1),0);
+  $("lineWidth").textContent = s ?
+    "黑线读数 " + darkCount + " 路 · 采用 " + s.line_width + " 路 · 舵量 " + s.steer_pct + "%" : "等待数据";
+  all(".sensor").forEach((node,i) => node.classList.toggle("active", Boolean(s?.track & (1 << i))));
+  $("wheelTicks").textContent = s?.ticks?.join(" / ") ?? "—";
+  $("servoPulse").textContent = s?.servo_read?.map(us => us > 0 ? us + " µs" : "—").join(" / ") ?? "—";
+  const course = selectedLearn();
+  $("stages").hidden = !course || !!course.dimensions;
+  $("learnCount").textContent = (course?.learned ?? 0) + " / 2 圈";
+  $("verifyCount").textContent = (course?.validated ?? 0) + " / 2 圈";
+  $("courseStatus").dataset.ready=String(!!course?.verified && !learning && !upload);
+  for (const [id,completed] of [["learnCount",course?.learned],["verifyCount",course?.validated]]) {
+    $(id).parentElement.style.setProperty("--completion", Math.min(100,50*(completed || 0))+"%");
+  }
+  const verify = course?.next_step === "verify";
+  $("learnLap").hidden = !!course?.verified;
+  $("learnLap").textContent = verify ? "50% 开始验证单圈" : "30% 开始录制单圈";
+  $("learnLap").disabled = !ready || s?.encoders !== 3 || !course || course.verified || upload === 1;
+  $("courseStatus").textContent = learning ? "正在采集　" + (distance / 1000).toFixed(1) + " m，回到起点后点「停止」。" :
+    upload === 1 ? "赛道记录正在上传。" : upload === 3 ? "本圈未通过，检查编码器、黑线覆盖及起止位置后重跑。" :
+    course?.verified ? "已验证，可在竞速或红外打靶页选择。"
+    : "每圈在同一位置同向出发，回到起点后点「停止」。";
+  paintNotice();
+}
+
+async function poll() {
+  const now = Date.now();
+  let snapshot;
+  if (lanEnabled && laneIp) {
+    try {
+      const direct = await fetch("http://" + laneIp + "/api/lan-status",
+        {cache:"no-store",credentials:"omit",targetAddressSpace:"local",signal:AbortSignal.timeout(550)});
+      if (!direct.ok) throw new Error("局域网未授权");
+      snapshot = await direct.json();
+      if (snapshot.api_version !== 2 || snapshot.sta_ip !== laneIp) throw new Error("地址不匹配");
+      usingLan = true;
+      $("lanInfo").textContent = "正在从局域网直读车况，控制指令仍走服务器。";
+    } catch {
+      snapshot = null;
+      usingLan = false;
+      lanEnabled = false;
+      $("lanInfo").textContent = "无法直连，已恢复服务器转发。请确认同一 Wi-Fi，并允许浏览器访问本地网络。";
+    }
+  }
+  try {
+    if (!snapshot || now - checkedAt > 3200) {
+      remoteStatus = await request("/api/status", {timeout:1500});
+      checkedAt = now;
+      if (snapshot && remoteStatus.sta_ip !== laneIp) {
+        lanEnabled = usingLan = false;
+        $("lanInfo").textContent = "车端地址已改变，请刷新页面后重新开启低延迟。";
+        snapshot = remoteStatus;
+      }
+      snapshot ||= remoteStatus;
+    }
+  } catch { /* A reachable LAN sensor can still display state during relay interruptions. */ }
+  if (snapshot && snapshot.api_version !== 2) {
+    // A server restarted before the previous firmware reconnected.
+    location.reload();
+    return;
+  }
+  latest = snapshot;
+  const resumeLan = sessionStorage.getItem("trail-lan-address");
+  if (latest && resumeLan) {
+    sessionStorage.removeItem("trail-lan-address");
+    if (latest.sta_ip === resumeLan && resumeLan === allowedLanAddress) {
+      lanEnabled = true;
+      laneIp = resumeLan;
+    } else {
+      $("lanInfo").textContent = "车端地址已改变，请重新开启低延迟。";
+    }
+  }
+  updateView();
+  const upload = latest?.course?.[3] ?? -1;
+  if ((page === "courses" || page === "race" || page === "target") && (upload !== lastUpload || now - listedAt > 6000)) {
+    lastUpload = upload;
+    void listCourses();
+  }
+  const [mapId, mm, length] = latest?.position ?? [];
+  const activeMap = latest?.task?.[0] === 2 ? targetMap : raceMap;
+  if (latest?.course?.[0] === 32 && mapId) {
+    const select = activeMap === targetMap ? $("targetCourse") : $("raceCourse");
+    if ([...select.options].some(o => Number(o.value) === mapId)) select.value = String(mapId);
+  }
+  for (const view of [raceMap,targetMap]) {
+    if (view === activeMap && mapId && latest.course[0] === 32 && length > 0) {
+      void view.load(mapId);
+      if (latest.course[1] === 2) view.position(mapId, mm, length);
+      else view.clearPosition();
+    } else view.clearPosition();
+  }
+  setTimeout(poll, document.hidden ? 2600 : usingLan ? 230 : 370);
+}
+
+function setSlider(value) {
+  selectedSpeed = true;
+  $("raceSpeed").value = value;
+  syncThrottle($("raceSpeed"),$("racePercent"));
+  localStorage.setItem("race-speed",value);
+  if (!normalSpeedRun) return;
+  desiredSpeed = {value:Number(value),epoch:latest.epoch};
+  clearTimeout(speedTimer);
+  speedTimer = setTimeout(applySpeed,100);
+}
+async function applySpeed() {
+  if (speedBusy || !desiredSpeed) return;
+  const update = desiredSpeed;
+  desiredSpeed = null;
+  speedBusy = true;
+  try {
+    await command("speed",update.value,0,update.epoch);
+    sentSpeed = {...update,when:Date.now()};
+  }
+  catch (error) { if (movingTrack(latest)) tell(error.message,true); }
+  finally {
+    speedBusy = false;
+    if (desiredSpeed) void applySpeed();
+  }
+}
+$("raceSpeed").addEventListener("input",event => setSlider(event.target.value));
+all("[data-speed]").forEach(button => button.addEventListener("click",() => setSlider(button.dataset.speed)));
+if (localStorage.getItem("race-speed")) setSlider(localStorage.getItem("race-speed"));
+
+async function start(action, value, flags, courseId) {
+  if (!latest?.ready || changing) return;
+  const op = ++operation;
+  const epoch = latest.epoch;
+  changing = true;
+  tell("");
+  updateView();
+  try {
+    if (courseId !== undefined) {
+      const view = action === "target" ? targetMap : raceMap;
+      const selection = flags & 32 ? view.selection(courseId) : String(courseId);
+      await request("/api/course-select",{body:selection});
+    }
+    if (op !== operation) return;
+    await command(action,value,flags,epoch);
+    if (flags & 4) $("trace").checked = false;
+  } catch (error) { if (op === operation) tell(error.message,true); }
+  finally { if (op === operation) { changing = false; updateView(); } }
+}
+function raceStart(action) {
+  const courseId = raceSelected();
+  const trace = action === "track" && !courseId && $("trace").checked;
+  const flags = Number($("differential").checked) + 2 * Number($("ai").checked) +
+                (trace ? 4 : 0) + (courseId ? 32 : 0) + ($("tail").checked ? 64 : 0);
+  void start(action,Number($("raceSpeed").value),flags,courseId || undefined);
+}
+$("startRace").onclick = () => raceStart("race");
+$("startTrack").onclick = () => raceStart("track");
+$("startTarget").onclick = () => {
+  const id = Number($("targetCourse").value);
+  void start("target",Number($("leftAddr").value),id ? 32 : 0,id || undefined);
+};
+const setAddresses = left => {
+  $("leftAddr").value = left;
+  $("rightAddr").value = 3 - left;
+  localStorage.setItem("left-address",left);
+};
+setAddresses(Number(localStorage.getItem("left-address")) === 2 ? 2 : 1);
+$("swapAddr").onclick = () => setAddresses(Number($("rightAddr").value));
+$("toCourses").onclick = () => buttons.find(button=>button.dataset.page==="courses").click();
+$("leftAddr").onchange = () => setAddresses(Number($("leftAddr").value));
+$("rightAddr").onchange = () => setAddresses(3 - Number($("rightAddr").value));
+
+async function stopCar() {
+  const op = ++operation;
+  clearTimeout(speedTimer);
+  desiredSpeed = null;
+  changing = true;
+  tell("");
+  updateView();
+  try { await command("stop"); }
+  catch (error) { tell(error.message,true); }
+  finally { if (op === operation) { changing = false; updateView(); } }
+}
+$("stop").onclick = () => manual ? finishManual() : stopCar();
+
+function keepManual(active) {
+  if (manual !== active) return;
+  void command("keep",0,0,active.epoch).catch(() => {});
+  active.keep = setTimeout(() => keepManual(active),250);
+}
+function startManual(button) {
+  if (manual || !latest?.ready || changing) return;
+  const active = {button,epoch:latest.epoch,keep:0};
+  manual = active;
+  button.classList.add("held");
+  const duty = Number($("manualSpeed").value) * (button.id === "reverse" ? -1 : 1);
+  void command("move",duty,Number(button.dataset.motion),active.epoch)
+    .then(() => keepManual(active))
+    .catch(error => { if (manual === active) { finishManual(); tell(error.message,true); } });
+}
+function finishManual(quiet = false) {
+  if (!manual) return;
+  clearTimeout(manual.keep);
+  manual.button.classList.remove("held");
+  manual = null;
+  void request("/api/command",{body:"stop",keepalive:true}).catch(error => { if (!quiet) tell(error.message,true); });
+}
+all("[data-motion]").forEach(button => {
+  button.oncontextmenu = event => event.preventDefault();
+  button.ondragstart = event => event.preventDefault();
+  button.onpointerdown = event => {
+    if (event.button !== 0) return;
+    event.preventDefault();
+    button.setPointerCapture(event.pointerId);
+    startManual(button);
+  };
+  for (const event of ["pointerup","pointercancel","lostpointercapture"]) {
+    button.addEventListener(event,() => { if (manual?.button === button) finishManual(); });
+  }
+  button.onkeydown = event => {
+    if (event.key === " " || event.key === "Enter") {
+      event.preventDefault();
+      if (!event.repeat) startManual(button);
+    }
+  };
+  button.onkeyup = event => { if (event.key === " " || event.key === "Enter") finishManual(); };
+  button.onblur = () => { if (manual?.button === button) finishManual(); };
+});
+document.addEventListener("visibilitychange",() => { if (document.hidden && manual) finishManual(true); });
+window.addEventListener("pagehide",() => { if (manual) finishManual(true); });
+$("manualSpeed").oninput = () => syncThrottle($("manualSpeed"),$("manualPercent"));
+$("manualSpeed").oninput();
+
+all("[data-servo]").forEach(button => button.onclick = async () => {
+  const [axis,value] = button.dataset.servo.split(",");
+  try { await command(axis,value,0); } catch (error) { tell(error.message,true); }
+});
+all("[data-fire]").forEach(button => button.onclick = async () => {
+  try { await command("ir",button.dataset.fire,0); } catch (error) { tell(error.message,true); }
+});
+
+async function listCourses(selectId) {
+  listedAt = Date.now();
+  try {
+    const list = await request("/api/courses");
+    if (JSON.stringify(list) === JSON.stringify(courses) && !selectId) return;
+    courses = list;
+    for (const [id,first] of [["raceCourse","不使用赛道"],["targetCourse","不使用赛道"],["learnCourse","选择赛道"]]) {
+      const select = $(id);
+      const previous = id === "learnCourse" && selectId ? selectId : Number(select.value) ||
+        (id === "learnCourse" ? 0 : Number(localStorage.getItem(id === "raceCourse" ? "race-course" : "target-course")));
+      const options = list.filter(course => id === "learnCourse" || course.verified);
+      select.replaceChildren(new Option(first,0),...options.map(course =>
+        new Option(course.name + (course.length_mm ? " · " + (course.length_mm / 1000).toFixed(1) + " m" : ""),course.id)));
+      select.value = options.some(course => course.id === previous) ? previous : 0;
+    }
+    updateView();
+    refreshMaps(true);
+  } catch { /* The current list stays available while the server reconnects. */ }
+}
+$("raceCourse").onchange = () => { localStorage.setItem("race-course",raceSelected()); refreshMaps(); };
+$("targetCourse").onchange = () => { localStorage.setItem("target-course",$("targetCourse").value); refreshMaps(); };
+$("learnCourse").onchange = () => { updateView(); refreshMaps(); };
+$("learnLap").onclick = () => {
+  const c = selectedLearn();
+  if (c && !c.verified) {
+    const verify = c.next_step === "verify";
+    void start("track",verify ? 50 : 30,verify ? 16 : 8,c.id);
+  }
+};
+$("newCourse").onsubmit = async event => {
+  event.preventDefault();
+  const inputs = ["longStraight","shortStraight","radius"].map(key => $(key).value);
+  if (inputs.some(Boolean) && !inputs.every(Boolean)) return tell("请填全三个尺寸，或全部留空。",true);
+  const submit = event.submitter;
+  submit.disabled = true;
+  try {
+    const created = await request("/api/courses",{json:true,
+      body:JSON.stringify({name:$("courseName").value,dimensions:inputs.every(Boolean) ? inputs.map(Number) : null})});
+    event.target.reset();
+    await listCourses(created.id);
+    tell("赛道已创建");
+  } catch (error) { tell(error.message,true); }
+  finally { submit.disabled = false; }
+};
+
+const metres = mm => (mm / 1000).toFixed(2) + " m";
+const patchNames = {"?":"类型待定", A:"A · 左", B:"B · 右", C:"C · 直行"};
+const wrap = (x, length) => (x % length + length) % length;
+
+function canvasMap(prefix) {
+  const canvas = $(prefix+"Map"), empty = $(prefix+"Empty"), editor = $(prefix+"Editor");
+  const context = canvas.getContext("2d");
+  const isTarget = prefix === "target";
+  let id = 0, map, fetching = 0, dot, tween, anim = 0, screen = [];
+  let marks, dirty = false, saving = false, running = false, selected = -1, pointer;
+  function schedule() { if (!anim) anim = requestAnimationFrame(draw); }
+  function at(mm) {
+    const index = wrap(mm,map.length_mm) / map.length_mm * (screen.length-1);
+    const i = Math.floor(index);
+    const [x,y] = screen[i], [u,v] = screen[i+1];
+    return [x + (index-i)*(u-x), y + (index-i)*(v-y), Math.atan2(v-y,u-x)];
+  }
+  function bottomStraight() {
+    const straights = map.sections.filter(s => !s.radius_mm);
+    const longest = Math.max(...straights.map(s => s.length_mm));
+    return straights.filter(s => s.length_mm >= longest*.80).sort((a,b) => {
+      const y = s => at(s.start_mm + s.length_mm/2)[1];
+      return (b.length_mm - a.length_mm) / map.length_mm + (y(b)-y(a))/canvas.clientHeight;
+    })[0];
+  }
+  function showInfo() {
+    const info = $(prefix+"Info");
+    info.replaceChildren();
+    if (prefix === "course") {
+      $("mapSource").textContent = ({draft:"尺寸草图",observed:"实测待验证",verified:"实测已验证"})[map?.source] ?? "";
+      $("courseDetails").replaceChildren();
+    }
+    if (!map?.points?.length) return;
+    const span = map.span_mm.map(mm => (mm/1000).toFixed(2)).join(" × ");
+    const widths = map.widths.filter(Boolean);
+    const length = document.createElement("strong");
+    length.textContent = "周长 " + metres(map.length_mm);
+    const size = document.createElement("span");
+    size.textContent = span + " m";
+    info.append(length,size);
+    if (widths.length) {
+      const width = document.createElement("span");
+      const lo = Math.min(...widths), hi = Math.max(...widths);
+      width.textContent = "黑线 " + (lo === hi ? lo : lo + "–" + hi) + " 路";
+      info.append(width);
+    }
+    if (prefix === "course") {
+      const list = document.createElement("ol");
+      for (const section of map.sections) {
+        const item = document.createElement("li");
+        item.textContent = section.radius_mm ? "弧长 " + metres(section.length_mm) +
+          " · 等效半径 " + metres(section.radius_mm) : "直道 " + metres(section.length_mm);
+        list.append(item);
+      }
+      $("courseDetails").append(list);
+    }
+  }
+  function editing() {
+    return editor && editor.firstElementChild?.open && !running && !saving;
+  }
+  function selectHandle(index) {
+    selected = index;
+    editor.querySelectorAll("[data-handle]").forEach(button =>
+      button.setAttribute("aria-pressed",String(+button.dataset.handle === index)));
+    schedule();
+  }
+  function renderEditor(open = false) {
+    if (!editor) return;
+    editor.replaceChildren();
+    canvas.classList.remove("editing");
+    if (map?.source !== "verified") return;
+    const detail = document.createElement("details");
+    detail.className = "editor";
+    detail.open = open;
+    detail.ontoggle = () => {
+      canvas.classList.toggle("editing",editing());
+      schedule();
+    };
+    const summary = document.createElement("summary");
+    const start = marks.start === null ? "自动定位" : "起点 " + metres(marks.start);
+    summary.textContent = start + (isTarget ? " · " + marks.patches.length + " 个补丁" : "") +
+      (dirty ? " · 待保存" : " · 编辑");
+    detail.append(summary);
+    const help = document.createElement("p");
+    help.className = "hint";
+    help.textContent = "选择标记后点赛道，或直接拖动标记。";
+    detail.append(help);
+    function row() {
+      const el = document.createElement("div");
+      el.className = "row";
+      detail.append(el);
+      return el;
+    }
+    function button(parent,text,action) {
+      const el = document.createElement("button");
+      el.type = "button";
+      el.textContent = text;
+      el.onclick = action;
+      el.disabled = saving;
+      parent.append(el);
+      return el;
+    }
+    function replaceStart(mm) {
+      marks.start = mm;
+      selected = -1;
+      changed();
+    }
+    const presets = row();
+    button(presets,"起点",() => selectHandle(-1)).dataset.handle = -1;
+    for (const [name,ratio] of [["出弯",.06],["正中",.5],["入弯",.94]]) {
+      button(presets,name,() => {
+        const section = bottomStraight();
+        if (!section) return tell("未识别到直道，请手动点选起点",true);
+        replaceStart(wrap(Math.round(section.start_mm+section.length_mm*ratio),map.length_mm));
+      });
+    }
+    button(presets,"清除起点",() => replaceStart(null));
+    if (isTarget) {
+      marks.patches.forEach((patch,i) => {
+        const line = row();
+        line.className = "patch-row";
+        button(line, (i+1)+" · "+metres(patch.mm),() => selectHandle(i)).dataset.handle = i;
+        const kind = document.createElement("select");
+        kind.setAttribute("aria-label","补丁 "+(i+1)+" 类型");
+        for (const [value,name] of Object.entries(patchNames)) {
+          const option = new Option(name,value);
+          option.disabled = value !== "?" && marks.patches.some((other,j) => j !== i && other.kind === value);
+          kind.add(option);
+        }
+        kind.value = patch.kind;
+        kind.disabled = saving;
+        kind.onchange = () => { patch.kind = kind.value; selected = i; changed(); };
+        line.append(kind);
+        button(line,"移除",() => { marks.patches.splice(i,1); selected = -1; changed(); });
+      });
+    }
+    const actions = row();
+    if (isTarget && marks.patches.length < 3) button(actions,"＋ 补丁",() => {
+      const used = [marks.start ?? 0,...marks.patches.map(p => p.mm)].sort((a,b) => a-b);
+      const gaps = used.map((x,i) => [(used[i+1] ?? used[0]+map.length_mm)-x,x]);
+      const [gap,from] = gaps.sort((a,b) => b[0]-a[0])[0];
+      selected = marks.patches.length;
+      marks.patches.push({kind:"?",mm:wrap(Math.round(from+gap/2),map.length_mm)});
+      changed();
+    });
+    button(actions,"重新载入",() => { dirty = false; void view.load(id,true); });
+    const save = button(actions,saving ? "保存中" : "保存标记",async () => {
+      saving = true;
+      const current = id;
+      renderEditor(true);
+      try {
+        const result = await request("/api/course-marks/"+current,{json:true,body:JSON.stringify(marks)});
+        if (id === current) {
+          marks = map.marks = result;
+          dirty = false;
+          tell("赛道标记已保存");
+        }
+        const other = isTarget ? raceMap : targetMap;
+        other.refreshSaved(current);
+      } catch (error) { tell(error.message,true); }
+      finally { saving = false; renderEditor(dirty); schedule(); }
+    });
+    save.className = "primary";
+    save.disabled = saving || !dirty;
+    editor.append(detail);
+    editor.hidden = running;
+    selectHandle(selected);
+  }
+  function changed() {
+    dirty = true;
+    renderEditor(true);
+  }
+  function handles() {
+    const list = marks.start === null ? [] : [{mm:marks.start, label:"起", i:-1}];
+    if (isTarget) marks.patches.forEach((patch,i) =>
+      list.push({mm:patch.mm, label:patch.kind === "?" ? String(i+1) : patch.kind,i}));
+    return list;
+  }
+  function pointerPosition(event) {
+    const rect = canvas.getBoundingClientRect();
+    return [event.clientX-rect.left,event.clientY-rect.top];
+  }
+  function moveHandle(event) {
+    if (pointer !== event.pointerId || !editing()) return;
+    const [x,y] = pointerPosition(event);
+    let best = Infinity, position;
+    for (let i = 0; i < screen.length-1; ++i) {
+      const [ax,ay] = screen[i], [bx,by] = screen[i+1];
+      const dx = bx-ax, dy = by-ay;
+      const t = Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/(dx*dx+dy*dy || 1)));
+      const distance = Math.hypot(ax+t*dx-x,ay+t*dy-y);
+      if (distance < best) { best = distance; position = i+t; }
+    }
+    if (best > 50) return;
+    const mm = wrap(Math.round(position/(screen.length-1)*map.length_mm),map.length_mm);
+    if (selected < 0) marks.start = mm;
+    else marks.patches[selected].mm = mm;
+    dirty = true;
+    schedule();
+  }
+  canvas.onpointerdown = event => {
+    if (!editing() || !screen.length || !event.isPrimary) return;
+    pointer = event.pointerId;
+    canvas.setPointerCapture(pointer);
+    const [x,y] = pointerPosition(event);
+    const hits = handles().map(h => {
+      const [u,v] = at(h.mm);
+      return {i:h.i,d:Math.hypot(x-u,y-v)};
+    }).sort((a,b) => a.d-b.d);
+    if (hits[0]?.d < 18) {
+      const active = hits.find(hit => hit.i === selected && hit.d < 12);
+      selectHandle(active?.i ?? hits[0].i);
+    }
+    else moveHandle(event);
+  };
+  canvas.onpointermove = moveHandle;
+  canvas.onlostpointercapture = event => {
+    if (event.pointerId === pointer) { pointer = undefined; renderEditor(true); }
+  };
+  function draw(now) {
+    anim = 0;
+    const w = canvas.clientWidth;
+    const h = canvas.clientHeight;
+    if (!w || !h) return;
+    const dpi = Math.min(2,devicePixelRatio);
+    if (canvas.width !== Math.round(w*dpi) || canvas.height !== Math.round(h*dpi)) {
+      canvas.width = Math.round(w*dpi); canvas.height = Math.round(h*dpi);
+    }
+    context.setTransform(dpi,0,0,dpi,0,0);
+    context.clearRect(0,0,w,h);
+    const pts = map?.points;
+    empty.hidden = !!pts?.length;
+    if (!pts?.length) return;
+    const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+    const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
+    const scale = Math.min((w-61)/Math.max(1,maxX-minX),(h-61)/Math.max(1,maxY-minY));
+    const point = p => [w/2 + (p[0]-(maxX+minX)/2)*scale,h/2 + (p[1]-(maxY+minY)/2)*scale];
+    screen = pts.map(point);
+    context.lineCap = "round";
+    context.lineJoin = "round";
+    const route=new Path2D();
+    screen.forEach(([x,y],i)=>i ? route.lineTo(x,y) : route.moveTo(x,y));
+    context.save();
+    context.strokeStyle="#fff";
+    context.shadowColor="#255bcd3b";
+    context.shadowBlur=10;
+    context.shadowOffsetY=3;
+    context.lineWidth=17;
+    context.stroke(route);
+    context.restore();
+    const ink=context.createLinearGradient(0,h,w,0);
+    ink.addColorStop(0,"#1746dc");
+    ink.addColorStop(.6,"#2373ff");
+    ink.addColorStop(1,"#15a8fa");
+    for (let i=0;i<screen.length-1;i++) {
+      const width = map.widths[i];
+      context.beginPath();
+      context.moveTo(...screen[i]);
+      context.lineTo(...screen[i+1]);
+      context.strokeStyle = map.source === "draft" ? "#8daacb" : width === 0 ? "#a6b7cf" : ink;
+      context.lineWidth = width ? 4 + width*1.85 : 5;
+      context.stroke();
+    }
+    context.save();
+    context.lineWidth=1.4;
+    context.strokeStyle="#ffffffa1";
+    context.setLineDash([4,7]);
+    context.stroke(route);
+    context.restore();
+    context.font = "600 12px Arial, sans-serif";
+    context.textAlign = "center";
+    context.textBaseline = "middle";
+
+    for (const section of map.sections) {
+      if (section.radius_mm || section.length_mm < 400) continue;
+      const [x,y,angle] = at(section.start_mm + section.length_mm/2);
+      context.save();
+      const vertical = Math.abs(Math.sin(angle)) > .7;
+      context.translate(x+(vertical ? Math.sign(w/2-x)*21 : 0),y+(vertical ? 0 : Math.sign(h/2-y)*21));
+      if (vertical) context.rotate(-Math.PI/2);
+      context.fillStyle = "#426088";
+      context.fillText(metres(section.length_mm),0,0);
+      context.restore();
+    }
+    if (editor && dot === undefined && marks?.start != null) {
+      const [x,y,angle] = at(marks.start);
+      context.save();
+      context.translate(x,y);
+      context.rotate(angle);
+      context.fillStyle = "#009d79";
+      context.beginPath();
+      context.moveTo(24,0);
+      context.lineTo(15,-5);
+      context.lineTo(15,5);
+      context.fill();
+      context.restore();
+    }
+    if (editor) for (const marker of handles()) {
+      const [x,y] = at(marker.mm);
+      context.beginPath();
+      context.arc(x,y,11,0,Math.PI*2);
+      context.fillStyle = marker.i < 0 ? "#009d79" : "#1f45aa";
+      context.fill();
+      context.lineWidth = 2;
+      context.strokeStyle = editing() && selected === marker.i ? "#ffa42e" : "#fff";
+      context.stroke();
+      context.fillStyle = "#fff";
+      context.fillText(marker.label,x,y+1);
+    }
+    if (dot !== undefined) {
+      const fraction = tween ? Math.min(1,Math.max(0,(now-tween.at)/tween.duration)) : 1;
+      if (tween) dot = tween.start + tween.delta*fraction;
+      const segments = pts.length-1;
+      const position = ((dot % 1 + 1) % 1)*segments;
+      const seg = Math.min(segments-1,Math.floor(position));
+      const ratio = position-seg;
+      const [x,y] = point(pts[seg]), [nextX,nextY] = point(pts[seg+1]);
+      context.save();
+      context.translate(x+(nextX-x)*ratio,y+(nextY-y)*ratio);
+      context.rotate(Math.atan2(nextY-y,nextX-x));
+
+      context.fillStyle = "#0bc6923b";
+      context.beginPath();
+      context.arc(0,0,23,0,Math.PI*2);
+      context.fill();
+      context.fillStyle = "#00b688";
+      context.shadowBlur=9;
+      context.shadowColor="#105b76a8";
+      context.strokeStyle = "#fff";
+      context.lineWidth = 2.6;
+      context.beginPath();
+      context.arc(0,0,14,0,Math.PI*2);
+      context.fill(); context.stroke();
+      context.shadowBlur=0;
+      context.fillStyle = "white";
+      context.beginPath();
+      context.moveTo(9,0); context.lineTo(-6,7); context.lineTo(-3,0);
+      context.lineTo(-6,-7); context.closePath();
+      context.fill(); context.restore();
+      if (fraction < 1 && !document.hidden) schedule();
+    }
+  }
+  new ResizeObserver(schedule).observe(canvas);
+  const view = {
+    selection(courseId) {
+      if (dirty || saving) throw new Error("请先保存标记或重新载入赛道");
+      if (id !== courseId || !map || !marks) throw new Error("请等待地图载入");
+      if (!latest?.map_marks) {
+        if (isTarget || marks.start !== null) throw new Error("使用标记需要升级车端固件至 1.4.31");
+        return String(courseId);
+      }
+      return courseId + ":" + marks.revision;
+    },
+    refreshSaved(course) { if (id === course && !dirty) void view.load(id,true); },
+    setRunning(value) {
+      running = value;
+      if (editor) editor.hidden = running;
+      canvas.classList.toggle("editing",Boolean(editing()));
+    },
+    async load(course,refresh) {
+      if (course === id && (!refresh || dirty || saving)) { schedule(); return; }
+      if (!running && course !== id && (dirty || saving)) {
+        $(prefix+"Course").value = id;
+        localStorage.setItem(prefix+"-course",id);
+        tell("请先保存当前赛道标记，或点「重新载入」放弃修改。",true);
+        return;
+      }
+      selected = -1;
+      dirty = false;
+      screen = [];
+      if (course !== id) {
+        map = marks = dot = tween = undefined;
+        renderEditor();
+        showInfo();
+        schedule();
+      }
+      id = course;
+      const requestId = ++fetching;
+      if (id) {
+        try {
+          const result = await request("/api/course-map/" + id);
+          if (requestId !== fetching || dirty || saving) return;
+          map = result;
+        } catch {
+          if (requestId !== fetching) return;
+          map = undefined;
+          id = 0;
+          tell("地图加载失败，请重新选择赛道",true);
+        }
+      }
+      if (!id) map = undefined;
+      marks = map?.marks;
+      showInfo();
+      renderEditor();
+      schedule();
+    },
+    position(course,mm,length) {
+      if (id !== course || mm < 0) return;
+      if (isTarget && marks) {
+        const near = marks.patches.map(p => ({kind:p.kind, distance:wrap(p.mm-mm,length)}))
+          .sort((a,b) => a.distance-b.distance)[0];
+        $("upcoming").textContent = near ? "前方 " + metres(near.distance) + " · " + patchNames[near.kind] + "（预判）" : "";
+      }
+      const next = (mm/length)%1;
+      if (dot === undefined) dot = next;
+      const delta = ((next-dot+1.5)%1)-0.5;
+      tween = {start:dot,delta,at:performance.now(),duration:matchMedia("(prefers-reduced-motion: reduce)").matches ? 1 : usingLan ? 200 : 320};
+      schedule();
+    },
+    clearPosition() {
+      if (isTarget) $("upcoming").textContent = "";
+      if (dot !== undefined) { dot = tween = undefined; schedule(); }
+    }
+  };
+  return view;
+}
+const raceMap = canvasMap("race");
+const targetMap = canvasMap("target");
+const courseMap = canvasMap("course");
+function refreshMaps(refresh = false) {
+  const active = latest?.course?.[0] === 32 ? latest.position[0] : 0;
+  const target = latest?.task?.[0] === 2;
+  if (page === "race") void raceMap.load((!target && active) || raceSelected(),refresh);
+  if (page === "target") void targetMap.load((target && active) || Number($("targetCourse").value),refresh);
+  if (page === "courses") void courseMap.load(Number($("learnCourse").value),refresh);
+}
+
+$("lan").onclick = () => {
+  if (!lanEnabled && latest?.sta_ip && allowedLanAddress !== latest.sta_ip) {
+    sessionStorage.setItem("trail-lan-address",latest.sta_ip);
+    location.reload();
+    return;
+  }
+  lanEnabled = !lanEnabled && !!latest?.sta_ip;
+  laneIp = lanEnabled ? latest.sta_ip : "";
+  if (!lanEnabled) usingLan = false;
+  $("lanInfo").textContent = lanEnabled ? "正在检查局域网，请允许浏览器访问本地网络。" : "正在通过服务器接收车况。";
+  updateView();
+};
+$("downloadTrace").onclick = async () => {
+  if (!usingLan) return;
+  const address = "http://" + laneIp;
+  const options = {cache:"no-store",credentials:"omit",targetAddressSpace:"local",signal:AbortSignal.timeout(4500)};
+  try {
+    const catalog = await fetch(address + "/api/trace-ready",options);
+    if (!catalog.ok) throw new Error("无法读取车端录制记录。");
+    const run = (await catalog.json()).runs[0];
+    if (!run) throw new Error("请先录制一趟练习巡线。");
+    const response = await fetch(address + "/api/trace-" + (run.ai ? "ai" : "classic") + "?epoch=" + run.epoch,options);
+    if (!response.ok) throw new Error("录制已更新，请重试。");
+    const url = URL.createObjectURL(await response.blob());
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `trail-${run.ai ? "ai" : "classic"}-${run.speed}-${run.epoch}.tcr`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url),1000);
+  } catch (error) { tell(error.message,true); }
+};
+const groupNames = {race:"比赛配置",line:"光学与横杠",lap:"终点与里程",patch:"补丁和云台",
+  speed:"任务二行驶",servo:"舵机脉宽",wheels:"电机和编码器",test_line:"黑线识别",
+  test_speed:"巡线速度",test_steer:"巡线转向",test_preview:"预转向"};
+const booleanParams = {dark_high:["低电平","高电平"],reverse_sensors:["正常","反向"],
+  lap_source:["识别白线","按里程"],launch_on_white:["关闭","开启"]};
+for (let i=1;i<=8;i++) {
+  const cell = document.createElement("span");
+  cell.className = "sensor";
+  cell.textContent = i;
+  $("sensors").append(cell);
+}
+$("fieldSearch").oninput = () => {
+  const query=$("fieldSearch").value.trim().toLowerCase();
+  let count=0;
+  for(const group of all(".param-group")){
+    const heading=group.querySelector("summary").textContent;
+    if(query && !group.dataset.filtering) group.dataset.filtering=group.open?"open":"closed";
+    const fields=[...group.querySelectorAll("label")];
+    for(const field of fields) {
+      const name=field.querySelector("input,select").name;
+      field.hidden=!(heading+field.textContent+name).toLowerCase().includes(query);
+    }
+    group.hidden=fields.every(field=>field.hidden);
+    if(query)group.open=!group.hidden;
+    else if(group.dataset.filtering) {
+      group.open=group.dataset.filtering==="open";
+      delete group.dataset.filtering;
+    }
+    if(!group.hidden)count++;
+  }
+  $("noMatches").hidden=count>0;
+};
+$("fieldSearch").onkeydown=e=>{ if(e.key==="Enter")e.preventDefault(); };
+$("configForm").addEventListener("invalid",e=>{
+  $("fieldSearch").value="";
+  $("fieldSearch").oninput();
+  e.target.closest("details").open=true;
+},true);
+$("loadConfig").onclick = async () => {
+  $("loadConfig").disabled = true;
+  try {
+    const config = await request("/api/config");
+    revision = config.revision;
+    const groups = {};
+    $("fields").replaceChildren();
+    for (const field of config.params) {
+      if (field.key === "steer_center_us") continue;
+      if (!Object.hasOwn(groups,field.group)) {
+        const detail = document.createElement("details");
+        detail.className = "param-group";
+        const heading = document.createElement("summary");
+        heading.textContent = groupNames[field.group] ?? field.group;
+        const grid = document.createElement("div");
+        grid.className = "form-grid";
+        detail.append(heading,grid);
+        $("fields").append(detail);
+        groups[field.group] = grid;
+      }
+      const label = document.createElement("label");
+      label.className = "field";
+      label.append(field.label + (field.unit ? " · " + field.unit : ""));
+      const choices = booleanParams[field.key];
+      const input = document.createElement(choices ? "select" : "input");
+      if (choices) input.replaceChildren(...choices.map((name,i) => new Option(name,i)));
+      else Object.assign(input,{type:"number",min:field.min,max:field.max,required:true,inputMode:"numeric"});
+      input.name = field.key;
+      input.value = field.value;
+      input.dataset.saved = input.value;
+      label.append(input);
+      groups[field.group].append(label);
+    }
+    $("configForm").hidden = false;
+    $("fieldSearch").oninput();
+    tell("");
+  } catch (error) { tell(error.message,true); }
+  finally { $("loadConfig").disabled = false; }
+};
+$("configForm").onsubmit = async event => {
+  event.preventDefault();
+  const edited = all("#fields input, #fields select").filter(input => input.value !== input.dataset.saved);
+  if (!edited.length) return tell("参数没有修改。");
+  $("save").disabled = true;
+  try {
+    const body = "revision=" + revision + "&" + edited.map(input => input.name + "=" + input.value).join("&");
+    await request("/api/config",{body});
+    await $("loadConfig").onclick();
+    tell("车辆参数已保存");
+  } catch (error) { tell(error.message,true); }
+  finally { updateView(); }
+};
+go(buttons.some(button => button.dataset.page === location.hash.slice(1)) ? location.hash.slice(1) : "race");
+void poll();
+</script>
+</html>

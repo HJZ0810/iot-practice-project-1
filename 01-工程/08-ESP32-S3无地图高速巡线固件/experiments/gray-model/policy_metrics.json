@@ -1,0 +1,8 @@
+{
+  "heldout_samples": 8000,
+  "steer_mae": 0.006556718965280197,
+  "differential_mae": 0.01147639669056116,
+  "steer_max_error": 0.035493284463882446,
+  "differential_max_error": 0.071533203125,
+  "policy_weights": 120
+}
