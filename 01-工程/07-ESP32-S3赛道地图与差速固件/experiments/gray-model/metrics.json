@@ -1,0 +1,32 @@
+{
+  "training_runs": 160,
+  "validation_runs": 30,
+  "test_runs": 48,
+  "train_windows": 56160,
+  "validation_windows": 10530,
+  "test_windows": 16848,
+  "fast_visible_windows": 2255,
+  "parameters": 5027,
+  "weight_and_bias_bytes": 5300,
+  "macs_per_inference": 4936,
+  "float_int8_class_agreement_pct": 99.1690408357075,
+  "host_c_parity_cases": 16848,
+  "model": {
+    "visible_exact_pct": 92.51131742499808,
+    "fast_visible_exact_pct": 88.69179600886919,
+    "false_visible_pct": 4.4036697247706424,
+    "missed_visible_pct": 0.8286656947748025,
+    "center_mae_pitch_when_both_visible": 0.03864603481624758,
+    "ambiguous_or_absent_reject_pct": 95.59633027522936,
+    "fast_direction_correct_pct_including_misses": 96.05321507760533,
+    "ambiguous_recognized_pct": 97.3913043478261
+  },
+  "firmware_observer": {
+    "visible_exact_pct": 76.68226808869792,
+    "fast_visible_exact_pct": 44.70066518847007,
+    "false_visible_pct": 23.905635648754913,
+    "missed_visible_pct": 2.148392542008747,
+    "center_mae_pitch_when_both_visible": 0.13600721398886537,
+    "ambiguous_or_absent_reject_pct": 76.09436435124508
+  }
+}
